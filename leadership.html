@@ -6,10 +6,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Leadership &amp; Advisors | Elara Healthcare LLP</title>
+<title>Leadership &amp; Advisors | Maxelaura Healthcare</title>
 
 <meta name="description"
-content="Meet the leadership team and advisors of Elara Healthcare LLP, Bengaluru.">
+content="Meet the leadership team and advisors of Maxelaura Healthcare, Bengaluru.">
+
+<meta name="theme-color" content="#68208c">
 
 <link rel="stylesheet" href="style.css">
 
@@ -19,498 +21,494 @@ content="Meet the leadership team and advisors of Elara Healthcare LLP, Bengalur
 
 /* HEADER BRANDING */
 
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  text-decoration: none;
+.nav .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    flex-shrink: 0;
 }
 
-.brand-logo {
-  width: 60px;
-  height: 60px;
-  object-fit: contain;
-  flex-shrink: 0;
-  background: transparent;
-  border: none;
-  box-shadow: none;
+.nav .brand-logo {
+    width: 68px;
+    height: 68px;
+    object-fit: contain;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 0;
 }
 
 .brand-text {
-  display: flex;
-  flex-direction: column;
-  color: #593b77;
-  font-size: 15px;
-  font-weight: 600;
-  letter-spacing: 1.3px;
-  white-space: nowrap;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
-.brand-text small {
-  display: block;
-  color: #147b78;
-  font-size: 10px;
-  letter-spacing: 3px;
-  margin-top: 5px;
+.brand-name {
+    font-size: 17px;
+    font-weight: 800;
+    color: #68208c;
+    letter-spacing: 0.3px;
+    white-space: nowrap;
+    line-height: 1.3;
+}
+
+.brand-location {
+    font-size: 11px;
+    font-weight: 600;
+    color: #079f9f;
+    letter-spacing: 1.8px;
+    margin-top: 5px;
 }
 
 .footer-logo {
-  width: 75px;
-  height: 75px;
-  object-fit: contain;
-  margin-bottom: 15px;
-  background: transparent;
-  border: none;
-  box-shadow: none;
-}
-
-@media (max-width: 768px) {
-
-  .brand-logo {
-    width: 45px;
-    height: 45px;
-  }
-
-  .brand-text {
-    font-size: 12px;
-    letter-spacing: 0.8px;
-  }
-
-  .brand-text small {
-    font-size: 9px;
-    letter-spacing: 2px;
-  }
-
-  .brand {
-    gap: 8px;
-  }
-
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    margin-bottom: 15px;
+    background: transparent;
+    border: none;
+    box-shadow: none;
 }
 
 /* LEADERSHIP PAGE */
 
 .leadership-page {
-  --lp-purple: #593b77;
-  --lp-teal: #147b78;
-  --lp-cream: #faf8f4;
-  --lp-lavender: #f2edf6;
-  --lp-text: #514b55;
-  --lp-border: #e6dbea;
+    --lp-purple: #68208c;
+    --lp-dark-purple: #471365;
+    --lp-teal: #079f9f;
+    --lp-cream: #faf8fc;
+    --lp-lavender: #f4ebfa;
+    --lp-text: #514b55;
+    --lp-border: #e6dbea;
 
-  background: var(--lp-cream);
-  color: var(--lp-text);
-  width: 100%;
-  overflow: hidden;
+    background: var(--lp-cream);
+    color: var(--lp-text);
+    width: 100%;
+    overflow: hidden;
+    -webkit-font-smoothing: antialiased;
 }
 
 .leadership-page *,
 .leadership-page *::before,
 .leadership-page *::after {
-  box-sizing: border-box;
+    box-sizing: border-box;
 }
 
 /* HERO SECTION */
 
 .leadership-page .leadership-hero {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 310px;
+    padding: 65px 20px;
+    margin: 0;
+    text-align: center;
 
-  width: 100%;
-  min-height: 310px;
-
-  padding: 65px 20px;
-  margin: 0;
-
-  text-align: center;
-
-  background: linear-gradient(
-    135deg,
-    #f7f1fb,
-    #eaf8f5
-  );
+    background: linear-gradient(
+        135deg,
+        #f7f1fb,
+        #eaf8f5
+    );
 }
 
 .leadership-page .leadership-eyebrow {
-  display: block;
-  color: var(--lp-teal);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  margin: 0 0 16px;
+    display: block;
+    color: var(--lp-teal);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin: 0 0 16px;
 }
 
 .leadership-page .leadership-hero h1 {
-  display: block;
-  width: 100%;
-  max-width: 850px;
-
-  font-family: Georgia, serif;
-  font-size: clamp(36px, 5vw, 54px);
-  line-height: 1.2;
-  font-weight: 600;
-
-  color: var(--lp-purple);
-
-  margin: 0 auto 20px;
-  padding: 0;
-
-  text-align: center;
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    font-family: Georgia, serif;
+    font-size: clamp(36px, 5vw, 54px);
+    line-height: 1.2;
+    font-weight: 600;
+    color: var(--lp-purple);
+    margin: 0 auto 20px;
+    padding: 0;
+    text-align: center;
 }
 
 .leadership-page .leadership-hero p {
-  display: block;
-  width: 100%;
-  max-width: 690px;
-
-  color: var(--lp-text);
-  font-size: 16px;
-  line-height: 1.85;
-
-  margin: 0 auto;
-  padding: 0;
-
-  text-align: center;
+    display: block;
+    width: 100%;
+    max-width: 690px;
+    color: var(--lp-text);
+    font-size: 16px;
+    line-height: 1.85;
+    margin: 0 auto;
+    padding: 0;
+    text-align: center;
 }
 
 /* SECTION LAYOUT */
 
 .leadership-page .leadership-section {
-  display: block;
-  width: 100%;
-  max-width: 1200px;
-
-  margin: 0 auto;
-  padding: 65px 22px;
+    display: block;
+    width: 100%;
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 65px 24px;
 }
 
 .leadership-page .leadership-section-heading {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-
-  width: 100%;
-  text-align: center;
-
-  margin: 0 auto 42px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    text-align: center;
+    margin: 0 auto 42px;
 }
 
 .leadership-page .leadership-section-heading h2 {
-  display: block;
-  width: 100%;
-
-  color: var(--lp-purple);
-  font-family: Georgia, serif;
-  font-size: clamp(30px, 4vw, 39px);
-  line-height: 1.3;
-
-  text-align: center;
-
-  margin: 0 0 13px;
-  padding: 0;
+    display: block;
+    width: 100%;
+    color: var(--lp-purple);
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 4vw, 39px);
+    line-height: 1.3;
+    text-align: center;
+    margin: 0 0 13px;
+    padding: 0;
 }
 
 .leadership-page .leadership-section-heading p {
-  display: block;
-  width: 100%;
-  max-width: 720px;
-
-  font-size: 15px;
-  line-height: 1.8;
-
-  text-align: center;
-
-  margin: 0 auto;
-  padding: 0;
+    display: block;
+    width: 100%;
+    max-width: 720px;
+    font-size: 15px;
+    line-height: 1.8;
+    text-align: center;
+    margin: 0 auto;
+    padding: 0;
 }
 
 /* TEAM GRID */
 
 .leadership-page .leadership-team-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 28px;
-
-  width: 100%;
-  margin: 0;
-  padding: 0;
-
-  align-items: stretch;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 420px));
+    gap: 32px;
+    justify-content: center;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    align-items: start;
 }
 
 /* PROFILE CARDS */
 
 .leadership-page .leadership-card {
-  display: flex;
-  flex-direction: column;
-
-  min-width: 0;
-
-  background: #ffffff;
-  border: 1px solid var(--lp-border);
-  border-radius: 18px;
-  overflow: hidden;
-
-  box-shadow: 0 8px 25px rgba(69, 43, 89, 0.07);
-
-  transition: transform 0.2s ease,
-              box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: #ffffff;
+    border: 1px solid var(--lp-border);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(69, 43, 89, 0.07);
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
 }
 
 .leadership-page .leadership-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 13px 30px rgba(69, 43, 89, 0.12);
+    transform: translateY(-4px);
+    box-shadow: 0 13px 30px rgba(69, 43, 89, 0.12);
 }
 
 /* PROFILE PHOTOS */
 
 .leadership-page .leadership-photo {
-  display: block;
-  width: 100%;
-  height: 350px;
-  overflow: hidden;
-  background: var(--lp-lavender);
+    display: block;
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+    background: var(--lp-lavender);
 }
 
 .leadership-page .leadership-photo img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 23%;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 23%;
 }
 
 .leadership-page .leadership-photo img.photo-contain {
-  object-fit: contain;
-  object-position: center;
+    object-fit: contain;
+    object-position: center;
 }
 
 /* PROFILE INFORMATION */
 
 .leadership-page .leadership-info {
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-
-  padding: 25px 23px 27px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 27px 25px 29px;
 }
 
 .leadership-page .leadership-info h3 {
-  color: var(--lp-purple);
-  font-family: Georgia, serif;
-  font-size: 23px;
-  line-height: 1.3;
-
-  margin: 0 0 10px;
+    color: var(--lp-purple);
+    font-family: Georgia, serif;
+    font-size: 24px;
+    line-height: 1.3;
+    margin: 0 0 10px;
 }
 
 .leadership-page .leadership-role {
-  color: var(--lp-teal);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 1px;
-  line-height: 1.6;
-  text-transform: uppercase;
-
-  margin: 0 0 18px;
+    color: var(--lp-teal);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    line-height: 1.6;
+    text-transform: uppercase;
+    margin: 0 0 18px;
 }
 
 .leadership-page .leadership-intro {
-  color: var(--lp-text);
-  font-size: 14px;
-  line-height: 1.85;
-
-  margin: 0 0 20px;
+    color: var(--lp-text);
+    font-size: 14px;
+    line-height: 1.85;
+    margin: 0 0 20px;
 }
 
 /* LEARN MORE BUTTON */
 
 .leadership-page .leadership-details {
-  display: block;
-  margin-top: auto;
-  padding-top: 16px;
-  border-top: 1px solid #eee7f0;
+    display: block;
+    margin-top: auto;
+    padding-top: 16px;
+    border-top: 1px solid #eee7f0;
 }
 
 .leadership-page .leadership-details summary {
-  display: inline-block;
-  list-style: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+    background: var(--lp-purple);
+    color: white;
+    padding: 11px 23px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
 
-  background: var(--lp-purple);
-  color: white;
+.leadership-page .leadership-details summary::after {
+    content: "+";
+    font-size: 17px;
+    line-height: 1;
+}
 
-  padding: 11px 23px;
-  border-radius: 25px;
-
-  font-size: 13px;
-  font-weight: 600;
-
-  cursor: pointer;
+.leadership-page .leadership-details[open] summary::after {
+    content: "−";
 }
 
 .leadership-page .leadership-details summary::-webkit-details-marker {
-  display: none;
+    display: none;
 }
 
 .leadership-page .leadership-details summary:hover {
-  background: var(--lp-teal);
+    background: var(--lp-teal);
 }
 
 .leadership-page .leadership-details summary:focus-visible {
-  outline: 3px solid var(--lp-teal);
-  outline-offset: 3px;
+    outline: 3px solid var(--lp-teal);
+    outline-offset: 3px;
 }
 
 .leadership-page .leadership-bio {
-  margin-top: 20px;
-  font-size: 14px;
-  line-height: 1.85;
-  color: var(--lp-text);
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 1.85;
+    color: var(--lp-text);
 }
 
 .leadership-page .leadership-bio p {
-  margin: 0 0 14px;
+    margin: 0 0 14px;
 }
 
 .leadership-page .leadership-bio ul {
-  padding-left: 20px;
-  margin: 12px 0;
+    padding-left: 20px;
+    margin: 12px 0;
 }
 
 .leadership-page .leadership-bio li {
-  margin-bottom: 9px;
+    margin-bottom: 9px;
 }
 
 /* ADVISORS */
 
 .leadership-page .leadership-advisors {
-  display: block;
-  width: 100%;
-  background: var(--lp-lavender);
+    display: block;
+    width: 100%;
+    background: var(--lp-lavender);
 }
 
 .leadership-page .leadership-advisor-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 380px));
-  gap: 28px;
-  justify-content: center;
-
-  width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 420px));
+    gap: 32px;
+    justify-content: center;
+    align-items: start;
+    width: 100%;
 }
 
 .leadership-page .leadership-advisor-tag {
-  display: inline-block;
-  align-self: flex-start;
-
-  color: var(--lp-teal);
-  background: #e8f5f2;
-
-  padding: 7px 12px;
-  border-radius: 20px;
-
-  font-size: 11px;
-  font-weight: 700;
-
-  margin-bottom: 15px;
+    display: inline-block;
+    align-self: flex-start;
+    color: #147b78;
+    background: #e8f5f2;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 15px;
 }
 
 /* CONTACT SECTION */
 
 .leadership-page .leadership-bottom {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-
-  width: 100%;
-  text-align: center;
-
-  padding: 65px 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    text-align: center;
+    padding: 65px 22px;
 }
 
 .leadership-page .leadership-bottom h2 {
-  color: var(--lp-purple);
-  font-family: Georgia, serif;
-  font-size: clamp(28px, 4vw, 38px);
-  text-align: center;
-
-  margin: 0 0 17px;
+    color: var(--lp-purple);
+    font-family: Georgia, serif;
+    font-size: clamp(28px, 4vw, 38px);
+    text-align: center;
+    margin: 0 0 17px;
 }
 
 .leadership-page .leadership-bottom p {
-  max-width: 670px;
-  line-height: 1.85;
-  text-align: center;
-
-  margin: 0 auto 26px;
+    max-width: 670px;
+    line-height: 1.85;
+    text-align: center;
+    margin: 0 auto 26px;
 }
 
 .leadership-page .leadership-contact-button {
-  display: inline-block;
-
-  background: var(--lp-teal);
-  color: white;
-
-  padding: 14px 28px;
-  border-radius: 30px;
-
-  text-decoration: none;
-  font-weight: 600;
+    display: inline-block;
+    background: #147b78;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
 }
 
 .leadership-page .leadership-contact-button:hover {
-  background: var(--lp-purple);
+    background: var(--lp-purple);
+}
+
+a:focus-visible {
+    outline: 3px solid #079f9f;
+    outline-offset: 4px;
 }
 
 /* TABLET */
 
 @media (max-width: 850px) {
 
-  .leadership-page .leadership-team-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+    .leadership-page .leadership-team-grid,
+    .leadership-page .leadership-advisor-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+    }
 
-  .leadership-page .leadership-advisor-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+}
+
+/* HEADER MOBILE */
+
+@media (max-width: 768px) {
+
+    .nav .brand-logo {
+        width: 52px;
+        height: 52px;
+    }
+
+    .brand-name {
+        font-size: 14px;
+    }
+
+    .brand-location {
+        font-size: 10px;
+        letter-spacing: 1.2px;
+    }
+
+    .nav .brand {
+        gap: 8px;
+    }
+
 }
 
 /* MOBILE */
 
 @media (max-width: 600px) {
 
-  .leadership-page .leadership-hero {
-    min-height: 260px;
-    padding: 55px 20px;
-  }
+    .leadership-page .leadership-hero {
+        min-height: 260px;
+        padding: 55px 20px;
+    }
 
-  .leadership-page .leadership-hero h1 {
-    font-size: 36px;
-  }
+    .leadership-page .leadership-hero h1 {
+        font-size: 36px;
+    }
 
-  .leadership-page .leadership-hero p {
-    font-size: 15px;
-  }
+    .leadership-page .leadership-hero p {
+        font-size: 15px;
+    }
 
-  .leadership-page .leadership-section {
-    padding: 48px 18px;
-  }
+    .leadership-page .leadership-section {
+        padding: 48px 18px;
+    }
 
-  .leadership-page .leadership-team-grid,
-  .leadership-page .leadership-advisor-grid {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
+    .leadership-page .leadership-team-grid,
+    .leadership-page .leadership-advisor-grid {
+        grid-template-columns: minmax(0, 420px);
+        gap: 24px;
+    }
 
-  .leadership-page .leadership-photo {
-    height: 350px;
-  }
+    .leadership-page .leadership-photo {
+        height: 350px;
+    }
 
-  .leadership-page .leadership-bottom {
-    padding: 55px 20px;
-  }
+    .leadership-page .leadership-info {
+        padding: 24px 20px;
+    }
+
+    .leadership-page .leadership-bottom {
+        padding: 55px 20px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .leadership-page .leadership-card {
+        transition: none;
+    }
+
 }
 
 </style>
@@ -523,617 +521,584 @@ content="Meet the leadership team and advisors of Elara Healthcare LLP, Bengalur
 
 <header>
 
-<nav class="nav">
+    <nav class="nav">
 
-<a class="brand" href="index.html">
+        <a class="brand" href="index.html">
 
-<img
-src="Supportive%20Home%20Care%20Emblem.png"
-alt="Elara Healthcare LLP Logo"
-class="brand-logo">
+            <img
+                src="Supportive%20Home%20Care%20Emblem.png"
+                alt="Maxelaura Healthcare Logo"
+                class="brand-logo">
 
-<span class="brand-text">
-ELARA HEALTHCARE LLP
-<small>BENGALURU</small>
-</span>
+            <div class="brand-text">
 
-</a>
+                <span class="brand-name">
+                    MAXELAURA HEALTHCARE
+                </span>
 
-<div class="links">
+                <span class="brand-location">
+                    BENGALURU
+                </span>
 
-<a href="index.html">Home</a>
+            </div>
 
-<a href="services.html">Services</a>
+        </a>
 
-<a href="about.html">About Us</a>
+        <div class="links">
 
-<a class="active" href="leadership.html">Leadership</a>
+            <a href="index.html">Home</a>
 
-<a class="action" href="request-care.html">Request Care</a>
+            <a href="services.html">Services</a>
 
-<a href="careers.html">Careers</a>
+            <a href="about.html">About Us</a>
 
-<a href="contact.html">Contact</a>
+            <a class="active"
+               href="leadership.html"
+               aria-current="page">
+                Leadership
+            </a>
 
-</div>
+            <a class="action" href="request-care.html">
+                Request Care
+            </a>
 
-</nav>
+            <a href="careers.html">Careers</a>
+
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+    </nav>
 
 </header>
 
 <main class="leadership-page">
 
-<!-- HERO -->
+    <!-- HERO -->
 
-<section class="leadership-hero">
+    <section class="leadership-hero">
 
-<div class="leadership-eyebrow">
-THE PEOPLE BEHIND ELARA
-</div>
+        <div class="leadership-eyebrow">
+            THE PEOPLE BEHIND MAXELAURA
+        </div>
 
-<h1>Meet Our Leadership</h1>
+        <h1>Meet Our Leadership</h1>
 
-<p>
-Guided by experience, strengthened by compassion,
-and united by a commitment to delivering
-dependable, dignified healthcare.
-</p>
+        <p>
+            Guided by experience, strengthened by compassion,
+            and united by a commitment to delivering
+            dependable, dignified healthcare.
+        </p>
 
-</section>
+    </section>
 
-<!-- LEADERSHIP TEAM -->
+    <!-- LEADERSHIP TEAM -->
 
-<section class="leadership-section">
+    <section class="leadership-section">
 
-<div class="leadership-section-heading">
+        <div class="leadership-section-heading">
 
-<h2>Our Leadership Team</h2>
+            <h2>Our Leadership Team</h2>
 
-<p>
-Dedicated professionals shaping the future
-of Elara Healthcare LLP.
-</p>
+            <p>
+                Dedicated professionals shaping the future
+                of Maxelaura Healthcare.
+            </p>
 
-</div>
+        </div>
 
-<div class="leadership-team-grid">
+        <div class="leadership-team-grid">
 
-<!-- DR ANAND -->
+            <!-- DR ANAND -->
 
-<article class="leadership-card">
+            <article class="leadership-card">
 
-<div class="leadership-photo">
+                <div class="leadership-photo">
 
-<img
-src="Anand.jpg"
-alt="Dr. D. N. Anand"
-loading="lazy">
+                    <img
+                        src="Anand.jpg"
+                        alt="Dr. D. N. Anand"
+                        loading="lazy">
 
-</div>
+                </div>
 
-<div class="leadership-info">
+                <div class="leadership-info">
 
-<h3>Dr. D. N. Anand</h3>
+                    <h3>Dr. D. N. Anand</h3>
 
-<div class="leadership-role">
-Managing Director
-</div>
+                    <div class="leadership-role">
+                        Managing Director
+                    </div>
 
-<p class="leadership-intro">
-Healthcare business leader with over 24 years
-of experience in strategic growth, partnerships,
-and international market development.
-</p>
+                    <p class="leadership-intro">
+                        Healthcare business leader with over 24 years
+                        of experience in strategic growth, partnerships,
+                        and international market development.
+                    </p>
 
-<details class="leadership-details">
+                    <details class="leadership-details">
 
-<summary>Learn More</summary>
+                        <summary>Learn More</summary>
 
-<div class="leadership-bio">
+                        <div class="leadership-bio">
 
-<p>
-Dr. D. N. Anand brings more than 24 years
-of experience in healthcare business development,
-strategic leadership, and international market expansion.
-</p>
+                            <p>
+                                Dr. D. N. Anand brings more than 24 years
+                                of experience in healthcare business development,
+                                strategic leadership, and international market expansion.
+                            </p>
 
-<ul>
+                            <ul>
 
-<li>
-Experience across MedTech, medical consumables,
-home healthcare, and elder care.
-</li>
+                                <li>
+                                    Experience across MedTech, medical consumables,
+                                    home healthcare, and elder care.
+                                </li>
 
-<li>
-Supported healthcare expansion across India,
-Sri Lanka, Bangladesh, and Nepal.
-</li>
+                                <li>
+                                    Supported healthcare expansion across India,
+                                    Sri Lanka, Bangladesh, and Nepal.
+                                </li>
 
-<li>
-Recognized for contributions to healthcare.
-</li>
+                                <li>
+                                    Recognized for contributions to healthcare.
+                                </li>
 
-<li>
-Recipient of the Dr. B. R. Ambedkar Award
-for Healthcare Excellence.
-</li>
+                                <li>
+                                    Recipient of the Dr. B. R. Ambedkar Award
+                                    for Healthcare Excellence.
+                                </li>
 
-<li>
-Experience in international strategic partnerships.
-</li>
+                                <li>
+                                    Experience in international strategic partnerships.
+                                </li>
 
-<li>
-Associated with Rotary and humanitarian initiatives.
-</li>
+                                <li>
+                                    Associated with Rotary and humanitarian initiatives.
+                                </li>
 
-</ul>
+                            </ul>
 
-</div>
+                        </div>
 
-</details>
+                    </details>
 
-</div>
+                </div>
 
-</article>
+            </article>
 
-<!-- DR AMUTHA -->
+            <!-- DR AMUTHA -->
 
-<article class="leadership-card">
+            <article class="leadership-card">
 
-<div class="leadership-photo">
+                <div class="leadership-photo">
 
-<img
-src="Amutha%20Mary.jpg"
-alt="Dr. Amutha Mary M"
-loading="lazy">
+                    <img
+                        src="Amutha%20Mary.jpg"
+                        alt="Dr. Amutha Mary M"
+                        loading="lazy">
 
-</div>
+                </div>
 
-<div class="leadership-info">
+                <div class="leadership-info">
 
-<h3>Dr. Amutha Mary M</h3>
+                    <h3>Dr. Amutha Mary M</h3>
 
-<div class="leadership-role">
-Director
-</div>
+                    <div class="leadership-role">
+                        Director
+                    </div>
 
-<p class="leadership-intro">
-Healthcare professional with over 25 years
-of experience in hospital administration,
-healthcare management, and community service.
-</p>
+                    <p class="leadership-intro">
+                        Healthcare professional with over 25 years
+                        of experience in hospital administration,
+                        healthcare management, and community service.
+                    </p>
 
-<details class="leadership-details">
+                    <details class="leadership-details">
 
-<summary>Learn More</summary>
+                        <summary>Learn More</summary>
 
-<div class="leadership-bio">
+                        <div class="leadership-bio">
 
-<p>
-<strong>Qualifications:</strong>
-RN, DHA, MBA, PH
-</p>
+                            <p>
+                                <strong>Qualifications:</strong>
+                                RN, DHA, MBA, PH
+                            </p>
 
-<p>
-Dr. Amutha Mary M has extensive experience
-in healthcare administration, corporate management,
-strategic planning, and healthcare development.
-</p>
+                            <p>
+                                Dr. Amutha Mary M has extensive experience
+                                in healthcare administration, corporate management,
+                                strategic planning, and healthcare development.
+                            </p>
 
-<ul>
+                            <ul>
 
-<li>
-Former Operations Manager in corporate
-healthcare organizations.
-</li>
+                                <li>
+                                    Former Operations Manager in corporate
+                                    healthcare organizations.
+                                </li>
 
-<li>
-Experience in quality management, marketing,
-and business alliances.
-</li>
+                                <li>
+                                    Experience in quality management, marketing,
+                                    and business alliances.
+                                </li>
 
-<li>
-Recipient of a Women Empowerment Award
-from the Tamil Nadu Government.
-</li>
+                                <li>
+                                    Recipient of a Women Empowerment Award
+                                    from the Tamil Nadu Government.
+                                </li>
 
-<li>
-Recognized by Global Human Peace University,
-Delaware, USA.
-</li>
+                                <li>
+                                    Recognized by Global Human Peace University,
+                                    Delaware, USA.
+                                </li>
 
-<li>
-District Reporter, Indian Press Union, Karnataka.
-</li>
+                                <li>
+                                    District Reporter, Indian Press Union, Karnataka.
+                                </li>
 
-<li>
-Contributed to pandemic welfare, disaster relief,
-and community service.
-</li>
+                                <li>
+                                    Contributed to pandemic welfare, disaster relief,
+                                    and community service.
+                                </li>
 
-</ul>
+                            </ul>
 
-</div>
+                        </div>
 
-</details>
+                    </details>
 
-</div>
+                </div>
 
-</article>
+            </article>
 
-<!-- MR ANTONY -->
+            <!-- GODLIVE JYOTHI -->
 
-<article class="leadership-card">
+            <article class="leadership-card">
 
-<div class="leadership-photo">
+                <div class="leadership-photo">
 
-<img
-class="photo-contain"
-src="Antony%20yesudas.jpg"
-alt="Mr. Antony Yesudoss P"
-loading="lazy">
+                    <img
+                        src="Godlive.jpg"
+                        alt="Godlive Jyothi"
+                        loading="lazy">
 
-</div>
+                </div>
 
-<div class="leadership-info">
+                <div class="leadership-info">
 
-<h3>Mr. Antony Yesudoss P</h3>
+                    <h3>Godlive Jyothi</h3>
 
-<div class="leadership-role">
-Director
-</div>
+                    <div class="leadership-role">
+                        Digital Operations &amp; Analytics Manager
+                    </div>
 
-<p class="leadership-intro">
-Supporting Elara Healthcare LLP's leadership
-and its commitment to dependable,
-high-quality healthcare services.
-</p>
+                    <p class="leadership-intro">
+                        Supporting strategic digital initiatives,
+                        operational efficiency, and data-driven
+                        decision-making to strengthen organizational performance.
+                    </p>
 
-<details class="leadership-details">
+                    <details class="leadership-details">
 
-<summary>Learn More</summary>
+                        <summary>Learn More</summary>
 
-<div class="leadership-bio">
+                        <div class="leadership-bio">
 
-<p>
-Detailed professional biography will be added soon.
-</p>
+                            <p>
+                                Godlive Jyothi contributes to Maxelaura Healthcare's
+                                digital operations and organizational development,
+                                aligning technology and analytics with business objectives.
+                            </p>
 
-</div>
+                            <ul>
 
-</details>
+                                <li>
+                                    Digital strategy and operational planning.
+                                </li>
 
-</div>
+                                <li>
+                                    Data analytics, performance reporting,
+                                    and business insights.
+                                </li>
 
-</article>
+                                <li>
+                                    Technology coordination and digital process improvement.
+                                </li>
 
-<!-- GODLIVE JYOTHI -->
+                                <li>
+                                    Operational workflow optimization and efficiency.
+                                </li>
 
-<article class="leadership-card">
+                                <li>
+                                    Supporting informed decision-making
+                                    and organizational growth.
+                                </li>
 
-<div class="leadership-photo">
+                            </ul>
 
-<img
-src="Godlive.jpg"
-alt="Godlive Jyothi"
-loading="lazy">
+                        </div>
 
-</div>
+                    </details>
 
-<div class="leadership-info">
+                </div>
 
-<h3>Godlive Jyothi</h3>
+            </article>
 
-<div class="leadership-role">
-Digital Operations &amp; Analytics Manager
-</div>
+            <!-- LONA SABATINI -->
 
-<p class="leadership-intro">
-Supporting strategic digital initiatives,
-operational efficiency, and data-driven
-decision-making to strengthen organizational performance.
-</p>
+            <article class="leadership-card">
 
-<details class="leadership-details">
+                <div class="leadership-photo">
 
-<summary>Learn More</summary>
+                    <img
+                        src="Lona%20sabatini.JPG"
+                        alt="Lona Sabatini"
+                        loading="lazy">
 
-<div class="leadership-bio">
+                </div>
 
-<p>
-Godlive Jyothi contributes to Elara Healthcare LLP's
-digital operations and organizational development,
-aligning technology and analytics with business objectives.
-</p>
+                <div class="leadership-info">
 
-<ul>
+                    <h3>Lona Sabatini</h3>
 
-<li>
-Digital strategy and operational planning.
-</li>
+                    <div class="leadership-role">
+                        Accounts Manager
+                    </div>
 
-<li>
-Data analytics, performance reporting,
-and business insights.
-</li>
+                    <p class="leadership-intro">
+                        Supporting financial operations,
+                        accounts administration, and responsible
+                        financial coordination within Maxelaura Healthcare.
+                    </p>
 
-<li>
-Technology coordination and digital process improvement.
-</li>
+                    <details class="leadership-details">
 
-<li>
-Operational workflow optimization and efficiency.
-</li>
+                        <summary>Learn More</summary>
 
-<li>
-Supporting informed decision-making
-and organizational growth.
-</li>
+                        <div class="leadership-bio">
 
-</ul>
+                            <p>
+                                As Accounts Manager, Lona Sabatini supports
+                                financial administration, accurate documentation,
+                                and the coordination of accounting activities.
+                            </p>
 
-</div>
+                            <ul>
 
-</details>
+                                <li>
+                                    Managing day-to-day accounting operations
+                                    and financial records.
+                                </li>
 
-</div>
+                                <li>
+                                    Coordinating invoices, billing, and payment processing.
+                                </li>
 
-</article>
+                                <li>
+                                    Monitoring accounts payable and receivable.
+                                </li>
 
-<!-- LONA SABATINI -->
+                                <li>
+                                    Supporting budgeting, expense tracking,
+                                    and financial planning.
+                                </li>
 
-<article class="leadership-card">
+                                <li>
+                                    Preparing financial reports and documentation.
+                                </li>
 
-<div class="leadership-photo">
+                                <li>
+                                    Assisting with account reconciliations.
+                                </li>
 
-<img
-src="Lona%20sabatini.JPG"
-alt="Lona Sabatini"
-loading="lazy">
+                                <li>
+                                    Supporting compliance with accounting procedures.
+                                </li>
 
-</div>
+                            </ul>
 
-<div class="leadership-info">
+                        </div>
 
-<h3>Lona Sabatini</h3>
+                    </details>
 
-<div class="leadership-role">
-Accounts Manager
-</div>
+                </div>
 
-<p class="leadership-intro">
-Supporting financial operations,
-accounts administration, and responsible
-financial coordination within Elara Healthcare LLP.
-</p>
+            </article>
 
-<details class="leadership-details">
+        </div>
 
-<summary>Learn More</summary>
+    </section>
 
-<div class="leadership-bio">
+    <!-- ADVISORY TEAM -->
 
-<p>
-As Accounts Manager, Lona Sabatini supports
-financial administration, accurate documentation,
-and the coordination of accounting activities.
-</p>
+    <section class="leadership-advisors">
 
-<ul>
+        <div class="leadership-section">
 
-<li>
-Managing day-to-day accounting operations
-and financial records.
-</li>
+            <div class="leadership-section-heading">
 
-<li>
-Coordinating invoices, billing, and payment processing.
-</li>
+                <h2>Our Advisors</h2>
 
-<li>
-Monitoring accounts payable and receivable.
-</li>
+                <p>
+                    Experienced professionals providing guidance,
+                    knowledge, and valuable perspectives.
+                </p>
 
-<li>
-Supporting budgeting, expense tracking,
-and financial planning.
-</li>
+            </div>
 
-<li>
-Preparing financial reports and documentation.
-</li>
+            <div class="leadership-advisor-grid">
 
-<li>
-Assisting with account reconciliations.
-</li>
+                <!-- DR APPACHE GOWDA -->
 
-<li>
-Supporting compliance with accounting procedures.
-</li>
+                <article class="leadership-card">
 
-</ul>
+                    <div class="leadership-photo">
 
-</div>
+                        <img
+                            src="Apache.JPG"
+                            alt="Dr. Appache Gowda"
+                            loading="lazy">
 
-</details>
+                    </div>
 
-</div>
+                    <div class="leadership-info">
 
-</article>
+                        <span class="leadership-advisor-tag">
+                            ADVISORY TEAM
+                        </span>
 
-</div>
+                        <h3>Dr. Appache Gowda</h3>
 
-</section>
+                        <div class="leadership-role">
+                            Senior Medical Advisor
+                        </div>
 
-<!-- ADVISORY TEAM -->
+                        <p class="leadership-intro">
+                            Serving as Senior Medical Advisor
+                            to Maxelaura Healthcare.
+                        </p>
 
-<section class="leadership-advisors">
+                        <details class="leadership-details">
 
-<div class="leadership-section">
+                            <summary>Learn More</summary>
 
-<div class="leadership-section-heading">
+                            <div class="leadership-bio">
 
-<h2>Our Advisors</h2>
+                                <p>
+                                    Detailed professional biography will be added soon.
+                                </p>
 
-<p>
-Experienced professionals providing guidance,
-knowledge, and valuable perspectives.
-</p>
+                            </div>
 
-</div>
+                        </details>
 
-<div class="leadership-advisor-grid">
+                    </div>
 
-<!-- DR APPACHE GOWDA -->
+                </article>
 
-<article class="leadership-card">
+                <!-- LT COL DIVAKARA NAIDU -->
 
-<div class="leadership-photo">
+                <article class="leadership-card">
 
-<img
-src="Apache.JPG"
-alt="Dr. Appache Gowda"
-loading="lazy">
+                    <div class="leadership-photo">
 
-</div>
+                        <img
+                            src="Diwakar.jpg"
+                            alt="Lt Col Divakara Naidu"
+                            loading="lazy">
 
-<div class="leadership-info">
+                    </div>
 
-<span class="leadership-advisor-tag">
-ADVISORY TEAM
-</span>
+                    <div class="leadership-info">
 
-<h3>Dr. Appache Gowda</h3>
+                        <span class="leadership-advisor-tag">
+                            ADVISORY TEAM
+                        </span>
 
-<div class="leadership-role">
-Senior Medical Advisor
-</div>
+                        <h3>Lt Col Divakara Naidu</h3>
 
-<p class="leadership-intro">
-Serving as Senior Medical Advisor
-to Elara Healthcare LLP.
-</p>
+                        <div class="leadership-role">
+                            Advisor
+                        </div>
 
-<details class="leadership-details">
+                        <p class="leadership-intro">
+                            Soldier, leader, mentor, and humanitarian,
+                            guided by service, honour, discipline,
+                            compassion, and commitment.
+                        </p>
 
-<summary>Learn More</summary>
+                        <details class="leadership-details">
 
-<div class="leadership-bio">
+                            <summary>Learn More</summary>
 
-<p>
-Detailed professional biography will be added soon.
-</p>
+                            <div class="leadership-bio">
 
-</div>
+                                <p>
+                                    Lt Col Divakara Naidu brings a leadership
+                                    philosophy rooted in service, honour, and commitment.
+                                </p>
 
-</details>
+                                <ul>
 
-</div>
+                                    <li>
+                                        Soldier, leader, mentor, and humanitarian.
+                                    </li>
 
-</article>
+                                    <li>
+                                        Emphasizes discipline, compassion,
+                                        and empathy in leadership.
+                                    </li>
 
-<!-- LT COL DIVAKARA NAIDU -->
+                                    <li>
+                                        Passionate about supporting people and communities.
+                                    </li>
 
-<article class="leadership-card">
+                                    <li>
+                                        Encourages courage and resilience during adversity.
+                                    </li>
 
-<div class="leadership-photo">
+                                    <li>
+                                        Inspires others through purposeful leadership and service.
+                                    </li>
 
-<img
-src="Diwakar.jpg"
-alt="Lt Col Divakara Naidu"
-loading="lazy">
+                                </ul>
 
-</div>
+                            </div>
 
-<div class="leadership-info">
+                        </details>
 
-<span class="leadership-advisor-tag">
-ADVISORY TEAM
-</span>
+                    </div>
 
-<h3>Lt Col Divakara Naidu</h3>
+                </article>
 
-<div class="leadership-role">
-Advisor
-</div>
+            </div>
 
-<p class="leadership-intro">
-Soldier, leader, mentor, and humanitarian,
-guided by service, honour, discipline,
-compassion, and commitment.
-</p>
+        </div>
 
-<details class="leadership-details">
+    </section>
 
-<summary>Learn More</summary>
+    <!-- CONTACT SECTION -->
 
-<div class="leadership-bio">
+    <section class="leadership-bottom">
 
-<p>
-Lt Col Divakara Naidu brings a leadership
-philosophy rooted in service, honour, and commitment.
-</p>
+        <h2>Compassion. Trust. Care.</h2>
 
-<ul>
+        <p>
+            Together, our leadership and advisors
+            are committed to strengthening the quality
+            and accessibility of home healthcare.
+        </p>
 
-<li>
-Soldier, leader, mentor, and humanitarian.
-</li>
+        <a
+            class="leadership-contact-button"
+            href="contact.html">
 
-<li>
-Emphasizes discipline, compassion,
-and empathy in leadership.
-</li>
+            Get in Touch
 
-<li>
-Passionate about supporting people and communities.
-</li>
+        </a>
 
-<li>
-Encourages courage and resilience during adversity.
-</li>
-
-<li>
-Inspires others through purposeful leadership and service.
-</li>
-
-</ul>
-
-</div>
-
-</details>
-
-</div>
-
-</article>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- CONTACT SECTION -->
-
-<section class="leadership-bottom">
-
-<h2>Compassion. Trust. Care.</h2>
-
-<p>
-Together, our leadership and advisors
-are committed to strengthening the quality
-and accessibility of home healthcare.
-</p>
-
-<a
-class="leadership-contact-button"
-href="contact.html">
-
-Get in Touch
-
-</a>
-
-</section>
+    </section>
 
 </main>
 
@@ -1141,36 +1106,36 @@ Get in Touch
 
 <footer>
 
-<div class="wrap">
+    <div class="wrap">
 
-<img
-src="Supportive%20Home%20Care%20Emblem.png"
-alt="Elara Healthcare LLP Logo"
-class="footer-logo">
+        <img
+            src="Supportive%20Home%20Care%20Emblem.png"
+            alt="Maxelaura Healthcare Logo"
+            class="footer-logo">
 
-<div>
+        <div>
 
-<strong>
-ELARA HEALTHCARE LLP
-</strong>
+            <strong>
+                MAXELAURA HEALTHCARE
+            </strong>
 
-</div>
+        </div>
 
-<p>
-Home healthcare with compassion,
-dignity and respect.
-</p>
+        <p>
+            Home healthcare with compassion,
+            dignity and respect.
+        </p>
 
-<p>
-Indiranagar, Bengaluru,
-Karnataka, India
-</p>
+        <p>
+            Indiranagar, Bengaluru,
+            Karnataka, India
+        </p>
 
-<small>
-© 2026 Elara Healthcare LLP. All rights reserved.
-</small>
+        <small>
+            &copy; 2026 Maxelaura Healthcare. All rights reserved.
+        </small>
 
-</div>
+    </div>
 
 </footer>
 
