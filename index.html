@@ -5,19 +5,38 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Home | Elara Healthcare LLP</title>
+    <title>Home | Maxelaura Healthcare</title>
 
-    <meta name="description" content="Elara Healthcare LLP offers compassionate home healthcare services in Bengaluru.">
+    <meta name="description" content="Maxelaura Healthcare provides compassionate and personalized home healthcare services in Bengaluru, including nursing care, elder care, doctor visits and rehabilitation.">
+
+    <meta name="theme-color" content="#68208c">
 
     <link rel="stylesheet" href="style.css">
 
     <link rel="icon" type="image/png" href="Supportive%20Home%20Care%20Emblem.png">
 
     <style>
+
+        :root {
+            --max-purple: #68208c;
+            --max-dark-purple: #471365;
+            --max-teal: #079f9f;
+            --max-whatsapp: #128c4a;
+            --max-text: #30263b;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            -webkit-font-smoothing: antialiased;
+        }
+
         .nav .brand {
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 12px;
             text-decoration: none;
             flex-shrink: 0;
         }
@@ -42,8 +61,8 @@
         .brand-name {
             font-size: 17px;
             font-weight: 800;
-            color: #68208c;
-            letter-spacing: 0.4px;
+            color: var(--max-purple);
+            letter-spacing: 0.3px;
             white-space: nowrap;
             line-height: 1.3;
         }
@@ -51,12 +70,167 @@
         .brand-location {
             font-size: 11px;
             font-weight: 600;
-            color: #079f9f;
-            letter-spacing: 2px;
-            margin-top: 4px;
+            color: var(--max-teal);
+            letter-spacing: 1.8px;
+            margin-top: 5px;
+        }
+
+        .hero-copy h1 {
+            line-height: 1.15;
+            letter-spacing: -1px;
+        }
+
+        .hero-copy p {
+            line-height: 1.8;
+        }
+
+        .hero-copy .buttons {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .hero-image img {
+            width: 100%;
+            display: block;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+
+        .home-whatsapp {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: var(--max-whatsapp);
+            color: #ffffff !important;
+            padding: 14px 22px;
+            border-radius: 9px;
+            font-size: 14px;
+            font-weight: 700;
+            text-decoration: none;
+            line-height: 1.4;
+            transition: background 0.2s ease,
+                        transform 0.2s ease;
+        }
+
+        .home-whatsapp:hover {
+            background: #08733b;
+            transform: translateY(-2px);
+        }
+
+        .whatsapp-icon {
+            width: 22px;
+            height: 22px;
+            fill: currentColor;
+            flex-shrink: 0;
+        }
+
+        .contact-note {
+            display: block;
+            margin-top: 18px;
+            font-size: 13px;
+            color: #655c6c;
+            line-height: 1.6;
+        }
+
+        .values .tile {
+            border-radius: 16px;
+            transition: transform 0.2s ease,
+                        box-shadow 0.2s ease;
+        }
+
+        .values .tile:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 28px rgba(71, 19, 101, 0.08);
+        }
+
+        .value-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 48px;
+            height: 48px;
+            border-radius: 13px;
+            background: #f4ebfa;
+            color: var(--max-purple);
+            margin-bottom: 12px;
+        }
+
+        .value-icon svg {
+            width: 25px;
+            height: 25px;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 1.7;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .cta-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 24px;
+        }
+
+        .floating-whatsapp {
+            position: fixed;
+            right: 24px;
+            bottom: 24px;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: #25d366;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.20);
+            z-index: 9999;
+            transition: transform 0.2s ease,
+                        background 0.2s ease;
+        }
+
+        .floating-whatsapp:hover {
+            background: #128c4a;
+            transform: translateY(-3px);
+        }
+
+        .floating-whatsapp svg {
+            width: 33px;
+            height: 33px;
+            fill: currentColor;
+        }
+
+        .whatsapp-tooltip {
+            position: absolute;
+            right: 72px;
+            background: #ffffff;
+            color: var(--max-text);
+            padding: 10px 15px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            white-space: nowrap;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.10);
+        }
+
+        a:focus-visible {
+            outline: 3px solid var(--max-teal);
+            outline-offset: 4px;
+        }
+
+        footer {
+            padding-bottom: 85px;
         }
 
         @media (max-width: 768px) {
+
             .nav .brand-logo {
                 width: 52px;
                 height: 52px;
@@ -68,18 +242,95 @@
 
             .brand-location {
                 font-size: 10px;
+                letter-spacing: 1.2px;
             }
 
             .nav .brand {
                 gap: 8px;
             }
+
+            .hero-copy h1 {
+                font-size: clamp(30px, 7vw, 42px);
+                letter-spacing: -0.5px;
+            }
+
+            .hero-copy .buttons {
+                gap: 10px;
+            }
+
+            .hero-image img {
+                border-radius: 14px;
+            }
+
+            .floating-whatsapp {
+                width: 54px;
+                height: 54px;
+                right: 16px;
+                bottom: 16px;
+            }
+
+            .floating-whatsapp svg {
+                width: 29px;
+                height: 29px;
+            }
+
+            .whatsapp-tooltip {
+                display: none;
+            }
         }
+
+        @media (max-width: 480px) {
+
+            .hero-copy .buttons {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .hero-copy .buttons a {
+                text-align: center;
+                justify-content: center;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: stretch;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            html {
+                scroll-behavior: auto;
+            }
+
+            .home-whatsapp,
+            .floating-whatsapp,
+            .values .tile {
+                transition: none;
+            }
+        }
+
     </style>
 </head>
 
 <body>
 
+<!-- Reusable WhatsApp icon -->
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     style="position:absolute;width:0;height:0;overflow:hidden;"
+     aria-hidden="true">
+
+    <symbol id="whatsapp-symbol" viewBox="0 0 24 24">
+
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.372-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479s1.065 2.876 1.213 3.074c.149.199 2.095 3.2 5.076 4.487.709.306 1.262.489 1.693.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12.004 21.8h-.004a9.87 9.87 0 01-5.031-1.377l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.25c.001-5.45 4.436-9.883 9.887-9.883a9.82 9.82 0 016.988 2.9 9.825 9.825 0 012.894 6.99c-.002 5.45-4.437 9.884-9.885 9.884zM20.42 3.58A11.82 11.82 0 0012.005.1C5.45.1.116 5.433.113 11.99c0 2.096.547 4.142 1.588 5.945L.014 24l6.304-1.654a11.89 11.89 0 005.682 1.447h.005c6.554 0 11.89-5.334 11.893-11.891a11.82 11.82 0 00-3.478-8.322z"/>
+
+    </symbol>
+
+</svg>
+
 <header>
+
     <nav class="nav">
 
         <a class="brand" href="index.html">
@@ -87,42 +338,59 @@
             <img
                 class="brand-logo"
                 src="Supportive%20Home%20Care%20Emblem.png"
-                alt="Elara Healthcare LLP Logo"
+                alt="Maxelaura Healthcare Logo"
             >
 
             <div class="brand-text">
+
                 <span class="brand-name">
-                    ELARA HEALTHCARE LLP
+                    MAXELAURA HEALTHCARE
                 </span>
 
                 <span class="brand-location">
                     BENGALURU
                 </span>
+
             </div>
 
         </a>
 
         <div class="links">
-            <a class="active" href="index.html">Home</a>
+
+            <a class="active" href="index.html" aria-current="page">
+                Home
+            </a>
+
             <a href="services.html">Services</a>
+
             <a href="about.html">About Us</a>
+
             <a href="leadership.html">Leadership</a>
-            <a class="action" href="request-care.html">Request Care</a>
+
+            <a class="action" href="request-care.html">
+                Request Care
+            </a>
+
             <a href="careers.html">Careers</a>
+
             <a href="contact.html">Contact</a>
+
         </div>
 
     </nav>
+
 </header>
 
 <main>
+
+    <!-- HERO SECTION -->
 
     <section class="hero">
 
         <div class="hero-copy">
 
             <div class="eyebrow">
-                ELARA HEALTHCARE LLP · HOME CARE
+                MAXELAURA HEALTHCARE · SUPPORTIVE HOME CARE
             </div>
 
             <h1>
@@ -141,11 +409,29 @@
                     Request Care
                 </a>
 
+                <a class="home-whatsapp"
+                   href="https://wa.me/message/RUPXGM5BZYWVI1"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <svg class="whatsapp-icon" aria-hidden="true">
+                        <use href="#whatsapp-symbol"></use>
+                    </svg>
+
+                    Chat on WhatsApp
+
+                </a>
+
                 <a class="button outline" href="services.html">
                     Explore Our Services
                 </a>
 
             </div>
+
+            <span class="contact-note">
+                Speak with our care team to discuss your
+                home healthcare needs in Bengaluru.
+            </span>
 
         </div>
 
@@ -153,35 +439,89 @@
 
             <img
                 src="Elara_Nurse_Photo_Sharpened.jpg"
-                alt="Compassionate home healthcare by Elara Healthcare LLP"
+                alt="Compassionate nursing and home healthcare"
+                fetchpriority="high"
             >
 
         </div>
 
     </section>
 
+    <!-- OUR VALUES -->
+
     <section class="values">
 
         <div class="wrap grid">
 
             <div class="tile">
+
+                <div class="value-icon">
+
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+
+                        <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8z"/>
+
+                    </svg>
+
+                </div>
+
                 <h3>Compassionate Approach</h3>
-                <p>Care grounded in kindness and respect.</p>
+
+                <p>
+                    Care grounded in kindness and respect.
+                </p>
+
             </div>
 
             <div class="tile">
+
+                <div class="value-icon">
+
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+
+                        <circle cx="12" cy="7" r="4"/>
+
+                    </svg>
+
+                </div>
+
                 <h3>Personalized Support</h3>
-                <p>Focused on individual needs and comfort.</p>
+
+                <p>
+                    Focused on individual needs and comfort.
+                </p>
+
             </div>
 
             <div class="tile">
+
+                <div class="value-icon">
+
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+
+                        <path d="M3 10l9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/>
+
+                        <path d="M9 21v-7h6v7"/>
+
+                    </svg>
+
+                </div>
+
                 <h3>Care at Home</h3>
-                <p>Support in familiar surroundings.</p>
+
+                <p>
+                    Support in familiar surroundings.
+                </p>
+
             </div>
 
         </div>
 
     </section>
+
+    <!-- WELCOME SECTION -->
 
     <section class="section">
 
@@ -190,7 +530,7 @@
             <div>
 
                 <div class="eyebrow">
-                    WELCOME TO ELARA
+                    WELCOME TO MAXELAURA
                 </div>
 
                 <h2>Care that feels personal.</h2>
@@ -200,7 +540,7 @@
             <div>
 
                 <p>
-                    Elara Healthcare LLP is a Bengaluru-based
+                    Maxelaura Healthcare is a Bengaluru-based
                     home healthcare organization supporting
                     individuals and families with thoughtful,
                     dependable care.
@@ -214,7 +554,7 @@
                 </p>
 
                 <a class="button alt" href="about.html">
-                    About Elara
+                    About Maxelaura
                 </a>
 
             </div>
@@ -222,6 +562,8 @@
         </div>
 
     </section>
+
+    <!-- CONTACT SECTION -->
 
     <section class="cta">
 
@@ -238,19 +580,38 @@
             the home healthcare services available.
         </p>
 
-        <a class="button" href="request-care.html">
-            Request Care
-        </a>
+        <div class="cta-buttons">
+
+            <a class="button" href="request-care.html">
+                Request Care
+            </a>
+
+            <a class="home-whatsapp"
+               href="https://wa.me/message/RUPXGM5BZYWVI1"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <svg class="whatsapp-icon" aria-hidden="true">
+                    <use href="#whatsapp-symbol"></use>
+                </svg>
+
+                Chat on WhatsApp
+
+            </a>
+
+        </div>
 
     </section>
 
 </main>
 
+<!-- FOOTER -->
+
 <footer>
 
     <div class="wrap">
 
-        <strong>ELARA HEALTHCARE LLP</strong>
+        <strong>MAXELAURA HEALTHCARE</strong>
 
         <p>
             Home healthcare with compassion, dignity and respect.
@@ -261,12 +622,30 @@
         </p>
 
         <small>
-            &copy; 2026 Elara Healthcare LLP
+            &copy; 2026 Maxelaura Healthcare
         </small>
 
     </div>
 
 </footer>
+
+<!-- FLOATING WHATSAPP BUTTON -->
+
+<a class="floating-whatsapp"
+   href="https://wa.me/message/RUPXGM5BZYWVI1"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Contact Maxelaura Healthcare on WhatsApp">
+
+    <span class="whatsapp-tooltip" aria-hidden="true">
+        Need help? Chat with us
+    </span>
+
+    <svg aria-hidden="true">
+        <use href="#whatsapp-symbol"></use>
+    </svg>
+
+</a>
 
 </body>
 </html>
