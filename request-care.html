@@ -2,1031 +2,663 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Request Care | Elara Healthcare LLP</title>
-
-<meta name="description"
-content="Request personalized home healthcare services from Elara Healthcare LLP in Bengaluru.">
-
+<title>Request Care | Maxelaura Healthcare</title>
+<meta name="description" content="Request personalized home healthcare services from Maxelaura Healthcare in Bengaluru.">
 <link rel="stylesheet" href="style.css">
-
-<link rel="icon" type="image/png" href="Supportive%20Home%20Care%20Emblem.png">
+<link rel="icon" href="Supportive%20Home%20Care%20Emblem.png">
 
 <style>
-
-/* HEADER BRANDING */
-
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  text-decoration: none;
+:root {
+  --purple:#68208c;
+  --teal:#147b78;
+  --background:#faf8fc;
+  --lavender:#f4ebfa;
+  --text:#514b55;
+  --border:#e9e1ee;
 }
 
-.brand-logo {
-  width: 60px;
-  height: 60px;
-  object-fit: contain;
-  flex-shrink: 0;
-  background: transparent;
-  border: none;
-  box-shadow: none;
+* {box-sizing:border-box;}
+body {margin:0;}
+
+.nav .brand {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  text-decoration:none;
+}
+
+.nav .brand-logo {
+  width:68px;
+  height:68px;
+  object-fit:contain;
+  background:transparent;
+  border:none;
+  box-shadow:none;
 }
 
 .brand-text {
-  display: flex;
-  flex-direction: column;
-  color: #593b77;
-  font-size: 15px;
-  font-weight: 600;
-  letter-spacing: 1.3px;
-  white-space: nowrap;
+  display:flex;
+  flex-direction:column;
 }
 
-.brand-text small {
-  display: block;
-  color: #147b78;
-  font-size: 10px;
-  letter-spacing: 3px;
-  margin-top: 5px;
+.brand-name {
+  color:var(--purple);
+  font-size:17px;
+  font-weight:800;
+  white-space:nowrap;
+}
+
+.brand-location {
+  color:var(--teal);
+  font-size:11px;
+  letter-spacing:1.8px;
+  margin-top:5px;
+}
+
+.care-page {
+  background:var(--background);
+  color:var(--text);
+}
+
+.care-hero {
+  text-align:center;
+  padding:65px 22px;
+  background:linear-gradient(135deg,#f6eef9,#edf9f7);
+}
+
+.eyebrow {
+  color:var(--teal);
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:2px;
+  margin-bottom:16px;
+}
+
+.care-hero h1 {
+  font-family:Georgia,serif;
+  font-size:clamp(34px,5vw,52px);
+  color:var(--purple);
+  margin:0 0 20px;
+}
+
+.care-hero p {
+  max-width:700px;
+  margin:auto;
+  font-size:16px;
+  line-height:1.8;
+}
+
+.care-layout {
+  max-width:1200px;
+  margin:auto;
+  padding:65px 22px;
+  display:grid;
+  grid-template-columns:.85fr 1.15fr;
+  gap:45px;
+  align-items:start;
+}
+
+.care-info h2,
+.care-form-panel h2 {
+  color:var(--purple);
+  font-family:Georgia,serif;
+  font-size:32px;
+  margin:0 0 20px;
+}
+
+.care-info p {
+  font-size:15px;
+  line-height:1.85;
+}
+
+.info-card {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:22px;
+  margin-top:18px;
+  display:flex;
+  align-items:flex-start;
+  gap:15px;
+}
+
+.info-icon {
+  width:44px;
+  height:44px;
+  flex-shrink:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:12px;
+  background:var(--lavender);
+  color:var(--purple);
+}
+
+.info-icon svg {
+  width:24px;
+  height:24px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.8;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+.info-card h3 {
+  color:var(--purple);
+  font-size:18px;
+  margin:0 0 8px;
+}
+
+.info-card p {
+  margin:0;
+  font-size:14px;
+}
+
+.direct-contact {
+  background:#e8f7f6;
+  padding:25px;
+  border-radius:16px;
+  margin-top:25px;
+}
+
+.direct-contact h3 {
+  color:var(--teal);
+  font-family:Georgia,serif;
+  margin:0 0 15px;
+  font-size:23px;
+}
+
+.care-actions {
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:20px;
+}
+
+.care-button {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  background:var(--purple);
+  color:white;
+  padding:13px 23px;
+  border-radius:28px;
+  font-size:14px;
+  font-weight:700;
+  text-decoration:none;
+}
+
+.care-button.whatsapp {
+  background:#128c4a;
+}
+
+.care-button:hover {
+  opacity:.9;
+}
+
+.care-form-panel {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:22px;
+  padding:34px;
+  box-shadow:0 10px 30px rgba(69,43,89,.07);
+}
+
+.form-description {
+  font-size:14px;
+  line-height:1.8;
+  margin-bottom:25px;
+}
+
+.care-form {
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+.form-field {
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  min-width:0;
+}
+
+.form-field label {
+  font-size:14px;
+  font-weight:600;
+  color:var(--purple);
+}
+
+.required {color:#b64040;}
+
+.care-form input:not([type="checkbox"]),
+.care-form select,
+.care-form textarea {
+  width:100%;
+  min-width:0;
+  padding:13px 14px;
+  border:1px solid #ded5e4;
+  border-radius:10px;
+  background:#fcfbfd;
+  color:#30263b;
+  font-family:inherit;
+  font-size:16px;
+}
+
+.care-form textarea {
+  min-height:115px;
+  resize:vertical;
+}
+
+.care-form input:focus,
+.care-form select:focus,
+.care-form textarea:focus {
+  outline:2px solid var(--teal);
+  outline-offset:1px;
+}
+
+.form-row {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:16px;
+}
+
+.consent {
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  font-size:13px;
+  line-height:1.7;
+}
+
+.consent input {
+  width:17px;
+  height:17px;
+  flex-shrink:0;
+  accent-color:var(--teal);
+}
+
+.submit-button {
+  width:100%;
+  border:none;
+  border-radius:28px;
+  padding:15px 22px;
+  background:var(--purple);
+  color:white;
+  font-family:inherit;
+  font-size:15px;
+  font-weight:700;
+  cursor:pointer;
+}
+
+.submit-button:hover {background:var(--teal);}
+.submit-button:disabled {opacity:.6;cursor:not-allowed;}
+
+.feedback {
+  display:none;
+  padding:15px;
+  border-radius:10px;
+  font-size:14px;
+  line-height:1.7;
+}
+
+.feedback.success {
+  display:block;
+  background:#e7f6ed;
+  color:#17634d;
+}
+
+.feedback.error {
+  display:block;
+  background:#fff0f0;
+  color:#9e3535;
+}
+
+.feedback.pending {
+  display:block;
+  background:var(--lavender);
+  color:var(--purple);
+}
+
+.notice {
+  font-size:12px;
+  color:#756c7c;
+  line-height:1.8;
+}
+
+.honeypot {
+  position:absolute;
+  left:-9999px;
+  width:1px;
+  height:1px;
+  overflow:hidden;
 }
 
 .footer-logo {
-  width: 75px;
-  height: 75px;
-  object-fit: contain;
-  margin-bottom: 15px;
-  background: transparent;
-  border: none;
-  box-shadow: none;
+  width:75px;
+  height:75px;
+  object-fit:contain;
+  margin-bottom:15px;
+  background:transparent;
+  border:none;
+  box-shadow:none;
 }
 
-@media (max-width: 768px) {
+.whatsapp-float {
+  position:fixed;
+  bottom:22px;
+  right:22px;
+  z-index:999;
+  background:#128c4a;
+  color:white;
+  width:58px;
+  height:58px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  box-shadow:0 5px 20px #0003;
+}
 
-  .brand-logo {
-    width: 45px;
-    height: 45px;
+.whatsapp-float svg {
+  width:30px;
+  height:30px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.8;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+@media(max-width:850px) {
+  .care-layout {
+    grid-template-columns:1fr;
+    max-width:720px;
+    gap:30px;
+    padding:40px 20px;
   }
 
-  .brand-text {
-    font-size: 12px;
-    letter-spacing: 0.8px;
-  }
-
-  .brand-text small {
-    font-size: 9px;
-    letter-spacing: 2px;
-  }
-
-  .brand {
-    gap: 8px;
-  }
+  .care-form-panel {grid-row:1;}
 }
 
-/* REQUEST CARE PAGE */
-
-.care-page {
-  --care-purple: #593b77;
-  --care-teal: #147b78;
-  --care-cream: #faf8f4;
-  --care-lavender: #f2edf6;
-  --care-text: #514b55;
-  --care-border: #e5dce9;
-
-  background: var(--care-cream);
-  color: var(--care-text);
+@media(max-width:768px) {
+  .nav .brand-logo {width:52px;height:52px;}
+  .brand-name {font-size:14px;}
+  .brand-location {font-size:10px;}
 }
 
-.care-page *,
-.care-page *::before,
-.care-page *::after {
-  box-sizing: border-box;
+@media(max-width:600px) {
+  .care-hero {padding:45px 18px;}
+  .care-form-panel {padding:24px 20px;}
+  .form-row {grid-template-columns:1fr;}
+  .care-actions {flex-direction:column;}
+  .care-info h2,.care-form-panel h2 {font-size:27px;}
+  footer {padding-bottom:85px;}
 }
-
-/* HERO SECTION */
-
-.care-page .care-hero {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  min-height: 280px;
-  padding: 65px 22px;
-  margin: 0;
-  text-align: center;
-  background: linear-gradient(
-    135deg,
-    #f6eef9,
-    #edf9f7
-  );
-}
-
-.care-page .care-eyebrow {
-  color: var(--care-teal);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 2.5px;
-  text-transform: uppercase;
-  margin-bottom: 16px;
-}
-
-.care-page .care-hero h1 {
-  display: block;
-  width: 100%;
-  max-width: 850px;
-  color: var(--care-purple);
-  font-family: Georgia, serif;
-  font-size: clamp(34px, 5vw, 52px);
-  line-height: 1.25;
-  text-align: center;
-  margin: 0 auto 18px;
-}
-
-.care-page .care-hero p {
-  display: block;
-  width: 100%;
-  max-width: 690px;
-  margin: 0 auto;
-  font-size: 16px;
-  line-height: 1.85;
-  text-align: center;
-  color: var(--care-text);
-}
-
-/* MAIN CONTENT */
-
-.care-page .care-content {
-  display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
-  align-items: start;
-  gap: 55px;
-  max-width: 1200px;
-  width: 100%;
-  margin: 0 auto;
-  padding: 65px 25px 85px;
-}
-
-/* LEFT SIDE */
-
-.care-page .care-information {
-  min-width: 0;
-  padding-top: 18px;
-}
-
-.care-page .care-information h2 {
-  font-family: Georgia, serif;
-  color: var(--care-purple);
-  font-size: 36px;
-  line-height: 1.3;
-  margin: 0 0 22px;
-}
-
-.care-page .care-information > p {
-  font-size: 15px;
-  line-height: 1.9;
-  margin: 0 0 18px;
-}
-
-/* INFORMATION CARDS */
-
-.care-page .care-info-card {
-  display: flex;
-  align-items: flex-start;
-  gap: 15px;
-  background: #ffffff;
-  border: 1px solid var(--care-border);
-  border-radius: 15px;
-  padding: 20px;
-  margin-top: 18px;
-}
-
-.care-page .care-info-icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 46px;
-  height: 46px;
-  min-width: 46px;
-  border-radius: 12px;
-  color: var(--care-purple);
-  background: var(--care-lavender);
-}
-
-.care-page .care-info-icon svg {
-  width: 25px;
-  height: 25px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.8;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.care-page .care-info-card h3 {
-  color: var(--care-purple);
-  font-family: Georgia, serif;
-  font-size: 19px;
-  margin: 0 0 8px;
-}
-
-.care-page .care-info-card p {
-  font-size: 14px;
-  line-height: 1.75;
-  margin: 0;
-}
-
-/* WHATSAPP SECTION */
-
-.care-page .care-whatsapp {
-  background: #e9f5f1;
-  border: 1px solid #d5e9e3;
-  border-radius: 16px;
-  padding: 25px;
-  margin-top: 25px;
-}
-
-.care-page .care-whatsapp h3 {
-  font-family: Georgia, serif;
-  font-size: 23px;
-  color: var(--care-teal);
-  margin: 0 0 12px;
-}
-
-.care-page .care-whatsapp p {
-  font-size: 14px;
-  line-height: 1.8;
-  margin: 0 0 20px;
-}
-
-.care-page .care-whatsapp-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 9px;
-  background: var(--care-teal);
-  color: white;
-  border-radius: 28px;
-  padding: 13px 23px;
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 600;
-}
-
-.care-page .care-whatsapp-button:hover {
-  background: var(--care-purple);
-}
-
-/* RIGHT SIDE FORM */
-
-.care-page .care-form-panel {
-  width: 100%;
-  min-width: 0;
-  background: white;
-  border: 1px solid var(--care-border);
-  border-radius: 22px;
-  padding: 36px;
-  box-shadow: 0 10px 30px rgba(69,43,89,.07);
-}
-
-.care-page .care-form-panel h2 {
-  color: var(--care-purple);
-  font-family: Georgia, serif;
-  font-size: 30px;
-  line-height: 1.3;
-  margin: 0 0 12px;
-}
-
-.care-page .care-form-description {
-  color: var(--care-text);
-  font-size: 14px;
-  line-height: 1.8;
-  margin: 0 0 25px;
-}
-
-/* FORM FIELDS */
-
-.care-page .entry-form {
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-  gap: 19px;
-}
-
-.care-page .form-field {
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-  gap: 8px;
-}
-
-.care-page .form-field label {
-  color: var(--care-purple);
-  font-size: 14px;
-  font-weight: 600;
-}
-
-.care-page .required {
-  color: #b64040;
-}
-
-.care-page .entry-form input:not([type="checkbox"]),
-.care-page .entry-form select,
-.care-page .entry-form textarea {
-  display: block;
-  width: 100%;
-  min-width: 0;
-  background: #fcfbfd;
-  color: #403a44;
-  border: 1px solid #ded5e4;
-  border-radius: 10px;
-  padding: 13px 14px;
-  font-family: inherit;
-  font-size: 14px;
-  outline: none;
-}
-
-.care-page .entry-form input:focus,
-.care-page .entry-form select:focus,
-.care-page .entry-form textarea:focus {
-  border-color: var(--care-teal);
-  box-shadow: 0 0 0 3px rgba(20,123,120,.10);
-}
-
-.care-page .entry-form textarea {
-  min-height: 115px;
-  resize: vertical;
-}
-
-.care-page .entry-form input::placeholder,
-.care-page .entry-form textarea::placeholder {
-  color: #928b96;
-}
-
-/* CONSENT */
-
-.care-page .care-consent {
-  display: flex;
-  align-items: flex-start;
-  gap: 11px;
-  color: var(--care-text);
-  font-size: 13px;
-  line-height: 1.75;
-}
-
-.care-page .care-consent input {
-  width: 17px;
-  height: 17px;
-  min-width: 17px;
-  margin-top: 3px;
-  accent-color: var(--care-teal);
-}
-
-/* SUBMIT BUTTON */
-
-.care-page .care-submit {
-  display: block;
-  width: 100%;
-  background: var(--care-purple);
-  color: white;
-  border: none;
-  border-radius: 28px;
-  padding: 15px 25px;
-  font-family: inherit;
-  font-size: 15px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: background .2s ease;
-}
-
-.care-page .care-submit:hover {
-  background: var(--care-teal);
-}
-
-.care-page .care-submit:disabled {
-  opacity: .65;
-  cursor: not-allowed;
-}
-
-/* FORM FEEDBACK */
-
-.care-page .care-feedback {
-  display: none;
-  padding: 15px;
-  border-radius: 10px;
-  font-size: 14px;
-  line-height: 1.7;
-}
-
-.care-page .care-feedback.success {
-  display: block;
-  color: #17634d;
-  background: #e7f6ed;
-  border: 1px solid #c6e6d4;
-}
-
-.care-page .care-feedback.error {
-  display: block;
-  color: #9e3535;
-  background: #fff0f0;
-  border: 1px solid #efcccc;
-}
-
-.care-page .care-feedback.pending {
-  display: block;
-  color: var(--care-purple);
-  background: var(--care-lavender);
-}
-
-/* EMERGENCY NOTICE */
-
-.care-page .entry-form .hint {
-  display: block;
-  color: #657176;
-  font-size: 12px;
-  line-height: 1.7;
-  text-align: center;
-}
-
-/* SPAM PROTECTION */
-
-.care-page .care-honeypot {
-  position: absolute;
-  left: -9999px;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-}
-
-/* TABLET */
-
-@media (max-width: 850px) {
-
-  .care-page .care-content {
-    grid-template-columns: 1fr;
-    max-width: 700px;
-    gap: 30px;
-    padding: 40px 22px 55px;
-  }
-
-  .care-page .care-information {
-    padding: 0;
-  }
-
-}
-
-/* MOBILE */
-
-@media (max-width: 600px) {
-
-  .care-page .care-hero {
-    padding: 45px 18px;
-  }
-
-  .care-page .care-hero h1 {
-    font-size: 34px;
-  }
-
-  .care-page .care-hero p {
-    font-size: 15px;
-  }
-
-  .care-page .care-content {
-    padding: 35px 18px 50px;
-  }
-
-  .care-page .care-form-panel {
-    padding: 25px 20px;
-  }
-
-  .care-page .care-information h2 {
-    font-size: 30px;
-  }
-
-  .care-page .care-form-panel h2 {
-    font-size: 26px;
-  }
-
-}
-
 </style>
-
 </head>
 
 <body>
 
-<!-- HEADER -->
-
 <header>
-
 <nav class="nav">
 
 <a class="brand" href="index.html">
-
-  <img
-    src="Supportive%20Home%20Care%20Emblem.png"
-    alt="Elara Healthcare LLP Logo"
-    class="brand-logo">
-
-  <span class="brand-text">
-    ELARA HEALTHCARE LLP
-    <small>BENGALURU</small>
-  </span>
-
+  <img src="Supportive%20Home%20Care%20Emblem.png"
+       alt="Maxelaura Healthcare Logo"
+       class="brand-logo">
+  <div class="brand-text">
+    <span class="brand-name">MAXELAURA HEALTHCARE</span>
+    <span class="brand-location">BENGALURU</span>
+  </div>
 </a>
 
 <div class="links">
-
   <a href="index.html">Home</a>
-
   <a href="services.html">Services</a>
-
   <a href="about.html">About Us</a>
-
   <a href="leadership.html">Leadership</a>
-
-  <a class="action active" href="request-care.html">
-    Request Care
-  </a>
-
+  <a class="action active" href="request-care.html"
+     aria-current="page">Request Care</a>
   <a href="careers.html">Careers</a>
-
   <a href="contact.html">Contact</a>
-
 </div>
 
 </nav>
-
 </header>
 
 <main class="care-page">
 
-<!-- HERO SECTION -->
-
 <section class="care-hero">
-
-  <div class="care-eyebrow">
-    WE ARE HERE TO HELP
-  </div>
-
+  <div class="eyebrow">WE ARE HERE TO HELP</div>
   <h1>Request Home Healthcare</h1>
-
   <p>
     Compassionate, personalized healthcare for you
     and your loved ones, in the comfort of your home.
   </p>
-
 </section>
 
-<!-- MAIN CONTENT -->
+<section class="care-layout">
 
-<section class="care-content">
+<div class="care-info">
 
-<!-- LEFT SIDE -->
+  <div class="eyebrow">LET'S GET STARTED</div>
 
-<div class="care-information">
-
-  <div class="care-eyebrow">
-    LET'S GET STARTED
-  </div>
-
-  <h2>Let us understand your needs.</h2>
+  <h2>Let Us Understand Your Needs</h2>
 
   <p>
-    Every individual deserves care that respects
-    their comfort, dignity, and personal needs.
+    Every individual deserves care that respects their
+    comfort, dignity and personal needs.
   </p>
 
   <p>
     Share your requirements with our team.
     We will review your enquiry and contact you
-    to discuss suitable home healthcare services.
+    to discuss suitable home healthcare options.
   </p>
 
-  <!-- PERSONALIZED CARE -->
-
-  <div class="care-info-card">
-
-    <div class="care-info-icon">
-
+  <article class="info-card">
+    <div class="info-icon">
       <svg viewBox="0 0 24 24" aria-hidden="true">
-
         <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/>
-
       </svg>
-
     </div>
-
     <div>
-
       <h3>Personalized Care</h3>
-
-      <p>
-        Healthcare support focused on individual
-        needs, comfort, and well-being.
-      </p>
-
+      <p>Healthcare support focused on individual needs, comfort and well-being.</p>
     </div>
+  </article>
 
-  </div>
-
-  <!-- HOME HEALTHCARE -->
-
-  <div class="care-info-card">
-
-    <div class="care-info-icon">
-
+  <article class="info-card">
+    <div class="info-icon">
       <svg viewBox="0 0 24 24" aria-hidden="true">
-
-        <path d="M3 10l9-7 9 7"/>
-        <path d="M5 9v12h14V9"/>
-        <path d="M12 11v6M9 14h6"/>
-
+        <path d="M3 10l9-7 9 7M5 9v12h14V9M12 11v6M9 14h6"/>
       </svg>
-
     </div>
-
     <div>
-
       <h3>Care at Your Home</h3>
-
-      <p>
-        Professional healthcare support
-        in familiar and comfortable surroundings.
-      </p>
-
+      <p>Professional healthcare support in familiar and comfortable surroundings.</p>
     </div>
+  </article>
 
-  </div>
-
-  <!-- CARE COORDINATION -->
-
-  <div class="care-info-card">
-
-    <div class="care-info-icon">
-
+  <article class="info-card">
+    <div class="info-icon">
       <svg viewBox="0 0 24 24" aria-hidden="true">
-
-        <path d="M9 11l3 3 6-6"/>
         <rect x="4" y="3" width="16" height="18" rx="3"/>
-
+        <path d="M8 12l3 3 6-6"/>
       </svg>
-
     </div>
-
     <div>
-
       <h3>Care Coordination</h3>
-
-      <p>
-        Our team helps you understand available
-        services and coordinate suitable care
-        for your requirements.
-      </p>
-
+      <p>Our team helps you understand available services and coordinate suitable care.</p>
     </div>
+  </article>
 
-  </div>
-
-  <!-- WHATSAPP -->
-
-  <div class="care-whatsapp">
-
+  <div class="direct-contact">
     <h3>Prefer to Speak With Us?</h3>
+    <p>Connect directly with our team to discuss your home healthcare requirements.</p>
 
-    <p>
-      Connect directly with our team through
-      Business WhatsApp to discuss your
-      home healthcare requirements.
-    </p>
+    <div class="care-actions">
+      <a class="care-button whatsapp"
+         href="https://wa.me/message/RUPXGM5BZYWVI1"
+         target="_blank" rel="noopener noreferrer">
+        Chat on WhatsApp
+      </a>
 
-    <a
-      class="care-whatsapp-button"
-      href="https://wa.me/message/RUPXGM5BZYWVI1"
-      target="_blank"
-      rel="noopener noreferrer">
-
-      Contact Us on WhatsApp
-
-    </a>
-
+      <a class="care-button" href="tel:+918147461116">
+        Call Our Team
+      </a>
+    </div>
   </div>
 
 </div>
-
-<!-- RIGHT SIDE -->
 
 <div class="care-form-panel">
 
-  <h2>Request Care Form</h2>
+<h2>Request Care Form</h2>
 
-  <p class="care-form-description">
+<p class="form-description">
+  Complete the form below and our team will contact
+  you to discuss your requirements.
+  Fields marked * are required.
+</p>
 
-    Please complete the form below.
-    Our team will review your enquiry
-    and contact you using the information provided.
+<form id="careForm" class="care-form">
 
-  </p>
+  <div class="form-field">
+    <label for="contact_name">Contact Name <span class="required">*</span></label>
+    <input id="contact_name" name="contact_name"
+           type="text" autocomplete="name"
+           placeholder="Enter your full name"
+           minlength="2" maxlength="120" required>
+  </div>
 
-  <form id="careForm" class="entry-form">
+  <div class="form-field">
+    <label for="phone">Phone Number <span class="required">*</span></label>
+    <input id="phone" name="phone"
+           type="tel" autocomplete="tel"
+           placeholder="+91 XXXXX XXXXX"
+           maxlength="25" required>
+  </div>
 
-    <!-- CONTACT NAME -->
+  <div class="form-field">
+    <label for="service">Required Service <span class="required">*</span></label>
 
-    <div class="form-field">
+    <select id="service" name="service" required>
+      <option value="" disabled selected>Select a healthcare service</option>
+      <option>Doctor Home Visits</option>
+      <option>Nursing Care at Home</option>
+      <option>Elder Care</option>
+      <option>Physiotherapy at Home</option>
+      <option>Facilitation &amp; Rehabilitation</option>
+      <option>Medical Equipment Support</option>
+      <option>ICU Home Setup</option>
+      <option>Critical Care Nursing at Home</option>
+      <option>Baby &amp; Mother Care</option>
+      <option>Palliative Care</option>
+      <option>Equipment Rental</option>
+      <option>Compassionate Care</option>
+      <option>Other</option>
+    </select>
+  </div>
 
-      <label for="contact_name">
-
-        Contact Name
-        <span class="required">*</span>
-
-      </label>
-
-      <input
-        type="text"
-        id="contact_name"
-        name="contact_name"
-        placeholder="Enter your full name"
-        autocomplete="name"
-        minlength="2"
-        maxlength="120"
-        required>
-
-    </div>
-
-    <!-- PHONE NUMBER -->
-
-    <div class="form-field">
-
-      <label for="phone">
-
-        Phone Number
-        <span class="required">*</span>
-
-      </label>
-
-      <input
-        type="tel"
-        id="phone"
-        name="phone"
-        placeholder="Enter your contact number"
-        autocomplete="tel"
-        maxlength="25"
-        required>
-
-    </div>
-
-    <!-- SERVICE -->
+  <div class="form-row">
 
     <div class="form-field">
-
-      <label for="service">
-
-        Required Service
-        <span class="required">*</span>
-
-      </label>
-
-      <select id="service" name="service" required>
-
-        <option value="" disabled selected>
-          Select a healthcare service
-        </option>
-
-        <option value="Doctor Home Visits">
-          Doctor Home Visits
-        </option>
-
-        <option value="Nursing Care at Home">
-          Nursing Care at Home
-        </option>
-
-        <option value="Elder Care">
-          Elder Care
-        </option>
-
-        <option value="Physiotherapy at Home">
-          Physiotherapy at Home
-        </option>
-
-        <option value="Facilitation &amp; Rehabilitation">
-          Facilitation &amp; Rehabilitation
-        </option>
-
-        <option value="Medical Equipment Support">
-          Medical Equipment Support
-        </option>
-
-        <option value="ICU Home Setup">
-          ICU Home Setup
-        </option>
-
-        <option value="Critical Care Nursing at Home">
-          Critical Care Nursing at Home
-        </option>
-
-        <option value="Baby &amp; Mother Care">
-          Baby &amp; Mother Care
-        </option>
-
-        <option value="Palliative Care">
-          Palliative Care
-        </option>
-
-        <option value="Equipment Rental">
-          Equipment Rental
-        </option>
-
-        <option value="Compassionate Care">
-          Compassionate Care
-        </option>
-
-        <option value="Other">
-          Other / Not Sure
-        </option>
-
-      </select>
-
+      <label for="location">Care Location <span class="required">*</span></label>
+      <input id="location" name="location"
+             type="text" maxlength="200"
+             placeholder="Area / locality" required>
     </div>
-
-    <!-- LOCATION -->
 
     <div class="form-field">
-
-      <label for="location">
-
-        Location
-        <span class="required">*</span>
-
-      </label>
-
-      <input
-        type="text"
-        id="location"
-        name="location"
-        placeholder="Enter your area or locality"
-        maxlength="200"
-        required>
-
+      <label for="preferred_date">Preferred Start Date</label>
+      <input id="preferred_date" name="preferred_date" type="date">
     </div>
-
-    <!-- PREFERRED DATE -->
-
-    <div class="form-field">
-
-      <label for="preferred_date">
-
-        Preferred Start Date
-
-      </label>
-
-      <input
-        type="date"
-        id="preferred_date"
-        name="preferred_date">
-
-    </div>
-
-    <!-- ADDITIONAL DETAILS -->
-
-    <div class="form-field">
-
-      <label for="details">
-
-        Additional Requirements
-
-      </label>
-
-      <textarea
-        id="details"
-        name="details"
-        maxlength="2000"
-        placeholder="Briefly describe the type of care you require. Please avoid including confidential medical records."></textarea>
-
-    </div>
-
-    <!-- SPAM PROTECTION -->
-
-    <div class="care-honeypot" aria-hidden="true">
-
-      <label for="website">
-        Leave this field empty
-      </label>
-
-      <input
-        type="text"
-        id="website"
-        name="website"
-        tabindex="-1"
-        autocomplete="off">
-
-    </div>
-
-    <!-- CONSENT -->
-
-    <label class="care-consent">
-
-      <input
-        type="checkbox"
-        id="consent"
-        name="consent"
-        required>
-
-      <span>
-
-        I consent to Elara Healthcare LLP
-        collecting the information provided
-        and contacting me regarding my
-        healthcare enquiry.
-
-      </span>
-
-    </label>
-
-    <!-- SUBMIT -->
-
-    <button
-      type="submit"
-      id="careSubmit"
-      class="care-submit">
-
-      Submit Care Request
-
-    </button>
-
-    <!-- FEEDBACK -->
-
-    <div
-      id="careFeedback"
-      class="care-feedback"
-      role="status"
-      aria-live="polite">
-
-    </div>
-
-    <!-- EMERGENCY NOTICE -->
-
-    <small class="hint">
-
-      This form is for healthcare enquiries only.
-      For medical emergencies, please contact
-      your nearest emergency medical service.
-
-    </small>
-
-  </form>
-
-</div>
-
-</section>
-
-</main>
-
-<!-- FOOTER -->
-
-<footer>
-
-<div class="wrap">
-
-  <img
-    src="Supportive%20Home%20Care%20Emblem.png"
-    alt="Elara Healthcare LLP Logo"
-    class="footer-logo">
-
-  <div>
-
-    <strong>ELARA HEALTHCARE LLP</strong>
 
   </div>
 
-  <p>
+  <div class="form-field">
+    <label for="details">Additional Requirements</label>
+    <textarea id="details" name="details"
+              maxlength="1500"
+              placeholder="Briefly describe the type of assistance required."></textarea>
+    <span class="notice">
+      Please do not include Aadhaar numbers, medical records,
+      payment information or other sensitive documents.
+    </span>
+  </div>
 
-    Home healthcare with compassion,
-    dignity and respect.
+  <div class="honeypot" aria-hidden="true">
+    <label for="website">Website</label>
+    <input id="website" name="website"
+           tabindex="-1" autocomplete="off">
+  </div>
 
-  </p>
+  <label class="consent">
+    <input type="checkbox" id="consent" required>
+    <span>
+      I consent to Maxelaura Healthcare using the information
+      provided to review my care enquiry and contact me
+      regarding healthcare services.
+    </span>
+  </label>
 
-  <p>
+  <button type="submit" id="careSubmit" class="submit-button">
+    Submit Care Request
+  </button>
 
-    Indiranagar, Bengaluru,
-    Karnataka, India
+  <div id="careFeedback" class="feedback"
+       role="status" aria-live="polite"></div>
 
-  </p>
+  <div class="notice">
+    Submitting this form does not confirm a booking.
+    Services are subject to availability and clinical suitability.
+    For medical emergencies, contact emergency services.
+  </div>
 
-  <small>
-
-    © 2026 Elara Healthcare LLP.
-    All rights reserved.
-
-  </small>
-
+</form>
 </div>
 
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+
+  <img src="Supportive%20Home%20Care%20Emblem.png"
+       alt="Maxelaura Healthcare Logo"
+       class="footer-logo">
+
+  <div><strong>MAXELAURA HEALTHCARE</strong></div>
+
+  <p>Supportive Home Care</p>
+  <p>Home healthcare with compassion, dignity and respect.</p>
+  <p>Indiranagar, Bengaluru, Karnataka, India</p>
+
+  <p>
+    <a href="tel:+918147461116">+91 8147461116</a>
+  </p>
+
+  <small>© 2026 Maxelaura Healthcare. All rights reserved.</small>
+
+</div>
 </footer>
 
-<!-- SUPABASE FORM INTEGRATION -->
+<a class="whatsapp-float"
+   href="https://wa.me/message/RUPXGM5BZYWVI1"
+   target="_blank" rel="noopener noreferrer"
+   aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 21l1.9-5.6A8.5 8.5 0 1 1 21 11.5z"/>
+    <path d="M9 8c.5 3 2 4.5 5 6l2-1"/>
+  </svg>
+
+</a>
 
 <script>
 
@@ -1036,241 +668,152 @@ const SUPABASE_URL =
 const SUPABASE_KEY =
   "sb_publishable_qlHAOospC3BFtqPJXeGD8g_KmzR7H8I";
 
-const TABLE_NAME = "care_requests";
+const form = document.getElementById("careForm");
+const button = document.getElementById("careSubmit");
+const feedback = document.getElementById("careFeedback");
+const serviceSelect = document.getElementById("service");
+const dateInput = document.getElementById("preferred_date");
 
-const careForm =
-  document.getElementById("careForm");
+function indiaToday() {
+  const parts = new Intl.DateTimeFormat("en-GB", {
+    timeZone:"Asia/Kolkata",
+    year:"numeric",
+    month:"2-digit",
+    day:"2-digit"
+  }).formatToParts(new Date());
 
-const submitButton =
-  document.getElementById("careSubmit");
+  const values = Object.fromEntries(
+    parts.map(part => [part.type,part.value])
+  );
 
-const feedback =
-  document.getElementById("careFeedback");
-
-const preferredDate =
-  document.getElementById("preferred_date");
-
-/* SET MINIMUM DATE */
-
-const today = new Date();
-
-const todayString =
-  today.getFullYear() + "-" +
-  String(today.getMonth() + 1).padStart(2, "0") + "-" +
-  String(today.getDate()).padStart(2, "0");
-
-preferredDate.min = todayString;
-
-/* FEEDBACK FUNCTION */
-
-function showFeedback(message, type) {
-
-  feedback.textContent = message;
-
-  feedback.className =
-    "care-feedback " + type;
-
+  return values.year + "-" + values.month + "-" + values.day;
 }
 
-/* FORM SUBMISSION */
+dateInput.min = indiaToday();
 
-careForm.addEventListener("submit", async function(event) {
+const requestedService =
+  new URLSearchParams(window.location.search).get("service");
+
+if (
+  requestedService &&
+  Array.from(serviceSelect.options).some(
+    option => option.value === requestedService
+  )
+) {
+  serviceSelect.value = requestedService;
+}
+
+function showFeedback(message,type) {
+  feedback.textContent = message;
+  feedback.className = "feedback " + type;
+}
+
+form.addEventListener("submit",async function(event) {
 
   event.preventDefault();
 
-  if (submitButton.disabled) {
+  if (button.disabled) return;
+
+  const data = new FormData(form);
+
+  if (String(data.get("website") || "").trim()) {
+    showFeedback("Unable to submit this request.","error");
     return;
   }
 
-  const formData = new FormData(careForm);
+  const contactName = String(data.get("contact_name") || "").trim();
+  const phone = String(data.get("phone") || "").trim();
+  const service = String(data.get("service") || "").trim();
+  const location = String(data.get("location") || "").trim();
+  const date = String(data.get("preferred_date") || "").trim();
+  const details = String(data.get("details") || "").trim();
 
-  /* SPAM CHECK */
-
-  if (String(formData.get("website") || "").trim()) {
-
-    showFeedback(
-      "Unable to submit this request.",
-      "error"
-    );
-
-    return;
-
-  }
-
-  /* VALIDATE FORM */
-
-  const contactName =
-    String(formData.get("contact_name") || "").trim();
-
-  const phone =
-    String(formData.get("phone") || "").trim();
-
-  const service =
-    String(formData.get("service") || "").trim();
-
-  const location =
-    String(formData.get("location") || "").trim();
-
-  const date =
-    String(formData.get("preferred_date") || "").trim();
-
-  const details =
-    String(formData.get("details") || "").trim();
-
-  const phoneDigits =
-    phone.replace(/\D/g, "");
+  const phoneDigits = phone.replace(/\D/g,"");
 
   if (contactName.length < 2) {
-
-    showFeedback(
-      "Please enter a valid contact name.",
-      "error"
-    );
-
+    showFeedback("Please enter a valid contact name.","error");
     return;
-
   }
 
-  if (phoneDigits.length < 10 || phoneDigits.length > 15) {
-
-    showFeedback(
-      "Please enter a valid phone number.",
-      "error"
-    );
-
+  if (
+    !/^\+?[\d\s().-]+$/.test(phone) ||
+    phoneDigits.length < 10 ||
+    phoneDigits.length > 15
+  ) {
+    showFeedback("Please enter a valid phone number.","error");
     return;
-
   }
 
   if (!service || !location) {
-
-    showFeedback(
-      "Please complete all required fields.",
-      "error"
-    );
-
+    showFeedback("Please complete all required fields.","error");
     return;
-
   }
 
-  if (date && date < todayString) {
-
-    showFeedback(
-      "Please select today or a future date.",
-      "error"
-    );
-
+  if (date && date < indiaToday()) {
+    showFeedback("Please select today or a future date.","error");
     return;
-
   }
 
   if (!document.getElementById("consent").checked) {
-
-    showFeedback(
-      "Please provide consent before submitting.",
-      "error"
-    );
-
+    showFeedback("Please provide consent before submitting.","error");
     return;
-
   }
-
-  /* PREPARE DATABASE RECORD */
 
   const record = {
-
-    contact_name: contactName,
-
-    phone: phone,
-
-    service: service,
-
-    location: location,
-
-    details: details
-
+    contact_name:contactName,
+    phone:phone,
+    service:service,
+    location:location,
+    details:details
   };
 
-  if (date) {
+  if (date) record.preferred_date = date;
 
-    record.preferred_date = date;
+  button.disabled = true;
+  button.textContent = "Submitting...";
 
-  }
-
-  /* SUBMIT TO SUPABASE */
-
-  submitButton.disabled = true;
-
-  submitButton.textContent = "Submitting...";
-
-  showFeedback(
-    "Submitting your care request. Please wait...",
-    "pending"
-  );
+  showFeedback("Submitting your care request. Please wait...","pending");
 
   try {
 
     const response = await fetch(
-
-      SUPABASE_URL + "/rest/v1/" + TABLE_NAME,
-
+      SUPABASE_URL + "/rest/v1/care_requests",
       {
-
-        method: "POST",
-
-        headers: {
-
-          "apikey": SUPABASE_KEY,
-
-          "Authorization": "Bearer " + SUPABASE_KEY,
-
-          "Content-Type": "application/json",
-
-          "Prefer": "return=minimal"
-
+        method:"POST",
+        headers:{
+          "apikey":SUPABASE_KEY,
+          "Content-Type":"application/json",
+          "Prefer":"return=minimal"
         },
-
-        body: JSON.stringify(record)
-
+        body:JSON.stringify(record)
       }
-
     );
 
     if (!response.ok) {
-
-      throw new Error(
-        "Request failed with status " + response.status
-      );
-
+      throw new Error("Request failed: " + response.status);
     }
 
-    careForm.reset();
+    form.reset();
+    dateInput.min = indiaToday();
 
     showFeedback(
-
       "Thank you! Your care request has been submitted successfully. Our team will review your enquiry and contact you.",
-
       "success"
-
     );
 
-  } catch (error) {
+  } catch(error) {
 
-    console.error("Care request submission failed:", error);
+    console.error("Care request submission failed:",error);
 
     showFeedback(
-
-      "We were unable to submit your request. Please try again or contact us directly through WhatsApp.",
-
+      "We were unable to confirm your submission. Please contact our team on WhatsApp or try again.",
       "error"
-
     );
 
   } finally {
 
-    submitButton.disabled = false;
-
-    submitButton.textContent = "Submit Care Request";
+    button.disabled = false;
+    button.textContent = "Submit Care Request";
 
   }
 
