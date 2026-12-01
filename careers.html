@@ -5,479 +5,778 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Careers | Maxelaura Healthcare</title>
+<title>Careers | Maxelaura Healthcare Bengaluru</title>
 
-<meta name="description" content="Explore career opportunities at Maxelaura Healthcare in Bengaluru. Apply for nursing, caregiving and home healthcare roles.">
+<meta name="description" content="Explore career opportunities for nurses, caregivers, physiotherapists, childcare caregivers and healthcare professionals at Maxelaura Healthcare in Bengaluru.">
+
+<meta name="theme-color" content="#68208c">
 
 <link rel="stylesheet" href="style.css">
-<link rel="icon" href="Supportive%20Home%20Care%20Emblem.png">
+<link rel="icon" type="image/png" href="Supportive%20Home%20Care%20Emblem.png">
 
 <style>
 
-:root {
-  --purple:#68208c;
-  --teal:#147b78;
-  --background:#faf8fc;
-  --lavender:#f4ebfa;
-  --text:#514b55;
-  --border:#e9e1ee;
-}
-
-* {box-sizing:border-box;}
-body {margin:0;}
-
-.nav .brand {
-  display:flex;
-  align-items:center;
-  gap:12px;
-  text-decoration:none;
-}
-
-.nav .brand-logo {
-  width:68px;
-  height:68px;
-  object-fit:contain;
-  background:transparent;
-  border:none;
-  box-shadow:none;
-}
-
-.brand-text {
-  display:flex;
-  flex-direction:column;
-}
-
-.brand-name {
-  color:var(--purple);
-  font-size:17px;
-  font-weight:800;
-  white-space:nowrap;
-}
-
-.brand-location {
-  color:var(--teal);
-  font-size:11px;
-  letter-spacing:1.8px;
-  margin-top:5px;
-}
+/* CAREERS PAGE */
 
 .careers-page {
-  background:var(--background);
-  color:var(--text);
+    background: var(--background);
+    color: var(--text);
 }
 
 .careers-hero {
-  text-align:center;
-  padding:80px 22px;
-  background:linear-gradient(135deg,#f6eef9,#edf9f7);
+    text-align: center;
+    padding: 80px 24px;
+    background: linear-gradient(135deg,#f4ebfa,#edf9f7);
 }
 
 .eyebrow {
-  color:var(--teal);
-  font-size:12px;
-  font-weight:700;
-  letter-spacing:2px;
-  text-transform:uppercase;
-  margin-bottom:16px;
+    color: var(--teal);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
 }
 
 .careers-hero h1 {
-  color:var(--purple);
-  font-family:Georgia,serif;
-  font-size:clamp(34px,5vw,54px);
-  margin:0 0 20px;
+    color: var(--purple);
+    font-family: var(--font-heading);
+    font-size: clamp(34px,5vw,54px);
+    line-height: 1.2;
+    margin: 0 auto 20px;
 }
 
 .careers-hero h2 {
-  color:var(--teal);
-  font-size:22px;
-  margin:0 0 20px;
+    color: var(--teal);
+    font-size: 24px;
+    margin: 0 0 20px;
 }
 
 .careers-hero p {
-  max-width:750px;
-  margin:0 auto 25px;
-  font-size:16px;
-  line-height:1.85;
+    max-width: 750px;
+    margin: 0 auto 25px;
+    font-size: 16px;
+    line-height: 1.85;
 }
 
-.career-button {
-  display:inline-flex;
-  justify-content:center;
-  align-items:center;
-  padding:13px 25px;
-  background:var(--purple);
-  color:white;
-  border-radius:28px;
-  font-size:14px;
-  font-weight:700;
-  text-decoration:none;
+.career-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 28px;
 }
 
-.career-button:hover {opacity:.9;}
-.career-button.teal {background:var(--teal);}
-.career-button.whatsapp {background:#128c4a;}
+/* SECTION LAYOUT */
 
 .career-section {
-  max-width:1180px;
-  margin:auto;
-  padding:65px 22px;
+    max-width: 1200px;
+    margin: auto;
+    padding: 70px 24px;
 }
 
 .section-heading {
-  text-align:center;
-  margin-bottom:35px;
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto 40px;
 }
 
 .section-heading h2 {
-  color:var(--purple);
-  font-family:Georgia,serif;
-  font-size:clamp(29px,4vw,39px);
-  margin:0 0 16px;
+    color: var(--purple);
+    font-family: var(--font-heading);
+    font-size: clamp(29px,4vw,40px);
+    line-height: 1.3;
+    margin: 0 0 18px;
 }
 
 .section-heading p {
-  max-width:730px;
-  margin:auto;
-  font-size:15px;
-  line-height:1.85;
+    max-width: 730px;
+    margin: auto;
+    font-size: 15px;
+    line-height: 1.85;
 }
+
+.heading-line {
+    width: 55px;
+    height: 3px;
+    background: var(--teal);
+    border-radius: 5px;
+    margin: 20px auto 0;
+}
+
+/* BENEFITS AND CAREER CARDS */
 
 .benefits-grid,
 .roles-grid {
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:22px;
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 24px;
 }
 
 .benefit-card,
 .role-card {
-  background:white;
-  border:1px solid var(--border);
-  border-radius:18px;
-  padding:28px;
-  box-shadow:0 7px 24px rgba(69,43,89,.05);
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: var(--shadow-small);
+    transition: box-shadow .2s ease;
 }
 
-.benefit-card {text-align:center;}
+.benefit-card:hover,
+.role-card:hover {
+    box-shadow: var(--shadow-medium);
+}
+
+.benefit-card {
+    text-align: center;
+}
+
+.benefit-icon,
+.role-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    background: var(--lavender);
+    color: var(--purple);
+    border-radius: 13px;
+    margin-bottom: 20px;
+}
 
 .benefit-icon {
-  width:54px;
-  height:54px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  border-radius:15px;
-  background:var(--lavender);
-  color:var(--purple);
-  margin:0 auto 18px;
+    margin: 0 auto 20px;
 }
 
-.benefit-icon svg {
-  width:27px;
-  height:27px;
-  fill:none;
-  stroke:currentColor;
-  stroke-width:1.8;
-  stroke-linecap:round;
-  stroke-linejoin:round;
+.benefit-card:nth-child(even) .benefit-icon,
+.role-card:nth-child(even) .role-icon {
+    background: var(--light-teal);
+    color: var(--teal);
+}
+
+.benefit-icon svg,
+.role-icon svg {
+    width: 27px;
+    height: 27px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
 }
 
 .benefit-card h3,
 .role-card h3 {
-  color:var(--purple);
-  font-family:Georgia,serif;
-  font-size:21px;
-  margin:0 0 14px;
+    color: var(--purple);
+    font-family: var(--font-heading);
+    font-size: 22px;
+    line-height: 1.4;
+    margin: 0 0 14px;
 }
 
 .benefit-card p,
 .role-card p {
-  font-size:14px;
-  line-height:1.8;
-  margin:0;
+    font-size: 14px;
+    line-height: 1.85;
+    margin: 0;
 }
 
+/* CAREER OPPORTUNITIES */
+
 .roles-section {
-  background:var(--lavender);
+    background: var(--lavender);
+    scroll-margin-top: 30px;
 }
 
 .role-card {
-  display:flex;
-  flex-direction:column;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
 }
 
-.role-card p {margin-bottom:20px;}
+.role-card p {
+    margin-bottom: 20px;
+}
 
 .role-link {
-  margin-top:auto;
-  border-top:1px solid var(--border);
-  padding-top:15px;
-  color:var(--purple);
-  font-size:14px;
-  font-weight:700;
-  text-decoration:none;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 44px;
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid var(--border);
+    color: var(--purple);
+    font-size: 14px;
+    font-weight: 700;
 }
 
-.role-link:hover {color:var(--teal);}
+.role-link:hover {
+    color: var(--teal);
+    text-decoration: underline;
+}
+
+/* RECRUITMENT PROCESS */
+
+.recruitment-section {
+    background: #ffffff;
+}
+
+.recruitment-grid {
+    display: grid;
+    grid-template-columns: repeat(4,minmax(0,1fr));
+    gap: 22px;
+}
+
+.recruitment-card {
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 26px;
+}
+
+.recruitment-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    background: var(--purple);
+    color: #ffffff;
+    border-radius: 11px;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.recruitment-card h3 {
+    color: var(--purple);
+    font-family: var(--font-heading);
+    font-size: 20px;
+    margin: 0 0 14px;
+}
+
+.recruitment-card p {
+    font-size: 14px;
+    line-height: 1.85;
+    margin: 0;
+}
+
+/* APPLICATION SECTION */
 
 .application-section {
-  max-width:950px;
-  margin:auto;
-  padding:65px 22px;
-  scroll-margin-top:100px;
+    max-width: 950px;
+    margin: auto;
+    padding: 70px 24px;
+    scroll-margin-top: 25px;
 }
 
 .application-panel {
-  background:white;
-  border:1px solid var(--border);
-  border-radius:22px;
-  padding:36px;
-  box-shadow:0 10px 30px rgba(69,43,89,.07);
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 38px;
+    box-shadow: var(--shadow-medium);
 }
 
 .application-form {
-  display:flex;
-  flex-direction:column;
-  gap:20px;
+    display: flex;
+    flex-direction: column;
+    gap: 21px;
 }
 
 .form-row {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:18px;
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 18px;
 }
 
 .form-field {
-  display:flex;
-  flex-direction:column;
-  gap:8px;
-  min-width:0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
 }
 
 .form-field label {
-  font-size:14px;
-  font-weight:600;
-  color:var(--purple);
+    color: var(--purple);
+    font-size: 14px;
+    font-weight: 600;
 }
 
-.required {color:#b64040;}
+.required {
+    color: #a82e3b;
+}
+
+.optional {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 400;
+}
 
 .application-form input:not([type="checkbox"]),
 .application-form select,
 .application-form textarea {
-  width:100%;
-  min-width:0;
-  padding:13px 14px;
-  border:1px solid #ded5e4;
-  border-radius:10px;
-  background:#fcfbfd;
-  color:#30263b;
-  font-family:inherit;
-  font-size:16px;
+    width: 100%;
+    min-width: 0;
+    min-height: 48px;
+    padding: 13px 14px;
+    background: #fcfbfd;
+    border: 1px solid #ded5e4;
+    border-radius: 9px;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.application-form input::placeholder,
+.application-form textarea::placeholder {
+    color: #817889;
+    opacity: 1;
 }
 
 .application-form textarea {
-  min-height:115px;
-  resize:vertical;
+    min-height: 125px;
+    resize: vertical;
 }
 
 .application-form input:focus,
 .application-form select:focus,
 .application-form textarea:focus {
-  outline:2px solid var(--teal);
-  outline-offset:1px;
+    border-color: var(--teal);
+    outline: 2px solid var(--teal);
+    outline-offset: 1px;
 }
 
+/* APPLICANT CONSENT */
+
 .consent {
-  display:flex;
-  align-items:flex-start;
-  gap:10px;
-  font-size:13px;
-  line-height:1.8;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 13px;
+    line-height: 1.8;
+    cursor: pointer;
 }
 
 .consent input {
-  width:17px;
-  height:17px;
-  flex-shrink:0;
-  accent-color:var(--teal);
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    margin: 3px 0 0;
+    accent-color: var(--teal);
 }
+
+/* SUBMIT BUTTON */
 
 .submit-button {
-  width:100%;
-  background:var(--purple);
-  color:white;
-  border:none;
-  border-radius:28px;
-  padding:15px;
-  font-family:inherit;
-  font-size:15px;
-  font-weight:700;
-  cursor:pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 50px;
+    padding: 15px 22px;
+    border: none;
+    border-radius: 9px;
+    background: var(--purple);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .2s ease;
 }
 
-.submit-button:hover {background:var(--teal);}
-.submit-button:disabled {opacity:.6;cursor:not-allowed;}
+.submit-button:hover {
+    background: var(--dark-purple);
+}
+
+.submit-button:disabled {
+    opacity: .65;
+    cursor: not-allowed;
+}
+
+.submit-button:focus-visible {
+    outline: 3px solid var(--teal);
+    outline-offset: 4px;
+}
+
+/* FORM FEEDBACK */
 
 .feedback {
-  display:none;
-  padding:15px;
-  border-radius:10px;
-  font-size:14px;
-  line-height:1.7;
+    border-radius: 10px;
+    font-size: 14px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.feedback:empty {
+    margin: -21px 0 0;
 }
 
 .feedback.success {
-  display:block;
-  background:#e7f6ed;
-  color:#17634d;
+    padding: 16px;
+    background: #e7f6ed;
+    color: #17634d;
+    border: 1px solid #c8e8d4;
 }
 
 .feedback.error {
-  display:block;
-  background:#fff0f0;
-  color:#9e3535;
+    padding: 16px;
+    background: #fff0f0;
+    color: #9e3535;
+    border: 1px solid #f1d0d0;
 }
 
 .feedback.pending {
-  display:block;
-  background:var(--lavender);
-  color:var(--purple);
+    padding: 16px;
+    background: var(--lavender);
+    color: var(--purple);
+    border: 1px solid var(--border);
 }
 
 .notice {
-  font-size:12px;
-  line-height:1.8;
-  color:#756c7c;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
 }
 
 .honeypot {
-  position:absolute;
-  left:-9999px;
-  width:1px;
-  height:1px;
-  overflow:hidden;
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
 }
+
+/* RECRUITMENT CONTACT */
 
 .career-contact {
-  background:#e8f7f6;
-  padding:55px 22px;
-  text-align:center;
+    background: var(--light-teal);
+    text-align: center;
+    padding: 65px 24px;
 }
 
-.career-contact h2 {
-  font-family:Georgia,serif;
-  color:var(--purple);
-  font-size:32px;
-  margin:0 0 18px;
+.career-contact h2,
+.final-message h2 {
+    color: var(--purple);
+    font-family: var(--font-heading);
+    font-size: clamp(29px,4vw,38px);
+    margin: 0 0 20px;
 }
 
-.career-contact p {
-  max-width:700px;
-  margin:0 auto 20px;
-  line-height:1.8;
-}
-
-.contact-actions {
-  display:flex;
-  justify-content:center;
-  flex-wrap:wrap;
-  gap:14px;
+.career-contact p,
+.final-message p {
+    max-width: 750px;
+    margin: 0 auto 20px;
+    font-size: 15px;
+    line-height: 1.85;
 }
 
 .email-link {
-  display:block;
-  color:var(--teal);
-  margin-top:20px;
-  overflow-wrap:anywhere;
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin: 20px auto 0;
+    color: var(--teal);
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.email-link:hover {
+    text-decoration: underline;
 }
 
 .final-message {
-  background:white;
-  text-align:center;
-  padding:55px 22px;
-}
-
-.final-message h2 {
-  color:var(--purple);
-  font-family:Georgia,serif;
-  font-size:30px;
-  margin:0 0 18px;
-}
-
-.final-message p {
-  max-width:750px;
-  margin:auto;
-  line-height:1.85;
+    background: #ffffff;
+    text-align: center;
+    padding: 65px 24px;
 }
 
 .motto {
-  color:var(--teal);
-  font-family:Georgia,serif;
-  font-size:21px;
-  font-style:italic;
-  margin-top:25px;
+    color: var(--teal);
+    font-family: var(--font-heading);
+    font-size: 22px;
+    font-style: italic;
+    margin-top: 25px;
 }
 
-.footer-logo {
-  width:75px;
-  height:75px;
-  object-fit:contain;
-  margin-bottom:15px;
-  background:transparent;
-  border:none;
-  box-shadow:none;
+/* MOBILE NAVIGATION */
+
+.site-menu-toggle {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 10px 14px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: #ffffff;
+    color: var(--purple);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
 }
 
-.whatsapp-float {
-  position:fixed;
-  bottom:22px;
-  right:22px;
-  z-index:999;
-  width:58px;
-  height:58px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  border-radius:50%;
-  background:#128c4a;
-  color:white;
-  box-shadow:0 5px 20px #0003;
+.site-menu-toggle svg {
+    width: 22px;
+    height: 22px;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 1.8;
+    stroke-linecap: round;
 }
 
-.whatsapp-float svg {
-  width:30px;
-  height:30px;
-  fill:none;
-  stroke:currentColor;
-  stroke-width:1.8;
-  stroke-linecap:round;
-  stroke-linejoin:round;
+/* PROFESSIONAL FOOTER */
+
+.site-footer-grid {
+    display: grid;
+    grid-template-columns: 1.3fr .8fr 1fr;
+    gap: 45px;
+    text-align: left;
 }
 
-@media(max-width:850px) {
-  .benefits-grid,.roles-grid {
-    grid-template-columns:repeat(2,minmax(0,1fr));
-  }
+.site-footer-grid > div {
+    min-width: 0;
 }
 
-@media(max-width:768px) {
-  .nav .brand-logo {width:52px;height:52px;}
-  .brand-name {font-size:14px;}
-  .brand-location {font-size:10px;}
+.site-footer-grid h3 {
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 600;
+    margin: 0 0 18px;
 }
 
-@media(max-width:600px) {
-  .benefits-grid,.roles-grid,.form-row {
-    grid-template-columns:1fr;
-  }
+.site-footer-grid p {
+    color: #eee3f4;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
 
-  .careers-hero {padding:55px 18px;}
-  .career-section,.application-section {padding:45px 18px;}
-  .application-panel {padding:25px 20px;}
-  .contact-actions {flex-direction:column;align-items:center;}
-  footer {padding-bottom:85px;}
+.site-footer-grid a {
+    display: block;
+    width: fit-content;
+    color: #eee3f4;
+    font-size: 14px;
+    line-height: 1.7;
+    padding: 6px 0;
+    overflow-wrap: anywhere;
+}
+
+.site-footer-grid .footer-logo {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.site-footer-bottom {
+    margin-top: 35px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(255,255,255,.2);
+    text-align: center;
+}
+
+.site-footer-bottom small {
+    margin: 0;
+}
+
+/* FLOATING WHATSAPP */
+
+.floating-whatsapp {
+    bottom: max(22px,env(safe-area-inset-bottom));
+}
+
+.floating-whatsapp svg {
+    fill: currentColor;
+}
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 950px) {
+
+    .benefits-grid,
+    .roles-grid,
+    .recruitment-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+
+    .nav {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 14px;
+    }
+
+    .nav.menu-ready .site-menu-toggle {
+        display: inline-flex;
+    }
+
+    .nav .links {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+        padding: 12px 0 4px;
+    }
+
+    .nav.menu-ready .links {
+        display: none;
+    }
+
+    .nav.menu-ready .links.is-open {
+        display: flex;
+    }
+
+    .nav .links a {
+        padding: 12px 14px;
+        min-height: 44px;
+        font-size: 14px;
+        border-radius: 8px;
+    }
+
+    .nav .links a.active:not(.action) {
+        background: var(--lavender);
+    }
+
+    .nav .links a.active::after {
+        display: none;
+    }
+
+    .nav .links a.action {
+        justify-content: center;
+        margin: 6px 0;
+    }
+
+    .site-footer-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        gap: 30px;
+    }
+
+    .site-footer-grid > div:first-child {
+        grid-column: 1 / -1;
+    }
+
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .careers-hero {
+        padding: 55px 20px;
+    }
+
+    .careers-hero h1 {
+        font-size: 35px;
+    }
+
+    .careers-hero h2 {
+        font-size: 22px;
+    }
+
+    .careers-hero p {
+        font-size: 15px;
+    }
+
+    .career-section,
+    .application-section {
+        padding: 48px 18px;
+    }
+
+    .benefits-grid,
+    .roles-grid,
+    .recruitment-grid,
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .benefit-card,
+    .role-card,
+    .recruitment-card {
+        padding: 24px;
+    }
+
+    .application-panel {
+        padding: 25px 20px;
+    }
+
+    .career-actions {
+        flex-direction: column;
+        max-width: 360px;
+        margin: 25px auto 0;
+    }
+
+    .career-contact,
+    .final-message {
+        padding: 50px 20px;
+    }
+
+    .site-footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .site-footer-grid > div:first-child {
+        grid-column: auto;
+    }
+
+    .nav .brand {
+        min-width: 0;
+        flex-shrink: 1;
+    }
+
+    .nav .brand-name {
+        font-size: 12px;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    .nav .brand-logo {
+        width: 45px;
+        height: 45px;
+    }
+
+    .nav .brand-location {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .site-menu-toggle {
+        padding: 9px;
+        flex-shrink: 0;
+    }
+
+    .site-menu-toggle span {
+        display: none;
+    }
+
+    .floating-whatsapp {
+        bottom: max(16px,env(safe-area-inset-bottom));
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .benefit-card,
+    .role-card,
+    .submit-button,
+    .floating-whatsapp {
+        transition: none;
+    }
+
 }
 
 </style>
@@ -485,575 +784,1785 @@ body {margin:0;}
 
 <body>
 
-<header>
-<nav class="nav">
-
-<a class="brand" href="index.html">
-  <img src="Supportive%20Home%20Care%20Emblem.png"
-       alt="Maxelaura Healthcare Logo"
-       class="brand-logo">
-  <div class="brand-text">
-    <span class="brand-name">MAXELAURA HEALTHCARE</span>
-    <span class="brand-location">BENGALURU</span>
-  </div>
+<a class="skip-link" href="#main-content">
+    Skip to main content
 </a>
 
-<div class="links">
-  <a href="index.html">Home</a>
-  <a href="services.html">Services</a>
-  <a href="about.html">About Us</a>
-  <a href="leadership.html">Leadership</a>
-  <a class="action" href="request-care.html">Request Care</a>
-  <a class="active" href="careers.html" aria-current="page">Careers</a>
-  <a href="contact.html">Contact</a>
-</div>
+<!-- HEADER -->
 
-</nav>
+<header>
+
+    <nav class="nav" aria-label="Main navigation">
+
+        <a class="brand" href="index.html">
+
+            <img
+                src="Supportive%20Home%20Care%20Emblem.png"
+                alt="Maxelaura Healthcare Logo"
+                class="brand-logo">
+
+            <div class="brand-text">
+
+                <span class="brand-name">
+                    MAXELAURA HEALTHCARE
+                </span>
+
+                <span class="brand-location">
+                    BENGALURU
+                </span>
+
+            </div>
+
+        </a>
+
+        <button
+            class="site-menu-toggle"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="site-navigation">
+
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+
+            <span>Menu</span>
+
+        </button>
+
+        <div class="links" id="site-navigation">
+
+            <a href="index.html">Home</a>
+
+            <a href="services.html">Services</a>
+
+            <a href="about.html">About Us</a>
+
+            <a href="leadership.html">Leadership</a>
+
+            <a href="request-care.html" class="action">
+                Request Care
+            </a>
+
+            <a href="careers.html"
+               class="active"
+               aria-current="page">
+                Careers
+            </a>
+
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+    </nav>
+
 </header>
 
-<main class="careers-page">
+<!-- MAIN CONTENT -->
+
+<main class="careers-page" id="main-content" tabindex="-1">
+
+<!-- REUSABLE ICONS -->
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="0"
+     height="0"
+     aria-hidden="true"
+     style="position:absolute;overflow:hidden">
+
+    <symbol id="icon-heart" viewBox="0 0 24 24">
+
+        <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/>
+
+    </symbol>
+
+    <symbol id="icon-growth" viewBox="0 0 24 24">
+
+        <path d="M3 17l6-6 4 4 8-8M15 7h6v6"/>
+
+    </symbol>
+
+    <symbol id="icon-team" viewBox="0 0 24 24">
+
+        <circle cx="9" cy="8" r="3"/>
+
+        <path d="M3 20v-2a6 6 0 0 1 12 0v2M17 5a3 3 0 0 1 0 6M18 14a5 5 0 0 1 3 5v1"/>
+
+    </symbol>
+
+    <symbol id="icon-medical" viewBox="0 0 24 24">
+
+        <rect x="3" y="6" width="18" height="15" rx="3"/>
+
+        <path d="M8 6V3h8v3M12 10v7M8.5 13.5h7"/>
+
+    </symbol>
+
+    <symbol id="icon-home" viewBox="0 0 24 24">
+
+        <path d="M3 10l9-7 9 7M5 9v12h14V9M12 12v6M9 15h6"/>
+
+    </symbol>
+
+    <symbol id="icon-movement" viewBox="0 0 24 24">
+
+        <circle cx="13" cy="4" r="2"/>
+
+        <path d="M7 21l4-7-3-4 4-3 4 4h4M11 14l5 3 2 4M8 10l-4 3"/>
+
+    </symbol>
+
+    <symbol id="icon-person" viewBox="0 0 24 24">
+
+        <circle cx="12" cy="7" r="4"/>
+
+        <path d="M4 21v-2a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v2"/>
+
+    </symbol>
+
+    <symbol id="icon-clipboard" viewBox="0 0 24 24">
+
+        <rect x="4" y="5" width="16" height="16" rx="3"/>
+
+        <rect x="8" y="2" width="8" height="6" rx="2"/>
+
+        <path d="M8 12h8M8 16h6"/>
+
+    </symbol>
+
+    <symbol id="icon-baby" viewBox="0 0 24 24">
+
+        <circle cx="12" cy="12" r="9"/>
+
+        <path d="M12 3c3 0 3 4 0 4M8 11h.01M16 11h.01M9 15c2 2 4 2 6 0"/>
+
+    </symbol>
+
+    <symbol id="icon-doctor" viewBox="0 0 24 24">
+
+        <path d="M5 3v6a5 5 0 0 0 10 0V3M3 3h4M13 3h4M10 14v3a4 4 0 0 0 8 0v-2"/>
+
+        <circle cx="18" cy="12" r="3"/>
+
+    </symbol>
+
+</svg>
+
+<!-- HERO -->
 
 <section class="careers-hero">
 
-  <div class="eyebrow">BUILD YOUR CAREER WITH MAXELAURA</div>
+    <div class="eyebrow">
+        BUILD YOUR CAREER WITH MAXELAURA
+    </div>
 
-  <h1>Careers at Maxelaura Healthcare</h1>
+    <h1>Careers at Maxelaura Healthcare</h1>
 
-  <h2>Be Part of a Team That Cares</h2>
+    <h2>Be Part of a Team That Cares</h2>
 
-  <p>
-    At Maxelaura Healthcare, we believe that compassionate
-    healthcare begins with dedicated people.
-    We welcome professionals who share our commitment
-    to dignity, empathy, professionalism and quality care.
-  </p>
+    <p>
+        At Maxelaura Healthcare, we believe that compassionate
+        healthcare begins with dedicated people.
+        We welcome professionals who share our commitment
+        to dignity, empathy, professionalism and quality care.
+    </p>
 
-  <a class="career-button" href="#join-our-team">
-    Apply Now
-  </a>
+    <div class="career-actions">
+
+        <a class="button" href="#join-our-team">
+            Apply Now
+        </a>
+
+        <a class="button outline" href="#career-opportunities">
+            Explore Opportunities
+        </a>
+
+    </div>
 
 </section>
+
+<!-- WHY JOIN MAXELAURA -->
 
 <section class="career-section">
 
-  <div class="section-heading">
-    <div class="eyebrow">GROW WITH US</div>
-    <h2>Why Join Maxelaura?</h2>
-    <p>
-      Be part of a healthcare organization focused on making
-      a meaningful difference in the lives of individuals and families.
-    </p>
-  </div>
+    <div class="section-heading">
 
-  <div class="benefits-grid">
+        <div class="eyebrow">
+            GROW WITH US
+        </div>
 
-    <article class="benefit-card">
+        <h2>Why Join Maxelaura?</h2>
 
-      <div class="benefit-icon">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/>
-        </svg>
-      </div>
+        <p>
+            Be part of a healthcare organization focused
+            on making a meaningful difference in the lives
+            of individuals and families.
+        </p>
 
-      <h3>Compassionate Culture</h3>
+        <div class="heading-line"></div>
 
-      <p>
-        Work in an environment that values kindness,
-        respect, empathy and patient-centered care.
-      </p>
+    </div>
 
-    </article>
+    <div class="benefits-grid">
 
-    <article class="benefit-card">
+        <article class="benefit-card">
 
-      <div class="benefit-icon">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M3 17l6-6 4 4 8-8M15 7h6v6"/>
-        </svg>
-      </div>
+            <div class="benefit-icon">
 
-      <h3>Professional Growth</h3>
+                <svg aria-hidden="true">
+                    <use href="#icon-heart"/>
+                </svg>
 
-      <p>
-        Build valuable experience while contributing
-        your knowledge and skills to home healthcare services.
-      </p>
+            </div>
 
-    </article>
+            <h3>Compassionate Culture</h3>
 
-    <article class="benefit-card">
+            <p>
+                Work in an environment that values kindness,
+                respect, empathy and patient-centered care.
+            </p>
 
-      <div class="benefit-icon">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <circle cx="9" cy="8" r="3"/>
-          <path d="M3 20v-2a6 6 0 0 1 12 0v2M17 5a3 3 0 0 1 0 6M18 14a5 5 0 0 1 3 5v1"/>
-        </svg>
-      </div>
+        </article>
 
-      <h3>Collaborative Team</h3>
+        <article class="benefit-card">
 
-      <p>
-        Work alongside professionals who believe
-        in teamwork, accountability and shared purpose.
-      </p>
+            <div class="benefit-icon">
 
-    </article>
+                <svg aria-hidden="true">
+                    <use href="#icon-growth"/>
+                </svg>
 
-  </div>
+            </div>
+
+            <h3>Professional Growth</h3>
+
+            <p>
+                Build valuable experience while contributing
+                your knowledge and skills to home healthcare services.
+            </p>
+
+        </article>
+
+        <article class="benefit-card">
+
+            <div class="benefit-icon">
+
+                <svg aria-hidden="true">
+                    <use href="#icon-team"/>
+                </svg>
+
+            </div>
+
+            <h3>Collaborative Team</h3>
+
+            <p>
+                Work alongside professionals who believe
+                in teamwork, accountability and shared purpose.
+            </p>
+
+        </article>
+
+    </div>
 
 </section>
 
-<section class="roles-section">
+<!-- CAREER OPPORTUNITIES -->
 
-<div class="career-section">
+<section class="roles-section" id="career-opportunities">
 
-  <div class="section-heading">
-    <div class="eyebrow">CAREER OPPORTUNITIES</div>
-    <h2>Find Your Area of Expertise</h2>
-    <p>
-      Explore potential career opportunities.
-      All positions are subject to current requirements and availability.
-    </p>
-  </div>
+    <div class="career-section">
 
-  <div class="roles-grid">
+        <div class="section-heading">
 
-    <article class="role-card">
-      <h3>Nursing Professionals</h3>
-      <p>Qualified nursing professionals interested in providing compassionate care at home.</p>
-      <a class="role-link" href="#join-our-team"
-         data-role="Nurse">Apply for this role →</a>
-    </article>
+            <div class="eyebrow">
+                CAREER OPPORTUNITIES
+            </div>
 
-    <article class="role-card">
-      <h3>Home Caregivers</h3>
-      <p>Support patients with daily living activities, personal assistance and comfort.</p>
-      <a class="role-link" href="#join-our-team"
-         data-role="Caregiver">Apply for this role →</a>
-    </article>
+            <h2>Find Your Area of Expertise</h2>
 
-    <article class="role-card">
-      <h3>Physiotherapists</h3>
-      <p>Support mobility, physical rehabilitation and functional recovery.</p>
-      <a class="role-link" href="#join-our-team"
-         data-role="Physiotherapist">Apply for this role →</a>
-    </article>
+            <p>
+                Explore potential career opportunities
+                across our healthcare and support services.
+                All positions are subject to current
+                requirements and availability.
+            </p>
 
-    <article class="role-card">
-      <h3>Elder Care Professionals</h3>
-      <p>Support the dignity, comfort and well-being of older adults.</p>
-      <a class="role-link" href="#join-our-team"
-         data-role="Elder Care Professional">Apply for this role →</a>
-    </article>
+            <div class="heading-line"></div>
 
-    <article class="role-card">
-      <h3>Patient Care Assistants</h3>
-      <p>Assist with non-clinical daily care needs under appropriate supervision.</p>
-      <a class="role-link" href="#join-our-team"
-         data-role="Patient Care Assistant">Apply for this role →</a>
-    </article>
+        </div>
 
-    <article class="role-card">
-      <h3>Healthcare Administration</h3>
-      <p>Support care coordination, administration and organizational operations.</p>
-      <a class="role-link" href="#join-our-team"
-         data-role="Healthcare Administration">Apply for this role →</a>
-    </article>
+        <div class="roles-grid">
 
-    <article class="role-card">
-      <h3>Nannies &amp; Childcare Caregivers</h3>
-      <p>Provide attentive, responsible and compassionate baby and childcare assistance.</p>
-      <a class="role-link" href="#join-our-team"
-         data-role="Nanny / Childcare Caregiver">Apply for this role →</a>
-    </article>
+            <!-- NURSING -->
 
-  </div>
+            <article class="role-card">
 
-</div>
+                <div class="role-icon">
+
+                    <svg aria-hidden="true">
+                        <use href="#icon-medical"/>
+                    </svg>
+
+                </div>
+
+                <h3>Nursing Professionals</h3>
+
+                <p>
+                    Qualified nursing professionals interested
+                    in providing compassionate care at home
+                    within their professional scope of practice.
+                </p>
+
+                <a class="role-link"
+                   href="#join-our-team"
+                   data-role="Nurse">
+
+                    Apply for this role &rarr;
+
+                </a>
+
+            </article>
+
+            <!-- CAREGIVERS -->
+
+            <article class="role-card">
+
+                <div class="role-icon">
+
+                    <svg aria-hidden="true">
+                        <use href="#icon-home"/>
+                    </svg>
+
+                </div>
+
+                <h3>Home Caregivers</h3>
+
+                <p>
+                    Support patients with daily living
+                    activities, personal assistance,
+                    companionship and comfort.
+                </p>
+
+                <a class="role-link"
+                   href="#join-our-team"
+                   data-role="Caregiver">
+
+                    Apply for this role &rarr;
+
+                </a>
+
+            </article>
+
+            <!-- PHYSIOTHERAPISTS -->
+
+            <article class="role-card">
+
+                <div class="role-icon">
+
+                    <svg aria-hidden="true">
+                        <use href="#icon-movement"/>
+                    </svg>
+
+                </div>
+
+                <h3>Physiotherapists</h3>
+
+                <p>
+                    Support mobility, physical rehabilitation
+                    and functional recovery through
+                    appropriate professional care.
+                </p>
+
+                <a class="role-link"
+                   href="#join-our-team"
+                   data-role="Physiotherapist">
+
+                    Apply for this role &rarr;
+
+                </a>
+
+            </article>
+
+            <!-- ELDER CARE -->
+
+            <article class="role-card">
+
+                <div class="role-icon">
+
+                    <svg aria-hidden="true">
+                        <use href="#icon-person"/>
+                    </svg>
+
+                </div>
+
+                <h3>Elder Care Professionals</h3>
+
+                <p>
+                    Support the dignity, comfort,
+                    independence and well-being
+                    of older adults.
+                </p>
+
+                <a class="role-link"
+                   href="#join-our-team"
+                   data-role="Elder Care Professional">
+
+                    Apply for this role &rarr;
+
+                </a>
+
+            </article>
+
+            <!-- PATIENT CARE ASSISTANTS -->
+
+            <article class="role-card">
+
+                <div class="role-icon">
+
+                    <svg aria-hidden="true">
+                        <use href="#icon-heart"/>
+                    </svg>
+
+                </div>
+
+                <h3>Patient Care Assistants</h3>
+
+                <p>
+                    Assist with non-clinical daily care needs
+                    and patient comfort under
+                    appropriate supervision.
+                </p>
+
+                <a class="role-link"
+                   href="#join-our-team"
+                   data-role="Patient Care Assistant">
+
+                    Apply for this role &rarr;
+
+                </a>
+
+            </article>
+
+            <!-- ADMINISTRATION -->
+
+            <article class="role-card">
+
+                <div class="role-icon">
+
+                    <svg aria-hidden="true">
+                        <use href="#icon-clipboard"/>
+                    </svg>
+
+                </div>
+
+                <h3>Healthcare Administration</h3>
+
+                <p>
+                    Support care coordination,
+                    administration, documentation
+                    and organizational operations.
+                </p>
+
+                <a class="role-link"
+                   href="#join-our-team"
+                   data-role="Healthcare Administration">
+
+                    Apply for this role &rarr;
+
+                </a>
+
+            </article>
+
+            <!-- NANNIES -->
+
+            <article class="role-card">
+
+                <div class="role-icon">
+
+                    <svg aria-hidden="true">
+                        <use href="#icon-baby"/>
+                    </svg>
+
+                </div>
+
+                <h3>Nannies &amp; Childcare Caregivers</h3>
+
+                <p>
+                    Provide attentive, responsible
+                    and compassionate baby and
+                    childcare assistance to families.
+                </p>
+
+                <a class="role-link"
+                   href="#join-our-team"
+                   data-role="Nanny / Childcare Caregiver">
+
+                    Apply for this role &rarr;
+
+                </a>
+
+            </article>
+
+            <!-- DOCTORS -->
+
+            <article class="role-card">
+
+                <div class="role-icon">
+
+                    <svg aria-hidden="true">
+                        <use href="#icon-doctor"/>
+                    </svg>
+
+                </div>
+
+                <h3>Medical Professionals</h3>
+
+                <p>
+                    Appropriately qualified and registered
+                    medical professionals interested
+                    in home healthcare opportunities.
+                </p>
+
+                <a class="role-link"
+                   href="#join-our-team"
+                   data-role="Doctor">
+
+                    Apply for this role &rarr;
+
+                </a>
+
+            </article>
+
+            <!-- OTHER OPPORTUNITIES -->
+
+            <article class="role-card">
+
+                <div class="role-icon">
+
+                    <svg aria-hidden="true">
+                        <use href="#icon-team"/>
+                    </svg>
+
+                </div>
+
+                <h3>Other Healthcare Opportunities</h3>
+
+                <p>
+                    Interested in contributing your skills
+                    in another area of healthcare?
+                    Share your professional background with us.
+                </p>
+
+                <a class="role-link"
+                   href="#join-our-team"
+                   data-role="Other">
+
+                    Submit Your Interest &rarr;
+
+                </a>
+
+            </article>
+
+        </div>
+
+    </div>
+
 </section>
+
+<!-- RECRUITMENT PROCESS -->
+
+<section class="recruitment-section">
+
+    <div class="career-section">
+
+        <div class="section-heading">
+
+            <div class="eyebrow">
+                YOUR CAREER JOURNEY
+            </div>
+
+            <h2>Our Recruitment Process</h2>
+
+            <p>
+                From your initial application to potential
+                onboarding, recruitment is based on
+                qualifications, suitability and
+                available opportunities.
+            </p>
+
+            <div class="heading-line"></div>
+
+        </div>
+
+        <div class="recruitment-grid">
+
+            <article class="recruitment-card">
+
+                <div class="recruitment-number">01</div>
+
+                <h3>Submit Application</h3>
+
+                <p>
+                    Complete the application form with
+                    your contact information, qualifications
+                    and relevant experience.
+                </p>
+
+            </article>
+
+            <article class="recruitment-card">
+
+                <div class="recruitment-number">02</div>
+
+                <h3>Application Review</h3>
+
+                <p>
+                    Our recruitment team reviews
+                    your profile against suitable
+                    employment opportunities.
+                </p>
+
+            </article>
+
+            <article class="recruitment-card">
+
+                <div class="recruitment-number">03</div>
+
+                <h3>Interview &amp; Verification</h3>
+
+                <p>
+                    Suitable candidates may be contacted
+                    for an interview, qualification checks
+                    and relevant background verification.
+                </p>
+
+            </article>
+
+            <article class="recruitment-card">
+
+                <div class="recruitment-number">04</div>
+
+                <h3>Onboarding</h3>
+
+                <p>
+                    Selected candidates proceed with
+                    the applicable employment formalities,
+                    orientation and onboarding requirements.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- APPLICATION FORM -->
 
 <section class="application-section" id="join-our-team">
 
-<div class="application-panel">
+    <div class="application-panel">
 
-  <div class="section-heading">
-    <div class="eyebrow">START YOUR JOURNEY</div>
-    <h2>Join Our Team</h2>
-    <p>
-      Complete the application form below.
-      Our recruitment team will review your details
-      and may contact you when suitable opportunities arise.
-    </p>
-  </div>
+        <div class="section-heading">
 
-  <form id="jobForm" class="application-form">
+            <div class="eyebrow">
+                START YOUR JOURNEY
+            </div>
 
-    <div class="form-row">
+            <h2>Join Our Team</h2>
 
-      <div class="form-field">
-        <label for="full_name">Full Name <span class="required">*</span></label>
-        <input id="full_name" name="full_name"
-               type="text" autocomplete="name"
-               placeholder="Enter your full name"
-               minlength="2" maxlength="120" required>
-      </div>
+            <p>
+                Complete the application form below.
+                Our recruitment team will review your details
+                and may contact you when suitable
+                opportunities arise.
+            </p>
 
-      <div class="form-field">
-        <label for="phone">Phone Number <span class="required">*</span></label>
-        <input id="phone" name="phone"
-               type="tel" autocomplete="tel"
-               placeholder="+91 XXXXX XXXXX"
-               maxlength="25" required>
-      </div>
+            <div class="heading-line"></div>
+
+        </div>
+
+        <noscript>
+
+            <p class="feedback error">
+
+                JavaScript is required to submit
+                your application. Please enable JavaScript
+                or contact our recruitment team.
+
+            </p>
+
+        </noscript>
+
+        <form id="jobForm" class="application-form">
+
+            <div class="notice">
+                Fields marked with an asterisk (*) are required.
+            </div>
+
+            <!-- NAME AND PHONE -->
+
+            <div class="form-row">
+
+                <div class="form-field">
+
+                    <label for="full_name">
+
+                        Full Name
+                        <span class="required">*</span>
+
+                    </label>
+
+                    <input
+                        id="full_name"
+                        name="full_name"
+                        type="text"
+                        autocomplete="name"
+                        placeholder="Enter your full name"
+                        minlength="2"
+                        maxlength="120"
+                        required>
+
+                </div>
+
+                <div class="form-field">
+
+                    <label for="phone">
+
+                        Phone Number
+                        <span class="required">*</span>
+
+                    </label>
+
+                    <input
+                        id="phone"
+                        name="phone"
+                        type="tel"
+                        autocomplete="tel"
+                        placeholder="+91 XXXXX XXXXX"
+                        maxlength="25"
+                        required>
+
+                </div>
+
+            </div>
+
+            <!-- EMAIL -->
+
+            <div class="form-field">
+
+                <label for="email">
+
+                    Email Address
+                    <span class="optional">(Optional)</span>
+
+                </label>
+
+                <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    placeholder="Enter your email address"
+                    maxlength="200">
+
+            </div>
+
+            <!-- POSITION AND QUALIFICATION -->
+
+            <div class="form-row">
+
+                <div class="form-field">
+
+                    <label for="role">
+
+                        Position Interested In
+                        <span class="required">*</span>
+
+                    </label>
+
+                    <select id="role" name="role" required>
+
+                        <option value="" disabled selected>
+                            Select a position
+                        </option>
+
+                        <option>Nurse</option>
+
+                        <option>Caregiver</option>
+
+                        <option>Physiotherapist</option>
+
+                        <option>Elder Care Professional</option>
+
+                        <option>Patient Care Assistant</option>
+
+                        <option>Healthcare Administration</option>
+
+                        <option>Nanny / Childcare Caregiver</option>
+
+                        <option>Doctor</option>
+
+                        <option>Other</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-field">
+
+                    <label for="qualification">
+
+                        Qualification
+                        <span class="required">*</span>
+
+                    </label>
+
+                    <input
+                        id="qualification"
+                        name="qualification"
+                        type="text"
+                        maxlength="200"
+                        placeholder="Qualification or training"
+                        required>
+
+                </div>
+
+            </div>
+
+            <!-- EXPERIENCE AND LOCATION -->
+
+            <div class="form-row">
+
+                <div class="form-field">
+
+                    <label for="experience">
+
+                        Experience
+                        <span class="required">*</span>
+
+                    </label>
+
+                    <select
+                        id="experience"
+                        name="experience"
+                        required>
+
+                        <option value="" disabled selected>
+                            Select experience
+                        </option>
+
+                        <option>Fresher</option>
+
+                        <option>Less than 1 year</option>
+
+                        <option>1 - 2 years</option>
+
+                        <option>3 - 5 years</option>
+
+                        <option>6 - 10 years</option>
+
+                        <option>More than 10 years</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-field">
+
+                    <label for="location">
+
+                        Current Location
+                        <span class="required">*</span>
+
+                    </label>
+
+                    <input
+                        id="location"
+                        name="location"
+                        type="text"
+                        maxlength="200"
+                        placeholder="City / locality"
+                        required>
+
+                </div>
+
+            </div>
+
+            <!-- AVAILABILITY -->
+
+            <div class="form-field">
+
+                <label for="availability">
+
+                    Availability
+                    <span class="required">*</span>
+
+                </label>
+
+                <select
+                    id="availability"
+                    name="availability"
+                    required>
+
+                    <option value="" disabled selected>
+                        Select availability
+                    </option>
+
+                    <option>Immediately</option>
+
+                    <option>Within 1 week</option>
+
+                    <option>Within 2 weeks</option>
+
+                    <option>Within 1 month</option>
+
+                    <option>Flexible / To be discussed</option>
+
+                </select>
+
+            </div>
+
+            <!-- ADDITIONAL INFORMATION -->
+
+            <div class="form-field">
+
+                <label for="message">
+
+                    Additional Information
+                    <span class="optional">(Optional)</span>
+
+                </label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    maxlength="1500"
+                    aria-describedby="applicationNotice"
+                    placeholder="Tell us about your experience, preferred shifts or relevant skills."></textarea>
+
+                <span class="notice" id="applicationNotice">
+
+                    Please do not include Aadhaar numbers,
+                    bank details, passwords or identity documents.
+                    Any further verification will be
+                    coordinated separately.
+
+                </span>
+
+            </div>
+
+            <!-- BASIC SPAM PROTECTION -->
+
+            <div class="honeypot" aria-hidden="true">
+
+                <label for="website">
+                    Website
+                </label>
+
+                <input
+                    id="website"
+                    name="website"
+                    tabindex="-1"
+                    autocomplete="off">
+
+            </div>
+
+            <!-- CONSENT -->
+
+            <label class="consent">
+
+                <input
+                    id="jobConsent"
+                    type="checkbox"
+                    required>
+
+                <span>
+
+                    I consent to Maxelaura Healthcare
+                    using the information provided
+                    to review my job application
+                    and contact me regarding suitable
+                    employment opportunities.
+
+                </span>
+
+            </label>
+
+            <!-- SUBMIT BUTTON -->
+
+            <button
+                id="jobSubmit"
+                class="submit-button"
+                type="submit"
+                disabled>
+
+                Submit Job Application
+
+            </button>
+
+            <!-- FORM FEEDBACK -->
+
+            <div
+                id="jobFeedback"
+                class="feedback"
+                role="status"
+                aria-live="polite"
+                aria-atomic="true"></div>
+
+            <div class="notice">
+
+                Submission of this application does not
+                guarantee employment. Selection is subject
+                to suitable vacancies, eligibility,
+                qualifications and applicable verification.
+
+            </div>
+
+        </form>
 
     </div>
 
-    <div class="form-field">
-      <label for="email">Email Address</label>
-      <input id="email" name="email"
-             type="email" autocomplete="email"
-             placeholder="Enter your email address"
-             maxlength="200">
-    </div>
-
-    <div class="form-row">
-
-      <div class="form-field">
-        <label for="role">Position Interested In <span class="required">*</span></label>
-
-        <select id="role" name="role" required>
-          <option value="" disabled selected>Select a position</option>
-          <option>Nurse</option>
-          <option>Caregiver</option>
-          <option>Physiotherapist</option>
-          <option>Elder Care Professional</option>
-          <option>Patient Care Assistant</option>
-          <option>Healthcare Administration</option>
-          <option>Nanny / Childcare Caregiver</option>
-          <option>Doctor</option>
-          <option>Other</option>
-        </select>
-      </div>
-
-      <div class="form-field">
-        <label for="qualification">Qualification <span class="required">*</span></label>
-        <input id="qualification" name="qualification"
-               type="text" maxlength="200"
-               placeholder="Qualification or training" required>
-      </div>
-
-    </div>
-
-    <div class="form-row">
-
-      <div class="form-field">
-        <label for="experience">Experience <span class="required">*</span></label>
-
-        <select id="experience" name="experience" required>
-          <option value="" disabled selected>Select experience</option>
-          <option>Fresher</option>
-          <option>Less than 1 year</option>
-          <option>1 - 2 years</option>
-          <option>3 - 5 years</option>
-          <option>6 - 10 years</option>
-          <option>More than 10 years</option>
-        </select>
-      </div>
-
-      <div class="form-field">
-        <label for="location">Current Location <span class="required">*</span></label>
-        <input id="location" name="location"
-               type="text" maxlength="200"
-               placeholder="City / locality" required>
-      </div>
-
-    </div>
-
-    <div class="form-field">
-      <label for="availability">Availability <span class="required">*</span></label>
-
-      <select id="availability" name="availability" required>
-        <option value="" disabled selected>Select availability</option>
-        <option>Immediately</option>
-        <option>Within 1 week</option>
-        <option>Within 2 weeks</option>
-        <option>Within 1 month</option>
-        <option>Flexible / To be discussed</option>
-      </select>
-    </div>
-
-    <div class="form-field">
-      <label for="message">Additional Information</label>
-      <textarea id="message" name="message"
-                maxlength="1500"
-                placeholder="Tell us about your experience, preferred shifts or relevant skills."></textarea>
-    </div>
-
-    <div class="honeypot" aria-hidden="true">
-      <label for="website">Website</label>
-      <input id="website" name="website"
-             tabindex="-1" autocomplete="off">
-    </div>
-
-    <label class="consent">
-      <input id="jobConsent" type="checkbox" required>
-      <span>
-        I consent to Maxelaura Healthcare using the information
-        provided to review my job application and contact me
-        regarding suitable employment opportunities.
-      </span>
-    </label>
-
-    <button id="jobSubmit" class="submit-button" type="submit">
-      Submit Job Application
-    </button>
-
-    <div id="jobFeedback" class="feedback"
-         role="status" aria-live="polite"></div>
-
-    <div class="notice">
-      Submission does not guarantee employment.
-      Please do not include Aadhaar numbers, bank details
-      or identity documents in this application.
-      Any further verification will be coordinated separately.
-    </div>
-
-  </form>
-
-</div>
 </section>
+
+<!-- CAREER CONTACT -->
 
 <section class="career-contact">
 
-  <h2>Have Questions About Careers?</h2>
+    <div class="eyebrow">
+        WE ARE HERE TO HELP
+    </div>
 
-  <p>
-    Connect with our team to discuss career opportunities,
-    qualifications and application requirements.
-  </p>
+    <h2>Have Questions About Careers?</h2>
 
-  <div class="contact-actions">
+    <p>
+        Connect with our team to discuss career opportunities,
+        qualifications and application requirements.
+    </p>
 
-    <a class="career-button"
-       href="mailto:contact.elarahealthcarellp@gmail.com?subject=Career%20Enquiry%20-%20Maxelaura%20Healthcare">
-      Email Our Team
+    <div class="career-actions">
+
+        <a
+            class="button"
+            href="mailto:contact.elarahealthcarellp@gmail.com?subject=Career%20Enquiry%20-%20Maxelaura%20Healthcare">
+
+            Email Our Team
+
+        </a>
+
+        <a
+            class="button outline"
+            href="tel:+918147461116">
+
+            Call Our Team
+
+        </a>
+
+        <a
+            class="button outline"
+            href="contact.html">
+
+            Contact Us
+
+        </a>
+
+    </div>
+
+    <a
+        class="email-link"
+        href="mailto:contact.elarahealthcarellp@gmail.com">
+
+        contact.elarahealthcarellp@gmail.com
+
     </a>
-
-    <a class="career-button whatsapp"
-       href="https://wa.me/message/RUPXGM5BZYWVI1"
-       target="_blank" rel="noopener noreferrer">
-      Chat on WhatsApp
-    </a>
-
-    <a class="career-button teal" href="contact.html">
-      Contact Us
-    </a>
-
-  </div>
-
-  <a class="email-link"
-     href="mailto:contact.elarahealthcarellp@gmail.com">
-    contact.elarahealthcarellp@gmail.com
-  </a>
 
 </section>
 
+<!-- FINAL MESSAGE -->
+
 <section class="final-message">
 
-  <h2>Grow With Purpose. Care With Compassion.</h2>
+    <div class="eyebrow">
+        MAKE A MEANINGFUL DIFFERENCE
+    </div>
 
-  <p>
-    At Maxelaura Healthcare, every contribution matters.
-    Together, we aim to create a supportive environment
-    where professionalism, empathy and commitment to
-    quality healthcare guide everything we do.
-  </p>
+    <h2>Grow With Purpose. Care With Compassion.</h2>
 
-  <div class="motto">Compassion • Trust • Care</div>
+    <p>
+        At Maxelaura Healthcare, every contribution matters.
+        Together, we aim to create a supportive environment
+        where professionalism, empathy and commitment to
+        quality healthcare guide everything we do.
+    </p>
+
+    <div class="motto">
+        Compassion &bull; Trust &bull; Care
+    </div>
 
 </section>
 
 </main>
 
+<!-- PROFESSIONAL FOOTER -->
+
 <footer>
-<div class="wrap">
 
-  <img src="Supportive%20Home%20Care%20Emblem.png"
-       alt="Maxelaura Healthcare Logo"
-       class="footer-logo">
+    <div class="wrap">
 
-  <div><strong>MAXELAURA HEALTHCARE</strong></div>
+        <div class="site-footer-grid">
 
-  <p>Supportive Home Care</p>
-  <p>Home healthcare with compassion, dignity and respect.</p>
-  <p>Indiranagar, Bengaluru, Karnataka, India</p>
+            <div>
 
-  <small>© 2026 Maxelaura Healthcare. All rights reserved.</small>
+                <img
+                    src="Supportive%20Home%20Care%20Emblem.png"
+                    alt="Maxelaura Healthcare Logo"
+                    class="footer-logo"
+                    loading="lazy">
 
-</div>
+                <h3>Maxelaura Healthcare</h3>
+
+                <p>Supportive Home Care</p>
+
+                <p>
+                    Home healthcare with compassion,
+                    dignity and respect.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+
+                <a href="services.html">Our Services</a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="leadership.html">Leadership</a>
+
+                <a href="request-care.html">Request Care</a>
+
+                <a href="careers.html">Careers</a>
+
+            </div>
+
+            <div>
+
+                <h3>Contact Us</h3>
+
+                <p>
+                    Indiranagar, Bengaluru,<br>
+                    Karnataka, India
+                </p>
+
+                <a href="tel:+918147461116">
+                    +91 81474 61116
+                </a>
+
+                <a href="mailto:contact.elarahealthcarellp@gmail.com">
+                    contact.elarahealthcarellp@gmail.com
+                </a>
+
+                <a href="contact.html">
+                    Contact &amp; Office Details
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="site-footer-bottom">
+
+            <small>
+                &copy; 2026 Maxelaura Healthcare.
+                All rights reserved.
+            </small>
+
+        </div>
+
+    </div>
+
 </footer>
 
-<a class="whatsapp-float"
-   href="https://wa.me/message/RUPXGM5BZYWVI1"
-   target="_blank" rel="noopener noreferrer"
-   aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+<!-- SINGLE FLOATING WHATSAPP BUTTON -->
 
-  <svg viewBox="0 0 24 24" aria-hidden="true">
-    <path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 21l1.9-5.6A8.5 8.5 0 1 1 21 11.5z"/>
-    <path d="M9 8c.5 3 2 4.5 5 6l2-1"/>
-  </svg>
+<a class="floating-whatsapp"
+   href="https://wa.me/message/RUPXGM5BZYWVI1"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with Maxelaura Healthcare on WhatsApp"
+   title="Chat on WhatsApp">
+
+    <svg viewBox="0 0 24 24"
+         fill="currentColor"
+         aria-hidden="true">
+
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.372-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479s1.065 2.876 1.213 3.074c.149.199 2.095 3.2 5.076 4.487.709.306 1.262.489 1.693.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12.004 21.8h-.004a9.87 9.87 0 01-5.031-1.377l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.25c.001-5.45 4.436-9.883 9.887-9.883a9.82 9.82 0 016.988 2.9 9.825 9.825 0 012.894 6.99c-.002 5.45-4.437 9.884-9.885 9.884zM20.42 3.58A11.82 11.82 0 0012.005.1C5.45.1.116 5.433.113 11.99c0 2.096.547 4.142 1.588 5.945L.014 24l6.304-1.654a11.89 11.89 0 005.682 1.447h.005c6.554 0 11.89-5.334 11.893-11.891a11.82 11.82 0 00-3.478-8.322z"/>
+
+    </svg>
 
 </a>
 
+<!-- MOBILE NAVIGATION SCRIPT -->
+
 <script>
 
-const SUPABASE_URL =
-  "https://wkbkxiaedjbjzawnqvpv.supabase.co";
+(function () {
 
-const SUPABASE_KEY =
-  "sb_publishable_qlHAOospC3BFtqPJXeGD8g_KmzR7H8I";
+    const nav = document.querySelector('.nav');
 
-const form = document.getElementById("jobForm");
-const button = document.getElementById("jobSubmit");
-const feedback = document.getElementById("jobFeedback");
-const roleSelect = document.getElementById("role");
+    const menuToggle =
+        document.querySelector('.site-menu-toggle');
 
-document.querySelectorAll("[data-role]").forEach(link => {
+    const navigationLinks =
+        document.getElementById('site-navigation');
 
-  link.addEventListener("click",function() {
+    nav.classList.add('menu-ready');
 
-    const selectedRole = this.dataset.role;
+    function closeMenu() {
 
-    if (
-      Array.from(roleSelect.options).some(
-        option => option.value === selectedRole
-      )
-    ) {
-      roleSelect.value = selectedRole;
+        navigationLinks.classList.remove('is-open');
+
+        menuToggle.setAttribute(
+            'aria-expanded',
+            'false'
+        );
+
     }
 
-  });
+    menuToggle.addEventListener('click', function () {
 
-});
+        const isOpen =
+            navigationLinks.classList.toggle('is-open');
 
-function showFeedback(message,type) {
-  feedback.textContent = message;
-  feedback.className = "feedback " + type;
-}
+        menuToggle.setAttribute(
+            'aria-expanded',
+            String(isOpen)
+        );
 
-form.addEventListener("submit",async function(event) {
+    });
 
-  event.preventDefault();
+    nav.addEventListener('keydown', function (event) {
 
-  if (button.disabled) return;
+        if (
+            event.key === 'Escape' &&
+            navigationLinks.classList.contains('is-open')
+        ) {
 
-  const data = new FormData(form);
+            closeMenu();
 
-  if (String(data.get("website") || "").trim()) {
-    showFeedback("Unable to submit this application.","error");
-    return;
-  }
+            menuToggle.focus();
 
-  const record = {
-    full_name:String(data.get("full_name") || "").trim(),
-    phone:String(data.get("phone") || "").trim(),
-    email:String(data.get("email") || "").trim().toLowerCase(),
-    role:String(data.get("role") || "").trim(),
-    qualification:String(data.get("qualification") || "").trim(),
-    experience:String(data.get("experience") || "").trim(),
-    location:String(data.get("location") || "").trim(),
-    availability:String(data.get("availability") || "").trim(),
-    message:String(data.get("message") || "").trim()
-  };
+        }
 
-  const phoneDigits = record.phone.replace(/\D/g,"");
+    });
 
-  if (record.full_name.length < 2) {
-    showFeedback("Please enter your full name.","error");
-    return;
-  }
+    navigationLinks.addEventListener('click', function (event) {
 
-  if (
-    !/^\+?[\d\s().-]+$/.test(record.phone) ||
-    phoneDigits.length < 10 ||
-    phoneDigits.length > 15
-  ) {
-    showFeedback("Please enter a valid phone number.","error");
-    return;
-  }
+        if (event.target.closest('a')) {
 
-  if (
-    record.email &&
-    !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(record.email)
-  ) {
-    showFeedback("Please enter a valid email address.","error");
-    return;
-  }
+            closeMenu();
 
-  if (
-    !record.role ||
-    !record.qualification ||
-    !record.experience ||
-    !record.location ||
-    !record.availability
-  ) {
-    showFeedback("Please complete all required fields.","error");
-    return;
-  }
+        }
 
-  if (!document.getElementById("jobConsent").checked) {
-    showFeedback("Please provide consent before submitting.","error");
-    return;
-  }
+    });
 
-  button.disabled = true;
-  button.textContent = "Submitting Application...";
+    const desktopScreen =
+        window.matchMedia('(min-width: 951px)');
 
-  showFeedback("Submitting your application. Please wait...","pending");
+    if (desktopScreen.addEventListener) {
 
-  try {
+        desktopScreen.addEventListener(
+            'change',
+            closeMenu
+        );
 
-    const response = await fetch(
-      SUPABASE_URL + "/rest/v1/job_applications",
-      {
-        method:"POST",
-        headers:{
-          "apikey":SUPABASE_KEY,
-          "Content-Type":"application/json",
-          "Prefer":"return=minimal"
-        },
-        body:JSON.stringify(record)
-      }
-    );
+    } else if (desktopScreen.addListener) {
 
-    if (!response.ok) {
-      throw new Error("Application failed: " + response.status);
+        desktopScreen.addListener(closeMenu);
+
     }
 
-    form.reset();
+})();
 
-    showFeedback(
-      "Thank you! Your application has been submitted successfully. Our recruitment team will review your details and may contact you.",
-      "success"
-    );
+</script>
 
-  } catch(error) {
+<!-- SUPABASE JOB APPLICATION INTEGRATION -->
 
-    console.error("Job application submission failed:",error);
+<script>
 
-    showFeedback(
-      "We were unable to confirm your application. Please contact our team or try again.",
-      "error"
-    );
+(function () {
 
-  } finally {
+    const SUPABASE_URL =
+        "https://wkbkxiaedjbjzawnqvpv.supabase.co";
+
+    const SUPABASE_KEY =
+        "sb_publishable_qlHAOospC3BFtqPJXeGD8g_KmzR7H8I";
+
+    const form =
+        document.getElementById("jobForm");
+
+    const button =
+        document.getElementById("jobSubmit");
+
+    const feedback =
+        document.getElementById("jobFeedback");
+
+    const roleSelect =
+        document.getElementById("role");
+
+    const consent =
+        document.getElementById("jobConsent");
+
+    /* AUTOMATIC POSITION SELECTION */
+
+    function selectRole(selectedRole) {
+
+        const matchingRole = Array.from(
+            roleSelect.options
+        ).find(option =>
+
+            option.value.toLowerCase() ===
+            selectedRole.trim().toLowerCase()
+
+        );
+
+        if (matchingRole && matchingRole.value) {
+
+            roleSelect.value = matchingRole.value;
+
+        }
+
+    }
+
+    document.querySelectorAll("[data-role]").forEach(link => {
+
+        link.addEventListener("click", function () {
+
+            selectRole(this.dataset.role);
+
+        });
+
+    });
+
+    const requestedRole = new URLSearchParams(
+
+        window.location.search
+
+    ).get("role");
+
+    if (requestedRole) {
+
+        selectRole(requestedRole);
+
+    }
+
+    /* FORM FEEDBACK */
+
+    function showFeedback(message, type) {
+
+        feedback.textContent = message;
+
+        feedback.className = "feedback " + type;
+
+    }
+
+    function validOption(id, value) {
+
+        return Array.from(
+
+            document.getElementById(id).options
+
+        ).some(option =>
+
+            option.value === value && value !== ""
+
+        );
+
+    }
+
+    function showError(message, fieldId) {
+
+        showFeedback(message, "error");
+
+        if (fieldId) {
+
+            document.getElementById(fieldId).focus();
+
+        }
+
+    }
+
+    /* FORM SUBMISSION */
+
+    form.addEventListener("submit", async function (event) {
+
+        event.preventDefault();
+
+        if (button.disabled) return;
+
+        const data = new FormData(form);
+
+        /* BASIC SPAM CHECK */
+
+        if (String(data.get("website") || "").trim()) {
+
+            showError(
+                "Unable to submit this application."
+            );
+
+            return;
+
+        }
+
+        /* EXISTING DATABASE STRUCTURE */
+
+        const record = {
+
+            full_name: String(
+                data.get("full_name") || ""
+            ).trim(),
+
+            phone: String(
+                data.get("phone") || ""
+            ).trim(),
+
+            email: String(
+                data.get("email") || ""
+            ).trim().toLowerCase(),
+
+            role: String(
+                data.get("role") || ""
+            ).trim(),
+
+            qualification: String(
+                data.get("qualification") || ""
+            ).trim(),
+
+            experience: String(
+                data.get("experience") || ""
+            ).trim(),
+
+            location: String(
+                data.get("location") || ""
+            ).trim(),
+
+            availability: String(
+                data.get("availability") || ""
+            ).trim(),
+
+            message: String(
+                data.get("message") || ""
+            ).trim()
+
+        };
+
+        const phoneDigits =
+            record.phone.replace(/\D/g, "");
+
+        /* NAME VALIDATION */
+
+        if (
+
+            record.full_name.length < 2 ||
+
+            record.full_name.length > 120
+
+        ) {
+
+            showError(
+
+                "Please enter your full name.",
+
+                "full_name"
+
+            );
+
+            return;
+
+        }
+
+        /* PHONE VALIDATION */
+
+        if (
+
+            !/^\+?[\d\s().-]+$/.test(record.phone) ||
+
+            phoneDigits.length < 10 ||
+
+            phoneDigits.length > 15 ||
+
+            record.phone.length > 25
+
+        ) {
+
+            showError(
+
+                "Please enter a valid phone number.",
+
+                "phone"
+
+            );
+
+            return;
+
+        }
+
+        /* EMAIL VALIDATION */
+
+        if (
+
+            record.email &&
+
+            (
+
+                !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(record.email) ||
+
+                record.email.length > 200
+
+            )
+
+        ) {
+
+            showError(
+
+                "Please enter a valid email address.",
+
+                "email"
+
+            );
+
+            return;
+
+        }
+
+        /* POSITION VALIDATION */
+
+        if (!validOption("role", record.role)) {
+
+            showError(
+
+                "Please select a position.",
+
+                "role"
+
+            );
+
+            return;
+
+        }
+
+        /* QUALIFICATION VALIDATION */
+
+        if (
+
+            !record.qualification ||
+
+            record.qualification.length > 200
+
+        ) {
+
+            showError(
+
+                "Please enter your qualification or training.",
+
+                "qualification"
+
+            );
+
+            return;
+
+        }
+
+        /* EXPERIENCE VALIDATION */
+
+        if (!validOption("experience", record.experience)) {
+
+            showError(
+
+                "Please select your experience.",
+
+                "experience"
+
+            );
+
+            return;
+
+        }
+
+        /* LOCATION VALIDATION */
+
+        if (
+
+            !record.location ||
+
+            record.location.length > 200
+
+        ) {
+
+            showError(
+
+                "Please enter your current location.",
+
+                "location"
+
+            );
+
+            return;
+
+        }
+
+        /* AVAILABILITY VALIDATION */
+
+        if (!validOption("availability", record.availability)) {
+
+            showError(
+
+                "Please select your availability.",
+
+                "availability"
+
+            );
+
+            return;
+
+        }
+
+        /* MESSAGE VALIDATION */
+
+        if (record.message.length > 1500) {
+
+            showError(
+
+                "Additional information must not exceed 1500 characters.",
+
+                "message"
+
+            );
+
+            return;
+
+        }
+
+        /* CONSENT VALIDATION */
+
+        if (!consent.checked) {
+
+            showError(
+
+                "Please provide consent before submitting.",
+
+                "jobConsent"
+
+            );
+
+            return;
+
+        }
+
+        /* SUBMISSION STATE */
+
+        button.disabled = true;
+
+        button.textContent = "Submitting...";
+
+        form.setAttribute("aria-busy", "true");
+
+        showFeedback(
+
+            "Submitting your application. Please wait...",
+
+            "pending"
+
+        );
+
+        /* SEND TO EXISTING ADMIN DATABASE */
+
+        try {
+
+            const response = await fetch(
+
+                SUPABASE_URL + "/rest/v1/job_applications",
+
+                {
+
+                    method: "POST",
+
+                    headers: {
+
+                        "apikey": SUPABASE_KEY,
+
+                        "Content-Type": "application/json",
+
+                        "Prefer": "return=minimal"
+
+                    },
+
+                    body: JSON.stringify(record)
+
+                }
+
+            );
+
+            if (!response.ok) {
+
+                throw new Error(
+
+                    "Application submission failed: " +
+                    response.status
+
+                );
+
+            }
+
+            form.reset();
+
+            showFeedback(
+
+                "Thank you for applying to Maxelaura Healthcare! Your application has been submitted successfully. Our recruitment team will review your details and may contact you regarding suitable opportunities.",
+
+                "success"
+
+            );
+
+        } catch (error) {
+
+            console.error(
+
+                "Job application submission failed:",
+
+                error
+
+            );
+
+            showFeedback(
+
+                "We were unable to confirm your application submission. Please contact our recruitment team before resubmitting to avoid duplicate applications.",
+
+                "error"
+
+            );
+
+        } finally {
+
+            button.disabled = false;
+
+            button.textContent = "Submit Job Application";
+
+            form.removeAttribute("aria-busy");
+
+        }
+
+    });
+
+    /* ENABLE FORM AFTER INITIALIZATION */
 
     button.disabled = false;
-    button.textContent = "Submit Job Application";
 
-  }
-
-});
+})();
 
 </script>
 
