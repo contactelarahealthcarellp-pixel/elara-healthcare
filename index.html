@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -14,7 +13,6 @@
 <link rel="icon" type="image/png" href="Supportive%20Home%20Care%20Emblem.png">
 
 <style>
-
 :root {
     --lavender: #EEE8F7;
     --mint: #DDF2EA;
@@ -201,10 +199,16 @@ header {
     font-size: 14px;
     font-weight: 700;
     transition: .2s ease;
+    cursor: pointer;
 }
 
 .button:hover {
     background: #B5D8CA;
+}
+
+.button:disabled {
+    opacity: .6;
+    cursor: not-allowed;
 }
 
 .button.secondary {
@@ -430,7 +434,7 @@ header {
     text-decoration: underline;
 }
 
-/* ABOUT AND EXPERIENCE */
+/* ABOUT */
 
 .about {
     background: var(--mint);
@@ -480,57 +484,133 @@ header {
     margin-bottom: 22px;
 }
 
-/* LEADERSHIP */
+/* TESTIMONIALS */
 
-.leadership {
-    background: var(--white);
-}
-
-.leader-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    max-width: 720px;
-    margin: auto;
-    gap: 24px;
-}
-
-.leader-card {
+#testimonials {
     background: var(--ivory);
+}
+
+.review-list {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(280px, 32%);
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 5px 3px 20px;
+    scrollbar-color: var(--lilac) transparent;
+}
+
+.review-card {
+    background: var(--white);
     border: 1px solid var(--border);
     border-radius: 20px;
-    padding: 28px 20px;
-    text-align: center;
+    padding: 25px;
+    scroll-snap-align: start;
+    box-shadow: 0 5px 20px rgba(64,54,77,.04);
+    overflow-wrap: anywhere;
 }
 
-.leader-card img {
-    display: block;
-    width: 155px;
-    height: 155px;
-    border-radius: 50%;
-    object-fit: cover;
-    object-position: center 23%;
-    margin: 0 auto 20px;
-    border: 5px solid var(--white);
-    box-shadow: 0 4px 15px rgba(64,54,77,.08);
+.review-stars {
+    color: #9C7528;
+    font-size: 21px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
 }
 
-.leader-card h3 {
-    font-family: Georgia, serif;
-    font-size: 23px;
-    font-weight: 500;
-    margin-bottom: 5px;
-}
-
-.leader-role {
-    color: var(--teal);
-    font-size: 13px;
-    font-weight: 700;
-}
-
-.leader-card p {
+.review-card p {
+    font-size: 14px;
     color: var(--muted);
+    line-height: 1.8;
+    white-space: pre-wrap;
+}
+
+.review-card strong {
+    display: block;
+    color: var(--dark);
+    margin-top: 18px;
+}
+
+.review-card div:last-child {
+    font-size: 12px;
+    color: var(--teal);
+    margin-top: 5px;
+}
+
+#review-state {
+    text-align: center;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.review-form {
+    max-width: 650px;
+    margin: 30px auto 0;
+    border: 1px solid var(--border);
+    background: var(--white);
+    border-radius: 18px;
+    padding: 25px;
+}
+
+.review-form summary {
+    cursor: pointer;
+    color: var(--teal);
+    font-weight: 700;
+    text-align: center;
+    padding: 10px;
+}
+
+.review-form form {
+    margin-top: 20px;
+}
+
+.review-form label {
+    display: block;
     font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.review-form input:not([type="checkbox"]),
+.review-form select,
+.review-form textarea {
+    width: 100%;
+    display: block;
+    margin-top: 7px;
+    padding: 13px;
+    border: 1px solid var(--border);
+    background: var(--ivory);
+    color: var(--dark);
+    border-radius: 9px;
+    font: inherit;
+    font-weight: 400;
+}
+
+.review-form textarea {
+    min-height: 125px;
+    resize: vertical;
+}
+
+.review-form input[type="checkbox"] {
+    accent-color: var(--teal);
+    margin-right: 7px;
+}
+
+.review-form small {
+    display: block;
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 18px;
+}
+
+.review-form .button {
+    width: 100%;
+}
+
+#review-message {
     margin: 12px 0 0;
+    font-size: 13px;
+    color: var(--dark);
 }
 
 /* CONTACT */
@@ -640,7 +720,12 @@ footer a:hover {
 /* ACCESSIBILITY */
 
 a:focus-visible,
-button:focus-visible {
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
+.review-list:focus-visible {
     outline: 3px solid var(--teal);
     outline-offset: 4px;
 }
@@ -703,6 +788,9 @@ button:focus-visible {
         height: 350px;
     }
 
+    .review-list {
+        grid-auto-columns: minmax(260px, 48%);
+    }
 }
 
 /* MOBILE */
@@ -794,25 +882,12 @@ button:focus-visible {
         font-size: 60px;
     }
 
-    .leader-grid {
-        gap: 12px;
+    .review-list {
+        grid-auto-columns: 90%;
     }
 
-    .leader-card {
-        padding: 20px 12px;
-    }
-
-    .leader-card img {
-        width: 110px;
-        height: 110px;
-    }
-
-    .leader-card h3 {
-        font-size: 18px;
-    }
-
-    .leader-card p {
-        font-size: 12px;
+    .review-form {
+        padding: 18px;
     }
 
     .footer-grid {
@@ -824,24 +899,19 @@ button:focus-visible {
         right: 16px;
         bottom: 16px;
     }
-
 }
 
 @media (max-width: 350px) {
-
-    .service-grid,
-    .leader-grid {
+    .service-grid {
         grid-template-columns: 1fr;
     }
 
     .brand-name {
         font-size: 10px;
     }
-
 }
 
 @media (prefers-reduced-motion: reduce) {
-
     html {
         scroll-behavior: auto;
     }
@@ -849,9 +919,7 @@ button:focus-visible {
     * {
         transition: none !important;
     }
-
 }
-
 </style>
 </head>
 
@@ -860,7 +928,8 @@ button:focus-visible {
 <!-- REUSABLE ICONS -->
 
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="0" height="0"
+     width="0"
+     height="0"
      aria-hidden="true"
      style="position:absolute;overflow:hidden">
 
@@ -960,6 +1029,8 @@ button:focus-visible {
             <a href="leadership.html">Leadership</a>
 
             <a href="careers.html">Careers</a>
+
+            <a href="#testimonials">Testimonials</a>
 
             <a href="contact.html">Contact</a>
 
@@ -1243,7 +1314,9 @@ button:focus-visible {
 
             <strong>20+</strong>
 
-            <span>Years of Healthcare Leadership Experience</span>
+            <span>
+                Years of Healthcare Leadership Experience
+            </span>
 
         </div>
 
@@ -1273,6 +1346,187 @@ button:focus-visible {
     </div>
 
 </section>
+
+<!-- CLIENT TESTIMONIALS -->
+
+<section id="testimonials" class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="eyebrow">
+                Client Testimonials
+            </div>
+
+            <h2>Care That Makes a Difference</h2>
+
+            <p>
+                Feedback from clients and families who have
+                experienced our home healthcare services.
+            </p>
+
+        </div>
+
+        <p id="review-state" role="status">
+            Loading reviews...
+        </p>
+
+        <div
+            class="review-list"
+            id="review-list"
+            aria-label="Published reviews"
+            tabindex="0">
+        </div>
+
+        <details class="review-form">
+
+            <summary>
+                Share Your Experience
+            </summary>
+
+            <form id="review-form">
+
+                <label>
+                    Public Display Name
+
+                    <input
+                        type="text"
+                        name="display_name"
+                        placeholder="First name or initials"
+                        required
+                        minlength="2"
+                        maxlength="80">
+                </label>
+
+                <label>
+                    Service Received
+
+                    <select name="service" required>
+
+                        <option value="">
+                            Select a service
+                        </option>
+
+                        <option>Nursing Care at Home</option>
+
+                        <option>Elder Care</option>
+
+                        <option>Doctor Home Visits</option>
+
+                        <option>Physiotherapy at Home</option>
+
+                        <option>Critical Care Nursing</option>
+
+                        <option>Mother &amp; Baby Care</option>
+
+                        <option>Facilitation &amp; Rehabilitation</option>
+
+                        <option>Medical Equipment Support</option>
+
+                        <option>ICU Home Setup</option>
+
+                        <option>Palliative Care</option>
+
+                        <option>Equipment Rental</option>
+
+                        <option>Compassionate Care</option>
+
+                    </select>
+
+                </label>
+
+                <label>
+                    City (Optional)
+
+                    <input
+                        type="text"
+                        name="location"
+                        maxlength="80"
+                        placeholder="Bengaluru">
+                </label>
+
+                <label>
+                    Your Rating
+
+                    <select name="rating" required>
+
+                        <option value="">
+                            Select your rating
+                        </option>
+
+                        <option value="5">
+                            ★★★★★ — Excellent
+                        </option>
+
+                        <option value="4">
+                            ★★★★ — Very Good
+                        </option>
+
+                        <option value="3">
+                            ★★★ — Good
+                        </option>
+
+                        <option value="2">
+                            ★★ — Fair
+                        </option>
+
+                        <option value="1">
+                            ★ — Poor
+                        </option>
+
+                    </select>
+
+                </label>
+
+                <label>
+                    Your Experience
+
+                    <textarea
+                        name="review_text"
+                        required
+                        minlength="10"
+                        maxlength="1500"
+                        placeholder="Tell us about your experience with Maxelaura Healthcare..."></textarea>
+
+                </label>
+
+                <small>
+                    Please do not include diagnoses,
+                    patient names, phone numbers,
+                    addresses or confidential medical information.
+                    Reviews are moderated before publication.
+                    Contact us if you wish to request removal
+                    of your published review.
+                </small>
+
+                <label>
+
+                    <input
+                        type="checkbox"
+                        name="publication_consent"
+                        required>
+
+                    I consent to the publication of my
+                    display name, city, service, rating
+                    and review on the Maxelaura Healthcare website.
+
+                </label>
+
+                <button class="button" type="submit">
+                    Submit Review
+                </button>
+
+                <p id="review-message" role="status"></p>
+
+            </form>
+
+        </details>
+
+    </div>
+
+</section>
+
 <!-- CONTACT -->
 
 <section class="contact-section">
@@ -1348,6 +1602,8 @@ button:focus-visible {
 
                 <a href="careers.html">Careers</a>
 
+                <a href="#testimonials">Testimonials</a>
+
                 <a href="contact.html">Contact Us</a>
 
             </div>
@@ -1399,7 +1655,7 @@ button:focus-visible {
 
     <svg viewBox="0 0 24 24" aria-hidden="true">
 
-        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.099-.198.05-.372-.025-.521-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.372-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479s1.065 2.876 1.213 3.074c.149.199 2.095 3.2 5.076 4.487.709.306 1.262.489 1.693.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12.004 21.8h-.004a9.87 9.87 0 01-5.031-1.377l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.25c.001-5.45 4.436-9.883 9.887-9.883a9.82 9.82 0 016.988 2.9 9.825 9.825 0 012.894 6.99c-.002 5.45-4.437 9.884-9.885 9.884zM20.42 3.58A11.82 11.82 0 0012.005.1C5.45.1.116 5.433.113 11.99c0 2.096.547 4.142 1.588 5.945L.014 24l6.304-1.654a11.89 11.89 0 005.682 1.447h.005c6.554 0 11.89-5.334 11.893-11.891a11.82 11.82 0 00-3.478-8.322z"/>
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.481-1.761-1.654-2.058-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.099-.198.05-.372-.025-.521-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.372-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479s1.065 2.876 1.213 3.074c.149.199 2.105 3.21 5.1 4.5.713.308 1.27.492 1.705.63.716.227 1.367.195 1.881.118.574-.086 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12.004 21.8h-.004a9.87 9.87 0 01-5.031-1.377l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.25c.001-5.45 4.436-9.883 9.887-9.883a9.82 9.82 0 016.988 2.9 9.825 9.825 0 012.894 6.99c-.002 5.45-4.437 9.884-9.885 9.884zM20.42 3.58A11.82 11.82 0 0012.005.1C5.45.1.116 5.433.113 11.99c0 2.096.547 4.142 1.588 5.945L.014 24l6.304-1.654a11.89 11.89 0 005.682 1.447h.005c6.554 0 11.89-5.334 11.893-11.891a11.82 11.82 0 00-3.478-8.322z"/>
 
     </svg>
 
@@ -1410,14 +1666,19 @@ button:focus-visible {
 <script>
 
 const nav = document.querySelector('.nav');
+
 const menu = document.querySelector('.menu-toggle');
+
 const links = document.getElementById('navigation');
 
 nav.classList.add('menu-ready');
 
 function closeMenu() {
+
     links.classList.remove('open');
+
     menu.setAttribute('aria-expanded', 'false');
+
 }
 
 menu.addEventListener('click', function () {
@@ -1436,10 +1697,13 @@ links.querySelectorAll('a').forEach(function (link) {
 
 document.addEventListener('keydown', function (event) {
 
-    if (event.key === 'Escape' &&
-        links.classList.contains('open')) {
+    if (
+        event.key === 'Escape' &&
+        links.classList.contains('open')
+    ) {
 
         closeMenu();
+
         menu.focus();
 
     }
@@ -1449,10 +1713,302 @@ document.addEventListener('keydown', function (event) {
 window.addEventListener('resize', function () {
 
     if (window.innerWidth > 1050) {
+
         closeMenu();
+
     }
 
 });
+
+</script>
+
+<!-- SUPABASE TESTIMONIALS INTEGRATION -->
+
+<script type="module">
+
+import { createClient } from
+'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/+esm';
+
+const SUPABASE_URL =
+    'https://wkbkxiaedjbjzawnqvpv.supabase.co';
+
+const SUPABASE_KEY =
+    'sb_publishable_qlHAOospC3BFtqPJXeGD8g_KmzR7H8I';
+
+const db = createClient(
+    SUPABASE_URL,
+    SUPABASE_KEY,
+    {
+        auth: {
+            persistSession: false,
+            autoRefreshToken: false,
+            detectSessionInUrl: false
+        }
+    }
+);
+
+const list =
+    document.getElementById('review-list');
+
+const state =
+    document.getElementById('review-state');
+
+const form =
+    document.getElementById('review-form');
+
+const message =
+    document.getElementById('review-message');
+
+/* LOAD APPROVED TESTIMONIALS */
+
+async function loadReviews() {
+
+    try {
+
+        const { data, error } = await db
+
+            .from('maxelaura_testimonials')
+
+            .select(
+                'display_name,service,location,rating,review_text'
+            )
+
+            .eq('status', 'approved')
+
+            .eq('publication_consent', true)
+
+            .order('created_at', {
+                ascending: false
+            })
+
+            .limit(30);
+
+        if (error) {
+            throw error;
+        }
+
+        list.replaceChildren();
+
+        if (!data || data.length === 0) {
+
+            state.textContent =
+                'No published reviews yet. Share your experience with us.';
+
+            return;
+
+        }
+
+        state.textContent = '';
+
+        for (const review of data) {
+
+            const card =
+                document.createElement('article');
+
+            card.className = 'review-card';
+
+            const stars =
+                document.createElement('div');
+
+            stars.className = 'review-stars';
+
+            const rating = Math.max(
+                1,
+                Math.min(5, Number(review.rating) || 1)
+            );
+
+            stars.textContent =
+                '★'.repeat(rating) +
+                '☆'.repeat(5 - rating);
+
+            stars.setAttribute(
+                'aria-label',
+                rating + ' out of 5 stars'
+            );
+
+            const feedback =
+                document.createElement('p');
+
+            feedback.textContent =
+                review.review_text;
+
+            const name =
+                document.createElement('strong');
+
+            name.textContent =
+                review.display_name;
+
+            const details =
+                document.createElement('div');
+
+            details.textContent = [
+                review.service,
+                review.location
+            ].filter(Boolean).join(' · ');
+
+            card.append(
+                stars,
+                feedback,
+                name,
+                details
+            );
+
+            list.append(card);
+
+        }
+
+    } catch (error) {
+
+        state.textContent =
+            'Reviews are temporarily unavailable.';
+
+    }
+
+}
+
+/* SUBMIT CUSTOMER REVIEW */
+
+form.addEventListener('submit', async function (event) {
+
+    event.preventDefault();
+
+    const submitButton =
+        form.querySelector('button[type="submit"]');
+
+    if (submitButton.disabled) {
+        return;
+    }
+
+    const fields = new FormData(form);
+
+    const displayName =
+        String(fields.get('display_name') || '').trim();
+
+    const service =
+        String(fields.get('service') || '').trim();
+
+    const location =
+        String(fields.get('location') || '').trim();
+
+    const rating =
+        Number(fields.get('rating'));
+
+    const reviewText =
+        String(fields.get('review_text') || '').trim();
+
+    const publicationConsent =
+        fields.has('publication_consent');
+
+    if (
+        displayName.length < 2 ||
+        displayName.length > 80
+    ) {
+
+        message.textContent =
+            'Please enter a valid display name.';
+
+        return;
+
+    }
+
+    if (!service) {
+
+        message.textContent =
+            'Please select a service.';
+
+        return;
+
+    }
+
+    if (
+        !Number.isInteger(rating) ||
+        rating < 1 ||
+        rating > 5
+    ) {
+
+        message.textContent =
+            'Please select a rating.';
+
+        return;
+
+    }
+
+    if (
+        reviewText.length < 10 ||
+        reviewText.length > 1500
+    ) {
+
+        message.textContent =
+            'Please enter a review between 10 and 1500 characters.';
+
+        return;
+
+    }
+
+    if (!publicationConsent) {
+
+        message.textContent =
+            'Publication consent is required.';
+
+        return;
+
+    }
+
+    submitButton.disabled = true;
+
+    submitButton.textContent = 'Submitting...';
+
+    message.textContent = '';
+
+    try {
+
+        const { error } = await db
+
+            .from('maxelaura_testimonials')
+
+            .insert({
+
+                display_name: displayName,
+
+                service: service,
+
+                location: location,
+
+                rating: rating,
+
+                review_text: reviewText,
+
+                publication_consent: true
+
+            });
+
+        if (error) {
+            throw error;
+        }
+
+        form.reset();
+
+        message.textContent =
+            'Thank you for sharing your experience. Your review has been submitted and is awaiting approval.';
+
+    } catch (error) {
+
+        message.textContent =
+            'Unable to submit your review. Please try again later.';
+
+    } finally {
+
+        submitButton.disabled = false;
+
+        submitButton.textContent = 'Submit Review';
+
+    }
+
+});
+
+/* INITIAL LOAD */
+
+loadReviews();
 
 </script>
 
