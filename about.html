@@ -8,9 +8,9 @@
 
 <title>About Us | Maxelaura Healthcare Bengaluru</title>
 
-<meta name="description" content="Discover Maxelaura Healthcare, our 20+ years of collective healthcare experience, mission, vision, values and compassionate home healthcare services in Bengaluru.">
+<meta name="description" content="Discover Maxelaura Healthcare, our 20+ years of collective healthcare experience, mission, vision and compassionate home health care services in Bengaluru.">
 
-<meta name="theme-color" content="#68208c">
+<meta name="theme-color" content="#EEE8F7">
 
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/png" href="Supportive%20Home%20Care%20Emblem.png">
@@ -20,82 +20,82 @@
 /* ABOUT PAGE */
 
 .about-page {
-    background: var(--background);
-    color: var(--text);
+    background: #FAF9F6;
+    color: #40364D;
 }
 
 .about-hero {
-    padding: 80px 24px;
+    padding: 65px 24px;
     text-align: center;
-    background: linear-gradient(135deg,#f4ebfa,#edf9f7);
+    background: linear-gradient(
+        120deg,
+        #EEE8F7,
+        #FAF9F6,
+        #DDF2EA
+    );
 }
 
 .about-kicker {
-    color: var(--teal);
-    font-size: 12px;
+    color: #487D70;
+    font-size: 11px;
     font-weight: 700;
     letter-spacing: 2px;
     text-transform: uppercase;
-    margin-bottom: 16px;
+    margin-bottom: 15px;
 }
 
 .about-hero h1 {
-    font-family: var(--font-heading);
-    font-size: clamp(34px,5vw,54px);
+    font-family: Georgia, serif;
+    font-size: clamp(34px,5vw,52px);
+    font-weight: 500;
     line-height: 1.2;
     max-width: 850px;
-    margin: 0 auto 22px;
+    margin: 0 auto 20px;
 }
 
 .about-hero p {
-    max-width: 750px;
+    max-width: 650px;
     margin: auto;
+    color: #6D6875;
     font-size: 16px;
     line-height: 1.85;
 }
 
 .about-container {
     width: 100%;
-    max-width: 1200px;
+    max-width: 1180px;
     margin: auto;
-    padding: 70px 24px;
+    padding: 55px 28px;
 }
 
 .about-heading {
-    font-family: var(--font-heading);
-    color: var(--purple);
+    font-family: Georgia, serif;
+    font-weight: 500;
+    color: #40364D;
     font-size: clamp(29px,4vw,40px);
     line-height: 1.3;
-    margin: 0 0 20px;
+    margin: 0 0 18px;
 }
 
 .about-section-heading {
     text-align: center;
-    max-width: 760px;
-    margin: 0 auto 42px;
+    max-width: 700px;
+    margin: 0 auto 30px;
 }
 
 .about-section-heading p {
-    max-width: 720px;
+    max-width: 650px;
     margin: auto;
 }
 
-.heading-line {
-    width: 55px;
-    height: 3px;
-    border-radius: 5px;
-    background: var(--teal);
-    margin: 20px auto 0;
-}
-
-/* ACTION BUTTONS */
+/* BUTTONS */
 
 .about-actions {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 14px;
-    margin-top: 28px;
+    gap: 12px;
+    margin-top: 25px;
 }
 
 .about-actions.center {
@@ -104,109 +104,115 @@
 
 /* COMPANY INTRODUCTION */
 
-.about-intro {
-    max-width: 950px;
-    margin: auto;
+.about-intro-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 45px;
+    align-items: center;
 }
 
 .about-intro p {
-    font-size: 16px;
+    font-size: 15px;
     line-height: 1.9;
-    margin: 0 0 22px;
+    color: #6D6875;
+    margin-bottom: 18px;
 }
 
 .about-intro strong {
-    color: var(--purple);
+    color: #40364D;
 }
 
-.about-subheading {
-    font-family: var(--font-heading);
-    font-size: 27px;
-    color: var(--teal);
-    margin: 35px 0 18px;
-}
+/* EXPERIENCE CARD */
 
-/* EXPERIENCE SECTION */
-
-.experience-section {
-    background: linear-gradient(135deg,#68208c,#471365);
-    color: #ffffff;
+.experience-card {
+    background: #DDF2EA;
+    border: 1px solid #C6E3D8;
+    border-radius: 25px;
+    padding: 40px 28px;
     text-align: center;
-    padding: 65px 24px;
 }
 
 .experience-number {
-    font-family: var(--font-heading);
-    font-size: clamp(55px,8vw,80px);
-    font-weight: 700;
+    font-family: Georgia, serif;
+    font-size: clamp(65px,8vw,95px);
+    font-weight: 500;
+    color: #285C4D;
     line-height: 1.1;
     margin-bottom: 16px;
 }
 
-.experience-section h2 {
-    color: #ffffff;
-    font-family: var(--font-heading);
-    font-size: clamp(25px,4vw,36px);
-    margin: 0 0 18px;
+.experience-card h2 {
+    color: #285C4D;
+    font-size: 24px;
+    line-height: 1.4;
+    margin-bottom: 15px;
 }
 
-.experience-section p {
-    max-width: 760px;
-    margin: auto;
-    color: #f2eaf7;
-    line-height: 1.9;
+.experience-card p {
+    font-size: 14px;
+    color: #487D70;
+    margin: 0;
+    line-height: 1.85;
 }
 
 /* MISSION AND VISION */
 
 .mission-vision-section {
-    background: var(--lavender);
+    background: #F5F1F7;
 }
 
 .mission-vision-grid {
     display: grid;
     grid-template-columns: repeat(2,minmax(0,1fr));
-    gap: 25px;
+    gap: 22px;
 }
 
 .about-card {
-    background: #ffffff;
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 34px;
-    box-shadow: var(--shadow-small);
+    border: 1px solid rgba(64,54,77,.06);
+    border-radius: 20px;
+    padding: 30px;
+}
+
+.about-card:first-child {
+    background: #EEE8F7;
+}
+
+.about-card:last-child {
+    background: #DDF2EA;
 }
 
 .about-card h3 {
-    font-family: var(--font-heading);
-    color: var(--purple);
+    font-family: Georgia, serif;
+    font-weight: 500;
+    color: #40364D;
     font-size: 25px;
-    margin: 0 0 18px;
+    margin: 0 0 14px;
 }
 
 .about-card p {
     margin: 0;
     font-size: 15px;
     line-height: 1.85;
+    color: #6D6875;
 }
 
 /* ICONS */
 
 .value-icon {
-    width: 52px;
-    height: 52px;
+    width: 49px;
+    height: 49px;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-radius: 13px;
-    background: var(--lavender);
-    color: var(--purple);
-    margin-bottom: 20px;
+    border-radius: 14px;
+    background: rgba(255,255,255,.8);
+    color: #74618C;
+    margin-bottom: 17px;
 }
 
 .value-icon svg {
-    width: 27px;
-    height: 27px;
+    width: 26px;
+    height: 26px;
     fill: none;
     stroke: currentColor;
     stroke-width: 1.7;
@@ -219,57 +225,67 @@
 .values-grid {
     display: grid;
     grid-template-columns: repeat(3,minmax(0,1fr));
-    gap: 24px;
+    gap: 20px;
 }
 
 .value-card {
-    background: #ffffff;
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 28px;
-    box-shadow: var(--shadow-small);
-    transition: box-shadow .2s ease;
+    border: 1px solid rgba(64,54,77,.06);
+    border-radius: 19px;
+    padding: 25px;
+    transition: transform .2s ease;
 }
 
 .value-card:hover {
-    box-shadow: var(--shadow-medium);
+    transform: translateY(-3px);
 }
 
-.value-card:nth-child(even) .value-icon {
-    background: var(--light-teal);
-    color: var(--teal);
+.value-card:nth-child(4n+1) {
+    background: #EEE8F7;
+}
+
+.value-card:nth-child(4n+2) {
+    background: #DDF2EA;
+}
+
+.value-card:nth-child(4n+3) {
+    background: #E3EDF7;
+}
+
+.value-card:nth-child(4n+4) {
+    background: #F8EDE5;
 }
 
 .value-card h3 {
-    font-family: var(--font-heading);
-    color: var(--purple);
-    font-size: 22px;
-    margin: 0 0 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #40364D;
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 10px;
 }
 
 .value-card p {
-    font-size: 15px;
+    font-size: 14px;
     line-height: 1.8;
+    color: #6D6875;
     margin: 0;
 }
 
 /* WHY CHOOSE MAXELAURA */
 
 .why-section {
-    background: #edf8f6;
+    background: #DDF2EA;
 }
 
 .why-grid {
     display: grid;
     grid-template-columns: repeat(3,minmax(0,1fr));
-    gap: 24px;
+    gap: 20px;
 }
 
 .why-card {
-    background: #ffffff;
-    border: 1px solid #dcece8;
-    border-radius: 16px;
-    padding: 28px;
+    background: rgba(255,255,255,.7);
+    border-radius: 19px;
+    padding: 25px;
 }
 
 .why-check {
@@ -278,15 +294,15 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: var(--light-teal);
-    color: var(--teal);
+    background: #C6E3D8;
+    color: #285C4D;
     border-radius: 50%;
-    margin-bottom: 18px;
+    margin-bottom: 15px;
 }
 
 .why-check svg {
-    width: 22px;
-    height: 22px;
+    width: 21px;
+    height: 21px;
     stroke: currentColor;
     stroke-width: 2;
     fill: none;
@@ -295,139 +311,102 @@
 }
 
 .why-card h3 {
-    color: var(--purple);
-    font-family: var(--font-heading);
-    font-size: 20px;
-    margin: 0 0 14px;
+    color: #285C4D;
+    font-size: 17px;
+    margin-bottom: 10px;
 }
 
 .why-card p {
     margin: 0;
-    font-size: 15px;
+    font-size: 14px;
     line-height: 1.8;
 }
 
 /* CARE JOURNEY */
 
 .care-journey-section {
-    background: #ffffff;
+    background: #FFFFFF;
 }
 
 .journey-grid {
     display: grid;
     grid-template-columns: repeat(4,minmax(0,1fr));
-    gap: 22px;
+    gap: 18px;
 }
 
 .journey-card {
-    background: var(--background);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 28px 22px;
+    background: #FAF9F6;
+    border: 1px solid #E7E1EB;
+    border-radius: 19px;
+    padding: 24px;
 }
 
 .journey-number {
-    width: 46px;
-    height: 46px;
+    width: 44px;
+    height: 44px;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: var(--purple);
-    color: #ffffff;
+    background: #EEE8F7;
+    color: #74618C;
     border-radius: 12px;
     font-size: 17px;
     font-weight: 700;
-    margin-bottom: 20px;
+    margin-bottom: 17px;
 }
 
 .journey-card h3 {
-    font-family: var(--font-heading);
-    color: var(--purple);
-    font-size: 20px;
-    margin: 0 0 13px;
+    color: #40364D;
+    font-size: 17px;
+    margin-bottom: 10px;
 }
 
 .journey-card p {
     font-size: 14px;
-    line-height: 1.85;
+    line-height: 1.8;
     margin: 0;
-}
-
-/* LEADERSHIP SECTION */
-
-.about-leadership {
-    background: var(--lavender);
-    text-align: center;
-}
-
-.about-leadership .about-container {
-    max-width: 850px;
-}
-
-.about-leadership p {
-    font-size: 16px;
-    line-height: 1.9;
-    margin-bottom: 20px;
 }
 
 /* FINAL COMMITMENT */
 
 .about-commitment {
     text-align: center;
-    background: linear-gradient(135deg,#f4ebfa,#eaf8f5);
-    padding: 70px 24px;
+    background: linear-gradient(
+        120deg,
+        #EEE8F7,
+        #FAF9F6,
+        #DDF2EA
+    );
+    padding: 55px 24px;
 }
 
 .about-commitment p {
-    max-width: 800px;
-    margin: 0 auto 20px;
+    max-width: 700px;
+    margin: 0 auto 18px;
     font-size: 15px;
-    line-height: 1.9;
+    line-height: 1.85;
 }
 
 .about-notice {
-    max-width: 750px;
+    max-width: 700px;
     margin: 25px auto 0;
-    font-size: 13px;
-    color: var(--muted);
+    font-size: 12px;
+    color: #6D6875;
     line-height: 1.8;
 }
 
-/* MOBILE NAVIGATION */
+/* FOOTER */
 
-.site-menu-toggle {
-    display: none;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    min-height: 44px;
-    padding: 10px 14px;
-    border: 1px solid var(--border);
-    border-radius: 9px;
-    background: #ffffff;
-    color: var(--purple);
-    font-family: inherit;
-    font-size: 13px;
-    font-weight: 600;
-    cursor: pointer;
+footer {
+    background: #F5F1F7;
+    padding: 45px 28px 25px;
+    text-align: left;
 }
-
-.site-menu-toggle svg {
-    width: 22px;
-    height: 22px;
-    stroke: currentColor;
-    fill: none;
-    stroke-width: 1.8;
-    stroke-linecap: round;
-}
-
-/* PROFESSIONAL FOOTER */
 
 .site-footer-grid {
     display: grid;
-    grid-template-columns: 1.3fr .8fr 1fr;
-    gap: 45px;
-    text-align: left;
+    grid-template-columns: 1.2fr .8fr 1fr;
+    gap: 40px;
 }
 
 .site-footer-grid > div {
@@ -435,59 +414,50 @@
 }
 
 .site-footer-grid h3 {
-    font-size: 17px;
-    font-weight: 600;
-    color: #ffffff;
-    margin: 0 0 18px;
+    font-size: 15px;
+    color: #40364D;
+    margin-bottom: 14px;
+}
+
+.site-footer-grid a,
+.site-footer-grid p {
+    font-size: 13px;
+    color: #6D6875;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
 }
 
 .site-footer-grid a {
     display: block;
-    width: fit-content;
-    font-size: 14px;
-    line-height: 1.7;
-    padding: 6px 0;
-    color: #eee3f4;
-    overflow-wrap: anywhere;
+    padding: 4px 0;
 }
 
-.site-footer-grid p {
-    font-size: 14px;
-    color: #eee3f4;
-    margin-bottom: 12px;
+.site-footer-grid a:hover {
+    color: #487D70;
 }
 
-.site-footer-grid .footer-logo {
-    width: 80px;
-    height: 80px;
+.footer-logo {
+    width: 75px;
+    height: 75px;
     object-fit: contain;
     margin-bottom: 15px;
 }
 
 .site-footer-bottom {
-    margin-top: 35px;
-    padding-top: 22px;
-    border-top: 1px solid rgba(255,255,255,.2);
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1px solid #E7E1EB;
     text-align: center;
 }
 
-.site-footer-bottom small {
-    margin: 0;
-}
+/* TABLET */
 
-/* FLOATING WHATSAPP */
+@media(max-width:950px) {
 
-.floating-whatsapp {
-    bottom: max(22px,env(safe-area-inset-bottom));
-}
-
-.floating-whatsapp svg {
-    fill: currentColor;
-}
-
-/* TABLET RESPONSIVENESS */
-
-@media (max-width: 950px) {
+    .about-intro-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
 
     .values-grid,
     .why-grid,
@@ -495,25 +465,12 @@
         grid-template-columns: repeat(2,minmax(0,1fr));
     }
 
-    .nav {
-        display: flex;
-        flex-direction: row;
-        flex-wrap: wrap;
-        justify-content: space-between;
-        align-items: center;
-        gap: 14px;
+    .site-footer-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
     }
 
     .nav.menu-ready .site-menu-toggle {
         display: inline-flex;
-    }
-
-    .nav .links {
-        width: 100%;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 4px;
-        padding: 12px 0 4px;
     }
 
     .nav.menu-ready .links {
@@ -524,42 +481,14 @@
         display: flex;
     }
 
-    .nav .links a {
-        padding: 12px 14px;
-        min-height: 44px;
-        font-size: 14px;
-        border-radius: 8px;
-    }
-
-    .nav .links a.active:not(.action) {
-        background: var(--lavender);
-    }
-
-    .nav .links a.active::after {
-        display: none;
-    }
-
-    .nav .links a.action {
-        justify-content: center;
-        margin: 6px 0;
-    }
-
-    .site-footer-grid {
-        grid-template-columns: repeat(2,minmax(0,1fr));
-        gap: 30px;
-    }
-
-    .site-footer-grid > div:first-child {
-        grid-column: 1 / -1;
-    }
 }
 
-/* MOBILE RESPONSIVENESS */
+/* MOBILE */
 
-@media (max-width: 600px) {
+@media(max-width:600px) {
 
     .about-hero {
-        padding: 55px 20px;
+        padding: 40px 20px;
     }
 
     .about-hero h1 {
@@ -571,97 +500,92 @@
     }
 
     .about-container {
-        padding: 48px 18px;
+        padding: 40px 20px;
     }
 
-    .about-intro p {
-        font-size: 15px;
+    .about-intro-grid,
+    .mission-vision-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
     }
 
-    .mission-vision-grid,
     .values-grid,
-    .why-grid,
     .journey-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        gap: 12px;
+    }
+
+    .why-grid,
+    .site-footer-grid {
         grid-template-columns: 1fr;
         gap: 18px;
     }
 
-    .about-card,
     .value-card,
-    .why-card,
     .journey-card {
-        padding: 24px;
+        padding: 17px;
+    }
+
+    .value-card h3,
+    .journey-card h3 {
+        font-size: 15px;
+    }
+
+    .value-card p,
+    .journey-card p {
+        font-size: 13px;
+    }
+
+    .about-card,
+    .why-card {
+        padding: 23px;
+    }
+
+    .experience-card {
+        padding: 30px 22px;
     }
 
     .about-actions {
         flex-direction: column;
         align-items: stretch;
-        max-width: 360px;
-        margin: 25px auto 0;
     }
 
-    .experience-section {
-        padding: 50px 20px;
+    .about-actions .button {
+        width: 100%;
     }
 
     .about-commitment {
-        padding: 55px 20px;
+        padding: 45px 20px;
     }
 
-    .site-footer-grid {
-        grid-template-columns: 1fr;
-        gap: 30px;
+    footer {
+        padding: 35px 20px 80px;
     }
 
-    .site-footer-grid > div:first-child {
-        grid-column: auto;
-    }
-
-    .brand {
-        min-width: 0;
-        flex-shrink: 1;
-    }
-
-    .brand-name {
-        font-size: 12px;
-        overflow-wrap: anywhere;
-    }
-
-    .brand-logo {
-        width: 45px;
-        height: 45px;
-    }
-
-    .brand-location {
-        font-size: 9px;
-        letter-spacing: 1px;
-    }
-
-    .site-menu-toggle {
-        padding: 9px;
-        flex-shrink: 0;
-    }
-
-    .site-menu-toggle span {
-        display: none;
-    }
-
-    .floating-whatsapp {
-        bottom: max(16px,env(safe-area-inset-bottom));
-    }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media(max-width:350px) {
 
-    .value-card,
-    .floating-whatsapp {
+    .values-grid,
+    .journey-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+    .value-card {
         transition: none;
+    }
+
+    .value-card:hover {
+        transform: none;
     }
 
 }
 
 </style>
-
 </head>
 
 <body>
@@ -689,8 +613,8 @@
                     MAXELAURA HEALTHCARE
                 </span>
 
-                <span class="brand-location">
-                    BENGALURU
+                <span class="brand-tagline">
+                    Supportive Home Health Care
                 </span>
 
             </div>
@@ -704,11 +628,7 @@
             aria-expanded="false"
             aria-controls="site-navigation">
 
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M4 6h16M4 12h16M4 18h16"/>
-            </svg>
-
-            <span>Menu</span>
+            Menu
 
         </button>
 
@@ -726,21 +646,19 @@
 
             <a href="leadership.html">Leadership</a>
 
-            <a href="request-care.html" class="action">
-                Request Care
-            </a>
-
             <a href="careers.html">Careers</a>
 
             <a href="contact.html">Contact</a>
+
+            <a href="request-care.html" class="action">
+                Request Care
+            </a>
 
         </div>
 
     </nav>
 
 </header>
-
-<!-- MAIN CONTENT -->
 
 <main class="about-page" id="main-content" tabindex="-1">
 
@@ -801,22 +719,21 @@
 <section class="about-hero">
 
     <div class="about-kicker">
-        ABOUT MAXELAURA HEALTHCARE
+        About Maxelaura Healthcare
     </div>
 
-    <h1>Care Guided by Compassion</h1>
+    <h1>Care Guided by Compassion.</h1>
 
     <p>
-        Bringing professional healthcare and compassionate
-        support into the comfort of your home.
-        Dedicated to the dignity, independence,
-        comfort and well-being of every individual.
+        Bringing professional home health care and
+        compassionate support to individuals and families,
+        with dignity, respect and personalized attention.
     </p>
 
     <div class="about-actions center">
 
         <a class="button" href="request-care.html">
-            Request Care
+            Request Home Health Care
         </a>
 
         <a class="button outline" href="services.html">
@@ -831,135 +748,79 @@
 
 <section class="about-container">
 
-    <div class="about-section-heading">
+    <div class="about-intro-grid">
 
-        <div class="about-kicker">
-            GET TO KNOW MAXELAURA
+        <div class="about-intro">
+
+            <div class="about-kicker">
+                Get to Know Us
+            </div>
+
+            <h2 class="about-heading">
+                Who We Are
+            </h2>
+
+            <p>
+                <strong>Maxelaura Healthcare</strong>
+                is a home health care organization based
+                in Bengaluru, Karnataka, dedicated to
+                providing professional, personalized
+                and compassionate care in the comfort
+                of your home.
+            </p>
+
+            <p>
+                Our foundation brings together experience
+                in healthcare management, clinical services,
+                patient support and compassionate caregiving.
+            </p>
+
+            <p>
+                Through our comprehensive range of
+                12 home health care services, we support
+                individuals recovering from illness or surgery,
+                older adults, patients with ongoing healthcare
+                needs and families seeking dependable care.
+            </p>
+
+            <p>
+                We believe every individual deserves to feel
+                safe, respected, supported and cared for.
+            </p>
+
+            <div class="about-actions">
+
+                <a class="button" href="services.html">
+                    Discover Our Services
+                </a>
+
+                <a class="button outline" href="leadership.html">
+                    Meet Our Leadership
+                </a>
+
+            </div>
+
         </div>
 
-        <h2 class="about-heading">Who We Are</h2>
+        <div class="experience-card">
 
-        <div class="heading-line"></div>
+            <div class="experience-number">
+                20+
+            </div>
 
-    </div>
+            <h2>
+                Years of Collective Healthcare Experience
+            </h2>
 
-    <div class="about-intro">
-
-        <p>
-            At <strong>Maxelaura Healthcare</strong>,
-            we believe that quality healthcare should
-            be accessible, reliable, personalized
-            and delivered with compassion.
-        </p>
-
-        <p>
-            Based in <strong>Bengaluru, Karnataka</strong>,
-            Maxelaura Healthcare is a home healthcare
-            organization dedicated to supporting
-            individuals and families through professional,
-            dependable and patient-centered care
-            delivered in the comfort of their homes.
-        </p>
-
-        <p>
-            Built on <strong>over 20 years of collective
-            healthcare experience</strong>, our foundation
-            brings together professional knowledge
-            in healthcare management, patient support,
-            clinical services and compassionate caregiving.
-        </p>
-
-        <p>
-            We understand that every individual has
-            unique healthcare requirements. Our approach
-            is centered on understanding individual
-            needs and providing care that respects
-            personal dignity, comfort, independence
-            and overall well-being.
-        </p>
-
-        <p>
-            Our comprehensive range of home healthcare
-            services includes doctor home visits,
-            nursing care at home, elder care,
-            physiotherapy, facilitation and rehabilitation,
-            medical equipment support, ICU home setup,
-            critical care nursing, baby and mother care,
-            palliative care, equipment rental
-            and compassionate care.
-        </p>
-
-        <p>
-            We aim to support individuals recovering
-            from illness or surgery, older adults
-            requiring everyday assistance, patients
-            managing ongoing medical conditions
-            and families seeking dependable
-            professional care for their loved ones.
-        </p>
-
-        <h3 class="about-subheading">
-            Our Approach to Healthcare
-        </h3>
-
-        <p>
-            Healthcare goes beyond medical treatment.
-            It is about understanding patients,
-            communicating with families, creating a
-            supportive environment and helping
-            individuals feel safe, respected
-            and cared for.
-        </p>
-
-        <p>
-            At Maxelaura Healthcare, we strive to
-            combine professional healthcare expertise
-            with empathy, responsibility
-            and personalized attention.
-        </p>
-
-        <p>
-            Our goal is to make home healthcare
-            more convenient and reassuring for
-            patients and their families, while
-            supporting recovery, independence
-            and quality of life.
-        </p>
-
-        <div class="about-actions">
-
-            <a class="button" href="services.html">
-                Discover Our Services
-            </a>
-
-            <a class="button outline" href="leadership.html">
-                Meet Our Leadership
-            </a>
+            <p>
+                Built on professional knowledge,
+                experienced leadership and a shared
+                commitment to patient well-being.
+            </p>
 
         </div>
 
     </div>
-
-</section>
-
-<!-- EXPERIENCE -->
-
-<section class="experience-section">
-
-    <div class="experience-number">
-        20+
-    </div>
-
-    <h2>Years of Collective Healthcare Experience</h2>
-
-    <p>
-        Two decades of collective healthcare expertise
-        form the foundation of our approach.
-        Our team brings together professional knowledge,
-        leadership experience and a shared commitment
-        to compassionate patient care, dignity
-        and well-being.
-    </p>
 
 </section>
 
@@ -972,19 +833,12 @@
         <div class="about-section-heading">
 
             <div class="about-kicker">
-                OUR PURPOSE
+                Our Purpose
             </div>
 
             <h2 class="about-heading">
                 Our Mission &amp; Vision
             </h2>
-
-            <p>
-                The purpose and aspirations guiding
-                our healthcare journey.
-            </p>
-
-            <div class="heading-line"></div>
 
         </div>
 
@@ -993,18 +847,16 @@
             <article class="about-card">
 
                 <div class="value-icon">
-
                     <svg aria-hidden="true">
                         <use href="#icon-target"/>
                     </svg>
-
                 </div>
 
                 <h3>Our Mission</h3>
 
                 <p>
                     To provide compassionate, reliable
-                    and personalized home healthcare
+                    and personalized home health care
                     that promotes patient comfort,
                     dignity, safety, independence
                     and overall well-being.
@@ -1015,21 +867,18 @@
             <article class="about-card">
 
                 <div class="value-icon">
-
                     <svg aria-hidden="true">
                         <use href="#icon-eye"/>
                     </svg>
-
                 </div>
 
                 <h3>Our Vision</h3>
 
                 <p>
-                    To become a trusted home healthcare
+                    To become a trusted home health care
                     provider recognized for quality care,
-                    professionalism, innovation
-                    and a lasting commitment to improving
-                    the lives of individuals and families.
+                    professionalism, innovation and a
+                    lasting commitment to improving lives.
                 </p>
 
             </article>
@@ -1047,7 +896,7 @@
     <div class="about-section-heading">
 
         <div class="about-kicker">
-            WHAT WE BELIEVE IN
+            What We Believe In
         </div>
 
         <h2 class="about-heading">
@@ -1055,146 +904,111 @@
         </h2>
 
         <p>
-            The principles that guide our actions,
-            relationships and approach to care.
+            The principles at the heart of everything we do.
         </p>
-
-        <div class="heading-line"></div>
 
     </div>
 
     <div class="values-grid">
 
-        <!-- COMPASSION -->
-
         <article class="value-card">
 
             <div class="value-icon">
-
                 <svg aria-hidden="true">
                     <use href="#icon-heart"/>
                 </svg>
-
             </div>
 
             <h3>Compassion</h3>
 
             <p>
-                Caring for every individual with
-                kindness, empathy, understanding
-                and respect.
+                Kindness, empathy and understanding
+                in every interaction.
             </p>
 
         </article>
 
-        <!-- TRUST -->
-
         <article class="value-card">
 
             <div class="value-icon">
-
                 <svg aria-hidden="true">
                     <use href="#icon-shield"/>
                 </svg>
-
             </div>
 
             <h3>Trust</h3>
 
             <p>
-                Building meaningful relationships
-                through honesty, reliability,
-                transparency and responsibility.
+                Building relationships through honesty,
+                reliability and transparency.
             </p>
 
         </article>
 
-        <!-- CARE -->
-
         <article class="value-card">
 
             <div class="value-icon">
-
                 <svg aria-hidden="true">
                     <use href="#icon-care"/>
                 </svg>
-
             </div>
 
             <h3>Care</h3>
 
             <p>
-                Providing personalized support
-                that prioritizes patient comfort,
-                dignity and safety.
+                Personalized support focused on
+                comfort, safety and well-being.
             </p>
 
         </article>
 
-        <!-- INTEGRITY -->
-
         <article class="value-card">
 
             <div class="value-icon">
-
                 <svg aria-hidden="true">
                     <use href="#icon-integrity"/>
                 </svg>
-
             </div>
 
             <h3>Integrity</h3>
 
             <p>
-                Upholding ethical standards,
-                accountability and professionalism
-                in everything we do.
+                Ethical practices, accountability
+                and professional responsibility.
             </p>
 
         </article>
 
-        <!-- EXCELLENCE -->
-
         <article class="value-card">
 
             <div class="value-icon">
-
                 <svg aria-hidden="true">
                     <use href="#icon-star"/>
                 </svg>
-
             </div>
 
             <h3>Excellence</h3>
 
             <p>
-                Continuously striving to improve
-                the quality, reliability
-                and effectiveness of our healthcare
-                services.
+                A commitment to continuously
+                improving healthcare quality.
             </p>
 
         </article>
 
-        <!-- DIGNITY -->
-
         <article class="value-card">
 
             <div class="value-icon">
-
                 <svg aria-hidden="true">
                     <use href="#icon-person"/>
                 </svg>
-
             </div>
 
             <h3>Dignity</h3>
 
             <p>
-                Respecting every individual's
-                privacy, personal preferences,
-                independence and right to
-                compassionate care.
+                Respecting privacy, independence
+                and individual preferences.
             </p>
 
         </article>
@@ -1212,20 +1026,12 @@
         <div class="about-section-heading">
 
             <div class="about-kicker">
-                CARE YOU CAN FEEL CONFIDENT ABOUT
+                Care You Can Feel Confident About
             </div>
 
             <h2 class="about-heading">
                 Why Choose Maxelaura?
             </h2>
-
-            <p>
-                Our approach combines healthcare
-                experience with personalized attention
-                and compassionate support.
-            </p>
-
-            <div class="heading-line"></div>
 
         </div>
 
@@ -1239,13 +1045,11 @@
                     </svg>
                 </div>
 
-                <h3>Experienced Leadership</h3>
+                <h3>Experienced Professionals</h3>
 
                 <p>
-                    Guided by professionals with
-                    extensive experience in healthcare
-                    management, clinical services
-                    and patient support.
+                    Guided by healthcare management,
+                    clinical and patient support experience.
                 </p>
 
             </article>
@@ -1261,9 +1065,8 @@
                 <h3>Personalized Care</h3>
 
                 <p>
-                    Care options centered on individual
-                    healthcare requirements, comfort,
-                    preferences and family needs.
+                    Care coordinated around individual
+                    healthcare needs and preferences.
                 </p>
 
             </article>
@@ -1276,70 +1079,12 @@
                     </svg>
                 </div>
 
-                <h3>Comfort of Your Home</h3>
+                <h3>Family-Centered Support</h3>
 
                 <p>
-                    Healthcare and supportive services
-                    in familiar surroundings, helping
-                    individuals maintain comfort
-                    and independence.
-                </p>
-
-            </article>
-
-            <article class="why-card">
-
-                <div class="why-check">
-                    <svg aria-hidden="true">
-                        <use href="#icon-check"/>
-                    </svg>
-                </div>
-
-                <h3>Comprehensive Services</h3>
-
-                <p>
-                    A broad range of home healthcare
-                    services, from everyday assistance
-                    and rehabilitation to specialized
-                    nursing support.
-                </p>
-
-            </article>
-
-            <article class="why-card">
-
-                <div class="why-check">
-                    <svg aria-hidden="true">
-                        <use href="#icon-check"/>
-                    </svg>
-                </div>
-
-                <h3>Family-Centered Approach</h3>
-
-                <p>
-                    Encouraging communication,
-                    understanding and appropriate
-                    involvement of families throughout
+                    Encouraging communication and
+                    family involvement throughout
                     the care journey.
-                </p>
-
-            </article>
-
-            <article class="why-card">
-
-                <div class="why-check">
-                    <svg aria-hidden="true">
-                        <use href="#icon-check"/>
-                    </svg>
-                </div>
-
-                <h3>Compassion and Respect</h3>
-
-                <p>
-                    A commitment to treating every
-                    individual with kindness,
-                    dignity, empathy and
-                    professional responsibility.
                 </p>
 
             </article>
@@ -1359,20 +1104,12 @@
         <div class="about-section-heading">
 
             <div class="about-kicker">
-                YOUR CARE JOURNEY
+                Your Care Journey
             </div>
 
             <h2 class="about-heading">
                 Getting Started Is Simple
             </h2>
-
-            <p>
-                Connect with our team to discuss
-                your healthcare requirements
-                and explore suitable care options.
-            </p>
-
-            <div class="heading-line"></div>
 
         </div>
 
@@ -1385,9 +1122,8 @@
                 <h3>Contact Us</h3>
 
                 <p>
-                    Reach out through our website,
-                    phone or WhatsApp to share
-                    your healthcare requirements.
+                    Share your requirements through
+                    our website, phone or WhatsApp.
                 </p>
 
             </article>
@@ -1399,8 +1135,7 @@
                 <h3>Discuss Your Needs</h3>
 
                 <p>
-                    Our team discusses your individual
-                    requirements, preferences
+                    Discuss your healthcare needs
                     and available care options.
                 </p>
 
@@ -1413,10 +1148,9 @@
                 <h3>Plan Your Care</h3>
 
                 <p>
-                    Explore suitable services
-                    and coordinate care arrangements
-                    based on your needs
-                    and service availability.
+                    Coordinate suitable services
+                    based on your requirements
+                    and availability.
                 </p>
 
             </article>
@@ -1425,12 +1159,11 @@
 
                 <div class="journey-number">04</div>
 
-                <h3>Begin Home Care</h3>
+                <h3>Begin Your Care</h3>
 
                 <p>
                     Receive your agreed healthcare
-                    services in the comfort
-                    of your home.
+                    services in the comfort of home.
                 </p>
 
             </article>
@@ -1441,53 +1174,6 @@
 
             <a class="button" href="request-care.html">
                 Start Your Care Enquiry
-            </a>
-
-            <a class="button outline" href="contact.html">
-                Speak With Our Team
-            </a>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- LEADERSHIP -->
-
-<section class="about-leadership">
-
-    <div class="about-container">
-
-        <div class="about-kicker">
-            THE PEOPLE BEHIND MAXELAURA
-        </div>
-
-        <h2 class="about-heading">
-            Guided by Experience and Expertise
-        </h2>
-
-        <p>
-            Our executive leadership, advisory board
-            and management team bring together
-            experience in healthcare administration,
-            clinical leadership, business development,
-            community service, technology
-            and financial management.
-        </p>
-
-        <p>
-            United by a shared commitment to
-            compassionate healthcare, our team
-            works towards making home healthcare
-            more accessible, dependable
-            and patient-centered.
-        </p>
-
-        <div class="about-actions center">
-
-            <a class="button" href="leadership.html">
-                Meet Our Leadership &amp; Advisors
             </a>
 
         </div>
@@ -1501,7 +1187,7 @@
 <section class="about-commitment">
 
     <div class="about-kicker">
-        OUR PROMISE
+        Our Promise
     </div>
 
     <h2 class="about-heading">
@@ -1509,26 +1195,17 @@
     </h2>
 
     <p>
-        At Maxelaura Healthcare, our commitment
-        is to deliver compassionate, dependable
-        and personalized home healthcare while
-        protecting patient dignity, encouraging
-        independence and providing reassurance
-        to families.
-    </p>
-
-    <p>
-        We strive to create a healthcare
-        experience built on compassion,
-        trust, integrity and respect,
-        because every individual deserves
-        to feel valued, supported and cared for.
+        Compassionate care. Personal dignity.
+        Professional responsibility.
+        We strive to make home health care more
+        accessible, dependable and reassuring
+        for individuals and their families.
     </p>
 
     <div class="about-actions center">
 
         <a class="button" href="request-care.html">
-            Request Care
+            Request Home Health Care
         </a>
 
         <a class="button outline" href="contact.html">
@@ -1539,9 +1216,9 @@
 
     <div class="about-notice">
 
-        Services are subject to availability
-        and individual clinical suitability.
-        Home healthcare is not a substitute
+        Services are subject to availability and
+        individual clinical suitability.
+        Home health care is not a substitute
         for emergency medical treatment.
 
     </div>
@@ -1550,15 +1227,13 @@
 
 </main>
 
-<!-- PROFESSIONAL FOOTER -->
+<!-- FOOTER -->
 
 <footer>
 
     <div class="wrap">
 
         <div class="site-footer-grid">
-
-            <!-- COMPANY INFORMATION -->
 
             <div>
 
@@ -1570,16 +1245,11 @@
 
                 <h3>Maxelaura Healthcare</h3>
 
-                <p>Supportive Home Care</p>
+                <p>Supportive Home Health Care</p>
 
-                <p>
-                    Home healthcare with compassion,
-                    dignity and respect.
-                </p>
+                <p>Compassion. Dignity. Respect.</p>
 
             </div>
-
-            <!-- QUICK LINKS -->
 
             <div>
 
@@ -1597,9 +1267,9 @@
 
                 <a href="careers.html">Careers</a>
 
-            </div>
+                <a href="contact.html">Contact Us</a>
 
-            <!-- CONTACT INFORMATION -->
+            </div>
 
             <div>
 
@@ -1618,8 +1288,8 @@
                     contact.elarahealthcarellp@gmail.com
                 </a>
 
-                <a href="contact.html">
-                    Contact &amp; Office Details
+                <a href="https://www.elarahealthcarellp.com">
+                    www.elarahealthcarellp.com
                 </a>
 
             </div>
@@ -1639,7 +1309,7 @@
 
 </footer>
 
-<!-- SINGLE FLOATING WHATSAPP BUTTON -->
+<!-- WHATSAPP -->
 
 <a class="floating-whatsapp"
    href="https://wa.me/message/RUPXGM5BZYWVI1"
@@ -1652,21 +1322,23 @@
          fill="currentColor"
          aria-hidden="true">
 
-        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.372-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479s1.065 2.876 1.213 3.074c.149.199 2.095 3.2 5.076 4.487.709.306 1.262.489 1.693.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12.004 21.8h-.004a9.87 9.87 0 01-5.031-1.377l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.25c.001-5.45 4.436-9.883 9.887-9.883a9.82 9.82 0 016.988 2.9 9.825 9.825 0 012.894 6.99c-.002 5.45-4.437 9.884-9.885 9.884zM20.42 3.58A11.82 11.82 0 0012.005.1C5.45.1.116 5.433.113 11.99c0 2.096.547 4.142 1.588 5.945L.014 24l6.304-1.654a11.89 11.89 0 005.682 1.447h.005c6.554 0 11.89-5.334 11.893-11.891a11.82 11.82 0 00-3.478-8.322z"/>
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.199-.298.298-.497.099-.198.05-.372-.025-.521-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.372-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479s1.065 2.876 1.213 3.074c.149.199 2.095 3.2 5.076 4.487.709.306 1.262.489 1.693.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12.004 21.8h-.004a9.87 9.87 0 01-5.031-1.377l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.25c.001-5.45 4.436-9.883 9.887-9.883a9.82 9.82 0 016.988 2.9 9.825 9.825 0 012.894 6.99c-.002 5.45-4.437 9.884-9.885 9.884zM20.42 3.58A11.82 11.82 0 0012.005.1C5.45.1.116 5.433.113 11.99c0 2.096.547 4.142 1.588 5.945L.014 24l6.304-1.654a11.89 11.89 0 005.682 1.447h.005c6.554 0 11.89-5.334 11.893-11.891a11.82 11.82 0 00-3.478-8.322z"/>
 
     </svg>
 
 </a>
 
-<!-- MOBILE NAVIGATION SCRIPT -->
+<!-- MOBILE NAVIGATION -->
 
 <script>
 
 const nav = document.querySelector('.nav');
 
-const menuToggle = document.querySelector('.site-menu-toggle');
+const menuToggle =
+    document.querySelector('.site-menu-toggle');
 
-const navigationLinks = document.getElementById('site-navigation');
+const navigationLinks =
+    document.getElementById('site-navigation');
 
 nav.classList.add('menu-ready');
 
@@ -1680,9 +1352,13 @@ function closeMenu() {
 
 menuToggle.addEventListener('click', function () {
 
-    const isOpen = navigationLinks.classList.toggle('is-open');
+    const isOpen =
+        navigationLinks.classList.toggle('is-open');
 
-    menuToggle.setAttribute('aria-expanded', String(isOpen));
+    menuToggle.setAttribute(
+        'aria-expanded',
+        String(isOpen)
+    );
 
 });
 
@@ -1711,17 +1387,15 @@ navigationLinks.addEventListener('click', function (event) {
 
 });
 
-const desktopScreen = window.matchMedia('(min-width: 951px)');
+window.addEventListener('resize', function () {
 
-if (desktopScreen.addEventListener) {
+    if (window.innerWidth > 950) {
 
-    desktopScreen.addEventListener('change', closeMenu);
+        closeMenu();
 
-} else if (desktopScreen.addListener) {
+    }
 
-    desktopScreen.addListener(closeMenu);
-
-}
+});
 
 </script>
 
