@@ -1,51 +1,46 @@
 
-/* ==================================================
-   MAXELAURA HEALTHCARE
-   GLOBAL WEBSITE DESIGN SYSTEM
-   ================================================== */
+/* MAXELAURA HEALTHCARE
+   GLOBAL PASTEL DESIGN SYSTEM */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap');
 
-
-/* ==================================================
-   1. BRAND COLORS AND DESIGN VARIABLES
-   ================================================== */
+/* BRAND COLORS */
 
 :root {
+    --purple: #74618C;
+    --dark-purple: #40364D;
+    --teal: #487D70;
+    --dark-teal: #285C4D;
 
-    --purple: #68208c;
-    --dark-purple: #471365;
-    --teal: #147b78;
-    --dark-teal: #10635f;
+    --lavender: #EEE8F7;
+    --light-teal: #DDF2EA;
+    --mint: #DDF2EA;
+    --ivory: #FAF9F6;
+    --blue: #E3EDF7;
+    --peach: #F8EDE5;
+    --lilac: #D9CBEA;
+    --sage: #C6E3D8;
 
-    --lavender: #f4ebfa;
-    --light-teal: #e8f7f6;
+    --background: #FAF9F6;
+    --white: #FFFFFF;
+    --text: #40364D;
+    --muted: #6D6875;
+    --border: #E7E1EB;
 
-    --background: #faf8fc;
-    --white: #ffffff;
+    --font-body: Arial, Helvetica, sans-serif;
+    --font-heading: Georgia, serif;
 
-    --text: #30263b;
-    --muted: #756c7c;
-    --border: #e9e1ee;
+    --radius-small: 11px;
+    --radius-medium: 19px;
+    --radius-large: 25px;
 
-    --font-body: 'Inter', Arial, Helvetica, sans-serif;
-    --font-heading: 'Lora', Georgia, serif;
+    --shadow-small: 0 4px 16px rgba(64,54,77,.04);
+    --shadow-medium: 0 8px 30px rgba(64,54,77,.08);
 
-    --radius-small: 9px;
-    --radius-medium: 15px;
-    --radius-large: 22px;
-
-    --shadow-small: 0 4px 16px rgba(71,19,101,.05);
-    --shadow-medium: 0 8px 30px rgba(71,19,101,.08);
-
-    --container-width: 1200px;
-
+    --container-width: 1180px;
 }
 
-
-/* ==================================================
-   2. GLOBAL RESET
-   ================================================== */
+/* GLOBAL RESET */
 
 *,
 *::before,
@@ -59,23 +54,14 @@ html {
 }
 
 body {
-
     margin: 0;
-
     font-family: var(--font-body);
-
     font-size: 15px;
-
     line-height: 1.7;
-
     color: var(--text);
-
-    background: var(--white);
-
+    background: var(--background);
     -webkit-font-smoothing: antialiased;
-
     -moz-osx-font-smoothing: grayscale;
-
 }
 
 img {
@@ -83,6 +69,7 @@ img {
 }
 
 a {
+    color: inherit;
     text-decoration: none;
 }
 
@@ -98,911 +85,606 @@ button {
 }
 
 ::selection {
-    background: var(--lavender);
+    background: var(--lilac);
     color: var(--dark-purple);
 }
 
-
-/* ==================================================
-   3. TYPOGRAPHY
-   ================================================== */
+/* TYPOGRAPHY */
 
 h1,
 h2 {
-
     font-family: var(--font-heading);
-
     font-weight: 500;
-
     line-height: 1.25;
-
-    color: var(--purple);
-
+    color: var(--dark-purple);
 }
 
 h1 {
-
     font-size: clamp(34px, 4.5vw, 56px);
-
     letter-spacing: -.8px;
-
     margin: 0 0 22px;
-
 }
 
 h2 {
-
     font-size: clamp(28px, 3.5vw, 40px);
-
     letter-spacing: -.4px;
-
     margin: 0 0 20px;
-
 }
 
 h3 {
-
     font-size: 19px;
-
     font-weight: 600;
-
     line-height: 1.5;
-
-    color: var(--purple);
-
+    color: var(--dark-purple);
     margin: 0 0 12px;
-
 }
 
 h4 {
-
     font-size: 16px;
-
     font-weight: 600;
-
-    color: var(--purple);
-
+    color: var(--dark-purple);
 }
 
 p {
-
     font-size: 15px;
-
     line-height: 1.85;
-
     color: var(--muted);
-
     margin: 0 0 18px;
-
 }
 
 small {
-
     font-size: 12px;
-
     line-height: 1.7;
-
 }
 
 .eyebrow {
-
     color: var(--teal);
-
     font-size: 11px;
-
     font-weight: 700;
-
-    letter-spacing: 1.8px;
-
+    letter-spacing: 2px;
     text-transform: uppercase;
-
-    margin-bottom: 16px;
-
+    margin-bottom: 15px;
 }
 
-
-/* ==================================================
-   4. HEADER AND NAVIGATION
-   ================================================== */
+/* HEADER AND NAVIGATION */
 
 header {
-
     background: var(--white);
-
     border-bottom: 1px solid var(--border);
-
     position: relative;
-
     z-index: 100;
-
 }
 
 .nav {
-
-    max-width: 1320px;
-
+    max-width: 1280px;
     margin: auto;
-
     display: flex;
-
     align-items: center;
-
     justify-content: space-between;
-
     gap: 25px;
-
-    padding: 16px 25px;
-
+    padding: 15px 28px;
 }
 
 .brand {
-
     display: flex;
-
     align-items: center;
-
     gap: 12px;
-
     flex-shrink: 0;
-
-    color: var(--purple);
-
-    font-weight: 800;
-
-    letter-spacing: .3px;
-
-    font-size: 16px;
-
+    color: var(--dark-purple);
+    font-weight: 700;
+    letter-spacing: .7px;
+    font-size: 15px;
     text-decoration: none;
-
 }
 
 .brand-logo {
-
-    width: 68px;
-
-    height: 68px;
-
+    width: 65px;
+    height: 65px;
     object-fit: contain;
-
     flex-shrink: 0;
-
     background: transparent;
-
     border: none;
-
     box-shadow: none;
-
     padding: 0;
-
 }
 
 .brand-text {
-
     display: flex;
-
     flex-direction: column;
-
     justify-content: center;
-
 }
 
 .brand-name {
-
-    color: var(--purple);
-
-    font-size: 16px;
-
-    font-weight: 800;
-
-    letter-spacing: .3px;
-
+    display: block;
+    color: var(--dark-purple);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: .7px;
     line-height: 1.4;
-
 }
 
 .brand-location,
+.brand-tagline,
 .brand small {
-
     display: block;
-
     color: var(--teal);
-
-    font-size: 10px;
-
-    font-weight: 600;
-
-    letter-spacing: 1.8px;
-
-    margin-top: 5px;
-
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: .4px;
+    margin-top: 3px;
 }
 
 .links {
-
     display: flex;
-
     flex-wrap: wrap;
-
     align-items: center;
-
     justify-content: flex-end;
-
-    gap: 19px;
-
+    gap: 22px;
 }
 
 .links a {
-
     position: relative;
-
     display: inline-flex;
-
     align-items: center;
-
     min-height: 44px;
-
     font-size: 13px;
-
-    font-weight: 500;
-
+    font-weight: 600;
     line-height: 1.5;
-
     color: var(--text);
-
     white-space: nowrap;
-
     transition: color .2s ease;
-
 }
 
-.links a:hover {
-
-    color: var(--teal);
-
-}
-
+.links a:hover,
 .links a.active,
 .links a[aria-current="page"] {
-
     color: var(--teal);
-
-    font-weight: 700;
-
 }
 
 .links a.active:not(.action)::after,
 .links a[aria-current="page"]:not(.action)::after {
-
     content: "";
-
     position: absolute;
-
     bottom: 4px;
-
     left: 0;
-
     right: 0;
-
     height: 2px;
-
-    background: var(--teal);
-
+    background: var(--sage);
     border-radius: 2px;
-
 }
 
 .links a.action {
-
-    background: var(--purple);
-
-    color: var(--white);
-
-    padding: 11px 18px;
-
-    border-radius: var(--radius-small);
-
-    font-weight: 600;
-
+    background: var(--mint);
+    color: var(--dark-teal);
+    padding: 12px 19px;
+    border-radius: 10px;
+    font-weight: 700;
     transition: background .2s ease;
-
 }
 
 .links a.action:hover {
-
-    background: var(--dark-purple);
-
-    color: var(--white);
-
+    background: var(--sage);
+    color: var(--dark-teal);
 }
 
+.site-menu-toggle,
+.menu-toggle {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    background: var(--lavender);
+    color: var(--dark-purple);
+    border: 1px solid var(--border);
+    padding: 10px 15px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+}
 
-/* ==================================================
-   5. SHARED PAGE CONTAINERS
-   ================================================== */
+.site-menu-toggle svg,
+.menu-toggle svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+}
+
+/* SHARED PAGE CONTAINERS */
 
 .wrap {
-
     width: 100%;
-
     max-width: var(--container-width);
-
     margin-left: auto;
-
     margin-right: auto;
-
 }
 
 .section {
-
-    padding: 75px 25px;
-
+    padding: 65px 28px;
 }
 
 .split {
-
     display: grid;
-
     grid-template-columns: 1fr 1.1fr;
-
-    gap: 55px;
-
+    gap: 45px;
     align-items: center;
-
 }
 
 .grid {
-
     display: grid;
-
     grid-template-columns: repeat(3, minmax(0, 1fr));
-
-    gap: 24px;
-
+    gap: 22px;
 }
 
-.page-head {
+/* PAGE HEADINGS */
 
+.page-head {
     background: linear-gradient(
         120deg,
-        var(--lavender),
-        var(--light-teal)
+        #F0EAF7,
+        #F8F5FA,
+        #E5F3EC
     );
-
-    padding: 65px 25px;
-
+    padding: 60px 28px;
 }
 
 .page-head h1 {
-
     font-size: clamp(34px, 4.5vw, 50px);
-
+    color: var(--dark-purple);
 }
 
 .page-head p {
-
     max-width: 750px;
-
     line-height: 1.85;
-
+    color: var(--muted);
 }
 
-
-/* ==================================================
-   6. SHARED HERO STYLING
-   ================================================== */
+/* HERO */
 
 .hero {
-
-    background: var(--background);
-
-    display: grid;
-
-    grid-template-columns: 1fr 1fr;
-
-    min-height: 500px;
-
-    align-items: stretch;
-
-}
-
-.hero-copy {
-
-    padding: 65px max(28px, 8%);
-
-    display: flex;
-
-    flex-direction: column;
-
-    justify-content: center;
-
-}
-
-.hero-copy p {
-
-    max-width: 520px;
-
-    font-size: 16px;
-
-    line-height: 1.85;
-
-}
-
-.hero-image {
-
-    min-height: 420px;
-
-    overflow: hidden;
-
-}
-
-.hero-image img {
-
-    display: block;
-
-    width: 100%;
-
-    height: 100%;
-
-    min-height: 420px;
-
-    object-fit: cover;
-
-}
-
-
-/* ==================================================
-   7. BUTTON DESIGN
-   ================================================== */
-
-.buttons {
-
-    display: flex;
-
-    align-items: center;
-
-    flex-wrap: wrap;
-
-    gap: 14px;
-
-    margin-top: 20px;
-
-}
-
-.button {
-
-    display: inline-flex;
-
-    align-items: center;
-
-    justify-content: center;
-
-    min-height: 46px;
-
-    padding: 13px 24px;
-
-    background: var(--purple);
-
-    color: var(--white);
-
-    border: 1px solid var(--purple);
-
-    border-radius: var(--radius-small);
-
-    font-size: 14px;
-
-    font-weight: 600;
-
-    line-height: 1.5;
-
-    text-align: center;
-
-    text-decoration: none;
-
-    transition: background .2s ease,
-                color .2s ease,
-                transform .2s ease;
-
-}
-
-.button:hover {
-
-    background: var(--dark-purple);
-
-    border-color: var(--dark-purple);
-
-    color: var(--white);
-
-}
-
-.button.outline {
-
-    background: transparent;
-
-    border-color: var(--purple);
-
-    color: var(--purple);
-
-}
-
-.button.outline:hover {
-
-    background: var(--lavender);
-
-    color: var(--dark-purple);
-
-}
-
-.button.alt {
-
-    background: var(--teal);
-
-    border-color: var(--teal);
-
-}
-
-.button.alt:hover {
-
-    background: var(--dark-teal);
-
-    border-color: var(--dark-teal);
-
-}
-
-button:disabled {
-
-    opacity: .6;
-
-    cursor: not-allowed;
-
-}
-
-
-/* ==================================================
-   8. CARDS AND CONTENT SECTIONS
-   ================================================== */
-
-.tile {
-
-    min-width: 0;
-
-    padding: 28px;
-
-    border: 1px solid var(--border);
-
-    background: var(--white);
-
-    border-radius: var(--radius-medium);
-
-    box-shadow: var(--shadow-small);
-
-    transition: box-shadow .2s ease;
-
-}
-
-.tile:hover {
-
-    box-shadow: var(--shadow-medium);
-
-}
-
-.tile h3 {
-
-    color: var(--purple);
-
-    margin: 0 0 12px;
-
-}
-
-.tile p {
-
-    margin: 0;
-
-    font-size: 14px;
-
-    line-height: 1.8;
-
-}
-
-.values {
-
-    padding: 32px 25px;
-
-    background: var(--white);
-
-}
-
-.values .tile {
-
-    border-left: 3px solid var(--teal);
-
-}
-
-.cta {
-
     background: linear-gradient(
         120deg,
         var(--lavender),
-        var(--light-teal)
+        var(--ivory),
+        var(--mint)
     );
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 460px;
+    align-items: stretch;
+}
 
+.hero-copy {
+    padding: 60px max(28px, 8%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-copy p {
+    max-width: 520px;
+    font-size: 16px;
+    line-height: 1.85;
+}
+
+.hero-image {
+    min-height: 400px;
+    overflow: hidden;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+    object-fit: cover;
+}
+
+/* BUTTONS */
+
+.buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 14px 24px;
+    background: var(--sage);
+    color: var(--dark-teal);
+    border: 1px solid var(--sage);
+    border-radius: var(--radius-small);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.5;
     text-align: center;
+    text-decoration: none;
+    transition: background .2s ease,
+                color .2s ease,
+                transform .2s ease;
+}
 
-    padding: 70px 25px;
+.button:hover {
+    background: #B5D8CA;
+    border-color: #B5D8CA;
+    color: var(--dark-teal);
+}
 
+.button.outline,
+.button.secondary {
+    background: var(--white);
+    border-color: var(--border);
+    color: var(--dark-purple);
+}
+
+.button.outline:hover,
+.button.secondary:hover {
+    background: var(--lavender);
+    color: var(--dark-purple);
+}
+
+.button.alt {
+    background: var(--mint);
+    border-color: var(--sage);
+    color: var(--dark-teal);
+}
+
+.button.alt:hover {
+    background: var(--sage);
+    border-color: var(--sage);
+    color: var(--dark-teal);
+}
+
+.button.lavender {
+    background: var(--lavender);
+    border-color: var(--lilac);
+    color: var(--dark-purple);
+}
+
+button:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+/* CARDS */
+
+.tile {
+    min-width: 0;
+    padding: 26px;
+    border: 1px solid var(--border);
+    background: var(--white);
+    border-radius: var(--radius-medium);
+    box-shadow: var(--shadow-small);
+    transition: box-shadow .2s ease;
+}
+
+.tile:hover {
+    box-shadow: var(--shadow-medium);
+}
+
+.tile h3 {
+    color: var(--dark-purple);
+    margin: 0 0 12px;
+}
+
+.tile p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.grid > .tile:nth-child(4n + 1) {
+    background: var(--lavender);
+}
+
+.grid > .tile:nth-child(4n + 2) {
+    background: var(--mint);
+}
+
+.grid > .tile:nth-child(4n + 3) {
+    background: var(--blue);
+}
+
+.grid > .tile:nth-child(4n + 4) {
+    background: var(--peach);
+}
+
+/* VALUES */
+
+.values {
+    padding: 30px 28px;
+    background: var(--white);
+}
+
+.values .tile {
+    border-left: 3px solid var(--sage);
+}
+
+/* CALL TO ACTION */
+
+.cta {
+    background: linear-gradient(
+        120deg,
+        var(--lavender),
+        var(--mint)
+    );
+    text-align: center;
+    padding: 60px 28px;
 }
 
 .cta p {
-
     max-width: 700px;
-
     margin-left: auto;
-
     margin-right: auto;
-
 }
 
 .cta .buttons {
-
     justify-content: center;
-
 }
 
-
-/* ==================================================
-   9. FORM ACCESSIBILITY
-   ================================================== */
+/* FORMS */
 
 input:not([type="checkbox"]):not([type="radio"]),
 select,
 textarea {
-
     max-width: 100%;
-
     font-family: var(--font-body);
-
     font-size: 16px;
-
+    color: var(--text);
 }
 
 input[type="checkbox"],
 input[type="radio"] {
-
     accent-color: var(--teal);
-
 }
 
 textarea {
-
     resize: vertical;
-
 }
 
 input::placeholder,
 textarea::placeholder {
-
-    color: #756c7c;
-
+    color: var(--muted);
     opacity: 1;
-
 }
 
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible {
-
     outline: 2px solid var(--teal);
-
     outline-offset: 2px;
-
 }
 
-
-/* ==================================================
-   10. FOOTER
-   ================================================== */
+/* PASTEL FOOTER */
 
 footer {
-
-    background: var(--dark-purple);
-
-    padding: 45px 25px 85px;
-
+    background: #F5F1F7;
+    padding: 45px 28px 85px;
     text-align: center;
-
-    color: var(--white);
-
+    color: var(--text);
+    border-top: 1px solid var(--border);
 }
 
 footer p {
-
     margin: 8px 0;
-
-    color: #eee3f4;
-
+    color: var(--muted);
     font-size: 14px;
-
     line-height: 1.8;
-
 }
 
 footer h2,
 footer h3,
 footer h4 {
-
-    color: var(--white);
-
+    color: var(--dark-purple);
 }
 
 footer a {
-
-    color: #f4ebfa;
-
+    color: var(--muted);
     overflow-wrap: anywhere;
-
 }
 
 footer a:hover {
-
-    color: var(--white);
-
+    color: var(--dark-teal);
     text-decoration: underline;
-
 }
 
 footer small {
-
     display: inline-block;
-
-    color: #e2d3e9;
-
+    color: var(--muted);
     font-size: 12px;
-
     margin-top: 15px;
-
 }
 
 .footer-logo {
-
-    width: 80px;
-
-    height: 80px;
-
+    width: 75px;
+    height: 75px;
     object-fit: contain;
-
     background: transparent;
-
     border: none;
-
     box-shadow: none;
-
     margin-bottom: 15px;
-
 }
 
-
-/* ==================================================
-   11. FLOATING WHATSAPP BUTTON
-   ================================================== */
+/* WHATSAPP BUTTON */
 
 .floating-whatsapp,
-.whatsapp-float {
-
+.whatsapp-float,
+.whatsapp {
     position: fixed;
-
     right: 22px;
-
-    bottom: 22px;
-
-    width: 56px;
-
-    height: 56px;
-
+    bottom: max(22px, env(safe-area-inset-bottom));
+    width: 54px;
+    height: 54px;
     display: flex;
-
     align-items: center;
-
     justify-content: center;
-
     border-radius: 50%;
-
-    background: #128c4a;
-
-    color: var(--white);
-
+    background: #D4EDDF;
+    color: #286A4B;
     text-decoration: none;
-
-    box-shadow: 0 5px 18px rgba(0,0,0,.18);
-
+    box-shadow: 0 5px 20px rgba(0,0,0,.12);
     z-index: 9999;
-
     transition: background .2s ease,
                 transform .2s ease;
-
 }
 
 .floating-whatsapp:hover,
-.whatsapp-float:hover {
-
-    background: #08733b;
-
-    color: var(--white);
-
+.whatsapp-float:hover,
+.whatsapp:hover {
+    background: var(--sage);
+    color: var(--dark-teal);
     transform: translateY(-2px);
-
 }
 
 .floating-whatsapp svg,
-.whatsapp-float svg {
-
-    width: 29px;
-
-    height: 29px;
-
+.whatsapp-float svg,
+.whatsapp svg {
+    width: 27px;
+    height: 27px;
     flex-shrink: 0;
-
+    fill: currentColor;
 }
 
-
-/* ==================================================
-   12. ACCESSIBILITY
-   ================================================== */
+/* ACCESSIBILITY */
 
 a:focus-visible,
 button:focus-visible,
 summary:focus-visible {
-
     outline: 3px solid var(--teal);
-
     outline-offset: 4px;
-
 }
 
 footer a:focus-visible {
-
-    outline-color: var(--white);
-
+    outline-color: var(--teal);
 }
 
 .skip-link {
-
     position: absolute;
-
     left: 15px;
-
     top: -100px;
-
     padding: 12px 20px;
-
-    background: var(--purple);
-
-    color: var(--white);
-
+    background: var(--lavender);
+    color: var(--dark-purple);
     border-radius: 8px;
-
     z-index: 10000;
-
 }
 
 .skip-link:focus {
-
     top: 15px;
-
 }
 
-
-/* ==================================================
-   13. CONSISTENT HEADING TYPOGRAPHY
-   Overrides older page-specific Georgia declarations
-   ================================================== */
+/* CONSISTENT PAGE TYPOGRAPHY */
 
 body h1,
-body h2 {
-
-    font-family: var(--font-heading);
-
-}
-
+body h2,
 .home-hero h1,
 .home-heading h2,
 .about-layout h2,
@@ -1024,381 +706,343 @@ body h2 {
 .contact-card h3,
 .office-card h2,
 .contact-final h2 {
-
     font-family: var(--font-heading) !important;
-
+    color: var(--dark-purple);
 }
 
+/* PAGE-SPECIFIC PASTEL BACKGROUNDS */
 
-/* ==================================================
-   14. LARGE TABLET RESPONSIVENESS
-   ================================================== */
+.care-hero,
+.careers-hero,
+.contact-hero {
+    background: linear-gradient(
+        120deg,
+        var(--lavender),
+        var(--ivory),
+        var(--mint)
+    );
+}
+
+.care-form-panel,
+.contact-card,
+.office-card,
+.benefit-card,
+.role-card {
+    background: var(--white);
+    border-color: var(--border);
+    border-radius: var(--radius-medium);
+    box-shadow: var(--shadow-small);
+}
+
+.direct-contact,
+.career-contact,
+.contact-final,
+.final-message {
+    background: var(--mint);
+    color: var(--dark-purple);
+}
+
+.direct-contact p,
+.career-contact p,
+.contact-final p,
+.final-message p {
+    color: var(--muted);
+}
+
+.experience-section {
+    background: var(--mint);
+    color: var(--dark-purple);
+}
+
+.experience-number strong,
+.experience-number span,
+.experience-copy h2 {
+    color: var(--dark-teal);
+}
+
+.experience-copy p {
+    color: var(--muted);
+}
+
+/* LARGE TABLET */
 
 @media (max-width: 1100px) {
 
     .nav {
-
         gap: 18px;
-
         padding: 15px 22px;
-
     }
 
     .links {
-
         gap: 13px;
-
     }
 
     .links a {
-
         font-size: 12px;
-
     }
 
     .brand-name {
-
         font-size: 14px;
-
     }
 
     .brand-logo {
-
         width: 58px;
-
         height: 58px;
-
     }
 
 }
 
-
-/* ==================================================
-   15. TABLET RESPONSIVENESS
-   ================================================== */
+/* TABLET */
 
 @media (max-width: 950px) {
 
     .nav {
-
         flex-direction: column;
-
         align-items: center;
-
         gap: 14px;
-
         padding: 16px 20px;
-
     }
 
     .links {
-
         width: 100%;
-
         justify-content: center;
-
         gap: 8px 18px;
-
         border-top: 1px solid var(--border);
-
         padding-top: 10px;
-
     }
 
     .links a {
-
         font-size: 13px;
+    }
 
+    .nav.menu-ready {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .nav.menu-ready .site-menu-toggle,
+    .nav.menu-ready .menu-toggle {
+        display: inline-flex;
+    }
+
+    .nav.menu-ready .links {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .nav.menu-ready .links.is-open,
+    .nav.menu-ready .links.open {
+        display: flex;
+    }
+
+    .nav.menu-ready .links a {
+        padding: 10px 14px;
+    }
+
+    .nav.menu-ready .links a.active {
+        background: var(--lavender);
+        border-radius: 9px;
+    }
+
+    .nav.menu-ready .links a::after {
+        display: none;
     }
 
     .hero,
     .split {
-
         grid-template-columns: 1fr;
-
     }
 
     .hero-copy {
-
         padding: 50px 25px;
-
     }
 
     .hero-image,
     .hero-image img {
-
         min-height: 320px;
-
     }
 
     .grid {
-
         grid-template-columns: repeat(2, minmax(0, 1fr));
-
     }
 
     .section {
-
         padding: 55px 25px;
-
     }
 
 }
 
-
-/* ==================================================
-   16. MOBILE RESPONSIVENESS
-   ================================================== */
+/* MOBILE */
 
 @media (max-width: 600px) {
 
     body {
-
         font-size: 15px;
-
     }
 
     .nav {
-
-        padding: 14px 15px;
-
+        padding: 14px 18px;
         gap: 12px;
-
     }
 
     .brand {
-
         gap: 10px;
-
+        min-width: 0;
+        flex-shrink: 1;
     }
 
     .brand-logo {
-
-        width: 52px;
-
-        height: 52px;
-
+        width: 49px;
+        height: 49px;
     }
 
     .brand-name {
-
-        font-size: 14px;
-
+        font-size: 12px;
         letter-spacing: .2px;
-
+        white-space: normal;
     }
 
-    .brand-location {
-
+    .brand-location,
+    .brand-tagline {
         font-size: 10px;
-
     }
 
     .links {
-
         gap: 4px 13px;
-
         justify-content: center;
-
         padding-top: 8px;
-
     }
 
     .links a {
-
         min-height: 44px;
-
         font-size: 12px;
-
     }
 
     .links a.action {
-
-        padding: 9px 13px;
-
-        border-radius: 8px;
-
+        padding: 10px 14px;
+        border-radius: 10px;
     }
 
     h1 {
-
-        font-size: clamp(30px, 8vw, 38px);
-
+        font-size: clamp(30px, 8vw, 39px);
     }
 
     h2 {
-
         font-size: 29px;
-
     }
 
     h3 {
-
         font-size: 18px;
-
     }
 
     p {
-
         font-size: 15px;
-
         line-height: 1.8;
-
     }
 
     .hero-copy {
-
         padding: 40px 20px;
-
     }
 
     .hero-image,
     .hero-image img {
-
         min-height: 270px;
-
     }
 
     .section {
-
-        padding: 45px 18px;
-
+        padding: 45px 20px;
     }
 
     .page-head {
-
         padding: 45px 20px;
-
     }
 
     .page-head h1 {
-
         font-size: 35px;
-
     }
 
     .grid {
-
         grid-template-columns: 1fr;
-
         gap: 16px;
-
     }
 
     .split {
-
         gap: 28px;
-
     }
 
     .tile {
-
         padding: 22px;
-
     }
 
     .values {
-
-        padding: 25px 18px;
-
+        padding: 25px 20px;
     }
 
     .buttons {
-
         flex-direction: column;
-
         align-items: stretch;
-
     }
 
     .button {
-
-        min-height: 46px;
-
+        min-height: 48px;
         font-size: 14px;
-
+        width: 100%;
     }
 
     .cta {
-
-        padding: 50px 20px;
-
+        padding: 45px 20px;
     }
 
     footer {
-
         padding: 35px 20px 85px;
-
     }
 
     .floating-whatsapp,
-    .whatsapp-float {
-
+    .whatsapp-float,
+    .whatsapp {
         width: 52px;
-
         height: 52px;
-
         right: 16px;
-
-        bottom: 16px;
-
+        bottom: max(16px, env(safe-area-inset-bottom));
     }
 
 }
 
-
-/* ==================================================
-   17. SMALL MOBILE DEVICES
-   ================================================== */
+/* SMALL MOBILE DEVICES */
 
 @media (max-width: 360px) {
 
     .brand-name {
-
-        font-size: 12px;
-
+        font-size: 11px;
     }
 
     .links {
-
         gap: 3px 10px;
-
     }
 
     .links a {
-
         font-size: 11px;
-
     }
 
 }
 
-
-/* ==================================================
-   18. REDUCED MOTION ACCESSIBILITY
-   ================================================== */
+/* REDUCED MOTION */
 
 @media (prefers-reduced-motion: reduce) {
 
     html {
-
         scroll-behavior: auto;
-
     }
 
     *,
     *::before,
     *::after {
-
         animation-duration: .01ms !important;
-
         transition-duration: .01ms !important;
-
     }
 
 }
 
-
-/* ==================================================
-   END OF MAXELAURA GLOBAL STYLESHEET
-   ================================================== */
+/* END OF MAXELAURA GLOBAL STYLESHEET */
