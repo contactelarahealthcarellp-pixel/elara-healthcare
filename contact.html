@@ -4,59 +4,77 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Contact Us | Maxelaura Healthcare Bengaluru</title>
-
-<meta name="description" content="Contact Maxelaura Healthcare in Indiranagar, Bengaluru, for professional home healthcare, nursing, elder care, physiotherapy and personalized care enquiries.">
-
-<meta name="theme-color" content="#68208c">
+<meta name="description" content="Contact Maxelaura Healthcare in Indiranagar, Bengaluru, for professional home health care services.">
+<meta name="theme-color" content="#EEE8F7">
 
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/png" href="Supportive%20Home%20Care%20Emblem.png">
 
 <style>
 
-/* CONTACT PAGE */
+:root {
+    --contact-lavender: #EEE8F7;
+    --contact-mint: #DDF2EA;
+    --contact-ivory: #FAF9F6;
+    --contact-blue: #E3EDF7;
+    --contact-peach: #F8EDE5;
+    --contact-dark: #40364D;
+    --contact-purple: #74618C;
+    --contact-teal: #487D70;
+    --contact-muted: #6D6875;
+    --contact-border: #E5DFEB;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
 
 .contact-page {
-    background: var(--background);
-    color: var(--text);
+    background: var(--contact-ivory);
+    color: var(--contact-dark);
 }
+
+/* HERO */
 
 .contact-hero {
     text-align: center;
-    padding: 80px 24px;
-    background: linear-gradient(135deg,#f4ebfa,#edf9f7);
+    padding: 55px 24px;
+    background: linear-gradient(
+        120deg,
+        #EEE8F7,
+        #FAF9F6,
+        #DDF2EA
+    );
 }
 
 .eyebrow {
-    color: var(--teal);
-    font-size: 12px;
+    color: var(--contact-teal);
+    font-size: 11px;
     font-weight: 700;
     letter-spacing: 2px;
     text-transform: uppercase;
-    margin-bottom: 16px;
+    margin-bottom: 14px;
 }
 
 .contact-hero h1 {
-    color: var(--purple);
-    font-family: var(--font-heading);
-    font-size: clamp(34px,5vw,54px);
-    line-height: 1.2;
-    margin: 0 auto 22px;
-}
-
-.contact-hero h2 {
-    color: var(--teal);
-    font-size: 23px;
-    line-height: 1.5;
-    margin: 0 0 22px;
+    color: var(--contact-dark);
+    font-family: Georgia, serif;
+    font-size: clamp(32px,5vw,48px);
+    font-weight: 500;
+    line-height: 1.25;
+    margin: 0 0 16px;
 }
 
 .contact-hero p {
-    max-width: 750px;
-    margin: 0 auto 20px;
-    font-size: 16px;
+    max-width: 620px;
+    margin: auto;
+    color: var(--contact-muted);
+    font-size: 15px;
     line-height: 1.85;
 }
 
@@ -65,44 +83,77 @@
     align-items: center;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 14px;
-    margin-top: 28px;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+/* BUTTONS */
+
+.contact-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 46px;
+    padding: 13px 24px;
+    background: #C6E3D8;
+    border: 1px solid #B8D9CB;
+    border-radius: 12px;
+    color: #285C4D;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background .2s ease;
+}
+
+.contact-button:hover {
+    background: #B8D9CB;
+    color: #285C4D;
+}
+
+.contact-button.secondary {
+    background: #FFFFFF;
+    border-color: var(--contact-border);
+    color: var(--contact-dark);
+}
+
+.contact-button.secondary:hover {
+    background: var(--contact-lavender);
+}
+
+.contact-button:focus-visible {
+    outline: 3px solid var(--contact-teal);
+    outline-offset: 3px;
 }
 
 /* SECTION LAYOUT */
 
 .contact-container {
-    max-width: 1200px;
+    max-width: 1100px;
     margin: auto;
-    padding: 70px 24px;
+    padding: 42px 24px;
 }
 
 .contact-heading {
     text-align: center;
-    max-width: 750px;
-    margin: 0 auto 42px;
+    max-width: 650px;
+    margin: 0 auto 28px;
 }
 
 .contact-heading h2 {
-    color: var(--purple);
-    font-family: var(--font-heading);
-    font-size: clamp(29px,4vw,40px);
+    color: var(--contact-dark);
+    font-family: Georgia, serif;
+    font-size: clamp(26px,4vw,34px);
+    font-weight: 500;
     line-height: 1.3;
-    margin: 0 0 18px;
+    margin: 0 0 12px;
 }
 
 .contact-heading p {
-    font-size: 15px;
-    line-height: 1.85;
-    margin: auto;
-}
-
-.heading-line {
-    width: 55px;
-    height: 3px;
-    border-radius: 5px;
-    background: var(--teal);
-    margin: 20px auto 0;
+    color: var(--contact-muted);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
 }
 
 /* CONTACT CARDS */
@@ -110,7 +161,7 @@
 .contact-grid {
     display: grid;
     grid-template-columns: repeat(3,minmax(0,1fr));
-    gap: 24px;
+    gap: 18px;
 }
 
 .contact-card {
@@ -118,39 +169,42 @@
     flex-direction: column;
     align-items: center;
     min-width: 0;
-    background: #ffffff;
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 32px 24px;
+    background: var(--contact-lavender);
+    border: 1px solid var(--contact-border);
+    border-radius: 22px;
+    padding: 28px 22px;
     text-align: center;
-    box-shadow: var(--shadow-small);
-    transition: box-shadow .2s ease;
+    transition: transform .2s ease;
+}
+
+.contact-card:nth-child(2) {
+    background: var(--contact-blue);
+}
+
+.contact-card:nth-child(3) {
+    background: var(--contact-mint);
 }
 
 .contact-card:hover {
-    box-shadow: var(--shadow-medium);
+    transform: translateY(-3px);
 }
 
 .contact-icon {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 58px;
-    height: 58px;
-    border-radius: 15px;
-    background: var(--lavender);
-    color: var(--purple);
-    margin-bottom: 22px;
-}
-
-.contact-card:nth-child(even) .contact-icon {
-    background: var(--light-teal);
-    color: var(--teal);
+    flex-shrink: 0;
+    width: 54px;
+    height: 54px;
+    background: #FFFFFF;
+    color: var(--contact-teal);
+    border-radius: 16px;
+    margin-bottom: 18px;
 }
 
 .contact-icon svg {
-    width: 28px;
-    height: 28px;
+    width: 26px;
+    height: 26px;
     fill: none;
     stroke: currentColor;
     stroke-width: 1.7;
@@ -159,114 +213,100 @@
 }
 
 .contact-card h3 {
-    color: var(--purple);
-    font-family: var(--font-heading);
+    color: var(--contact-dark);
+    font-family: Georgia, serif;
     font-size: 23px;
-    margin: 0 0 14px;
+    font-weight: 500;
+    margin: 0 0 12px;
 }
 
 .contact-card p {
-    font-size: 14px;
-    line-height: 1.85;
-    margin: 0 0 18px;
+    color: var(--contact-muted);
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0 0 14px;
 }
 
 .contact-value {
     display: block;
     max-width: 100%;
-    color: var(--teal);
-    font-size: 14px;
+    color: #285C4D;
+    font-size: 13px;
     font-weight: 600;
     line-height: 1.8;
     overflow-wrap: anywhere;
-    margin: 0 0 24px;
+    margin-bottom: 20px;
 }
 
 .contact-value:hover {
     text-decoration: underline;
 }
 
-.contact-card .button {
-    margin-top: auto;
+.contact-card .contact-button {
     width: 100%;
     max-width: 240px;
-}
-
-/* WHATSAPP CONTACT BUTTON */
-
-.contact-whatsapp {
-    background: #128c4a !important;
-    border-color: #128c4a !important;
-    color: #ffffff !important;
-}
-
-.contact-whatsapp:hover {
-    background: #0c713b !important;
-    border-color: #0c713b !important;
+    margin-top: auto;
 }
 
 /* OFFICE SECTION */
 
 .office-section {
-    background: var(--lavender);
+    background: #F5F1F7;
 }
 
 .office-grid {
     display: grid;
     grid-template-columns: .9fr 1.1fr;
     align-items: stretch;
-    gap: 26px;
+    gap: 22px;
 }
 
 .office-card {
     min-width: 0;
-    background: #ffffff;
-    border: 1px solid var(--border);
-    border-radius: 17px;
-    padding: 35px;
-    box-shadow: var(--shadow-small);
+    background: #FFFFFF;
+    border: 1px solid var(--contact-border);
+    border-radius: 22px;
+    padding: 30px;
+}
+
+.office-card .contact-icon {
+    background: var(--contact-lavender);
 }
 
 .office-card h3 {
-    color: var(--purple);
-    font-family: var(--font-heading);
-    font-size: 27px;
+    color: var(--contact-dark);
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: 500;
     line-height: 1.4;
-    margin: 0 0 20px;
+    margin: 0 0 16px;
 }
 
 .office-brand {
-    color: var(--teal);
-    font-size: 16px;
-    font-weight: 700;
-    margin-bottom: 18px;
+    color: var(--contact-teal);
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 14px;
 }
 
 .office-address {
-    color: var(--text);
+    color: var(--contact-dark);
     font-style: normal;
-    font-size: 15px;
+    font-size: 14px;
     line-height: 2;
-    margin-bottom: 24px;
+    margin-bottom: 20px;
 }
 
 .office-note {
-    color: var(--muted);
-    font-size: 13px;
-    line-height: 1.85;
-    padding-top: 18px;
-    border-top: 1px solid var(--border);
-    margin-bottom: 24px;
+    color: var(--contact-muted);
+    font-size: 12px;
+    line-height: 1.8;
+    padding-top: 16px;
+    border-top: 1px solid var(--contact-border);
+    margin-bottom: 20px;
 }
 
-.office-card .button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-}
-
-.office-card .button svg {
+.office-card .contact-button svg {
     width: 19px;
     height: 19px;
     fill: none;
@@ -281,130 +321,115 @@
 .map-box {
     display: flex;
     min-width: 0;
-    min-height: 420px;
-    background: #ffffff;
-    border: 1px solid var(--border);
-    border-radius: 17px;
+    min-height: 380px;
+    background: #FFFFFF;
+    border: 1px solid var(--contact-border);
+    border-radius: 22px;
     overflow: hidden;
-    box-shadow: var(--shadow-small);
 }
 
 .map-box iframe {
     display: block;
     width: 100%;
-    min-height: 420px;
+    min-height: 380px;
     border: 0;
 }
 
 /* ENQUIRY SUPPORT */
 
-.enquiry-section {
-    background: #ffffff;
-}
-
 .enquiry-grid {
     display: grid;
     grid-template-columns: repeat(3,minmax(0,1fr));
-    gap: 24px;
+    gap: 18px;
 }
 
 .enquiry-card {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    background: var(--background);
-    border: 1px solid var(--border);
-    border-radius: 15px;
-    padding: 28px;
+    min-width: 0;
+    background: #FFFFFF;
+    border: 1px solid var(--contact-border);
+    border-radius: 20px;
+    padding: 24px;
+}
+
+.enquiry-card .contact-icon {
+    background: var(--contact-lavender);
+}
+
+.enquiry-card:nth-child(2) .contact-icon {
+    background: var(--contact-mint);
+}
+
+.enquiry-card:nth-child(3) .contact-icon {
+    background: var(--contact-peach);
 }
 
 .enquiry-card h3 {
-    color: var(--purple);
-    font-family: var(--font-heading);
-    font-size: 22px;
+    color: var(--contact-dark);
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: 500;
     line-height: 1.4;
-    margin: 0 0 14px;
+    margin: 0 0 12px;
 }
 
 .enquiry-card p {
-    font-size: 14px;
-    line-height: 1.85;
-    margin: 0 0 22px;
+    color: var(--contact-muted);
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0 0 18px;
 }
 
 .enquiry-link {
     display: flex;
     align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
     min-height: 44px;
-    color: var(--purple);
-    font-size: 14px;
-    font-weight: 700;
+    padding: 12px 14px;
+    background: var(--contact-mint);
+    border-radius: 10px;
+    color: #285C4D;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
     margin-top: auto;
 }
 
 .enquiry-link:hover {
-    color: var(--teal);
-    text-decoration: underline;
-}
-
-/* FINAL CONTACT SECTION */
-
-.contact-final {
-    background: linear-gradient(135deg,#f4ebfa,#eaf8f5);
-    text-align: center;
-    padding: 70px 24px;
-}
-
-.contact-final h2 {
-    color: var(--purple);
-    font-family: var(--font-heading);
-    font-size: clamp(29px,4vw,40px);
-    line-height: 1.3;
-    margin: 0 0 20px;
-}
-
-.contact-final p {
-    max-width: 760px;
-    margin: 0 auto 20px;
-    font-size: 15px;
-    line-height: 1.9;
-}
-
-.contact-motto {
-    color: var(--teal);
-    font-family: var(--font-heading);
-    font-size: 21px;
-    font-style: italic;
-    margin-top: 28px;
+    background: #C6E3D8;
+    color: #285C4D;
 }
 
 /* MEDICAL SAFETY NOTICE */
 
 .safety-section {
-    background: #ffffff;
-    padding: 35px 24px;
+    padding: 0 24px 38px;
 }
 
 .safety-notice {
     display: flex;
     align-items: flex-start;
-    gap: 15px;
-    max-width: 1150px;
+    gap: 14px;
+    max-width: 1052px;
     margin: auto;
-    padding: 24px;
-    background: #fffaf0;
-    border: 1px solid #e9dfc8;
-    border-radius: 12px;
+    padding: 20px;
+    background: #F8EDE5;
+    border: 1px solid #EADCD0;
+    border-radius: 15px;
 }
 
 .safety-icon {
     flex-shrink: 0;
-    color: #896a27;
+    color: #896A47;
 }
 
 .safety-icon svg {
-    width: 25px;
-    height: 25px;
+    width: 24px;
+    height: 24px;
     fill: none;
     stroke: currentColor;
     stroke-width: 1.7;
@@ -413,20 +438,21 @@
 }
 
 .safety-notice h3 {
-    color: #72551c;
-    font-size: 15px;
-    margin: 0 0 8px;
+    color: #72553C;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 0 7px;
 }
 
 .safety-notice p {
-    color: #695e4b;
-    font-size: 13px;
+    color: #695E54;
+    font-size: 12px;
     line-height: 1.85;
     margin: 0;
 }
 
 .safety-notice a {
-    color: #72551c;
+    color: #72553C;
     font-weight: 700;
     text-decoration: underline;
 }
@@ -440,10 +466,10 @@
     gap: 8px;
     min-height: 44px;
     padding: 10px 14px;
-    border: 1px solid var(--border);
-    border-radius: 9px;
-    background: #ffffff;
-    color: var(--purple);
+    border: 1px solid var(--contact-border);
+    border-radius: 10px;
+    background: var(--contact-lavender);
+    color: var(--contact-dark);
     font-family: inherit;
     font-size: 13px;
     font-weight: 600;
@@ -459,12 +485,18 @@
     stroke-linecap: round;
 }
 
-/* PROFESSIONAL FOOTER */
+/* FOOTER */
+
+footer {
+    background: #F5F1F7;
+    padding: 40px 28px 25px;
+    text-align: left;
+}
 
 .site-footer-grid {
     display: grid;
-    grid-template-columns: 1.3fr .8fr 1fr;
-    gap: 45px;
+    grid-template-columns: 1.2fr .8fr 1fr;
+    gap: 30px;
     text-align: left;
 }
 
@@ -473,48 +505,46 @@
 }
 
 .site-footer-grid h3 {
-    color: #ffffff;
-    font-size: 17px;
+    color: var(--contact-dark);
+    font-size: 15px;
     font-weight: 600;
-    margin: 0 0 18px;
+    margin: 0 0 14px;
 }
 
-.site-footer-grid p {
-    color: #eee3f4;
-    font-size: 14px;
-    margin-bottom: 12px;
+.site-footer-grid p,
+.site-footer-grid a {
+    color: var(--contact-muted);
+    font-size: 13px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
 }
 
 .site-footer-grid a {
     display: block;
-    width: fit-content;
-    max-width: 100%;
-    color: #eee3f4;
-    font-size: 14px;
-    line-height: 1.7;
-    padding: 6px 0;
-    overflow-wrap: anywhere;
+    padding: 4px 0;
 }
 
-.site-footer-grid .footer-logo {
-    width: 80px;
-    height: 80px;
+.site-footer-grid a:hover {
+    color: var(--contact-teal);
+}
+
+.footer-logo {
+    width: 75px;
+    height: 75px;
     object-fit: contain;
     margin-bottom: 15px;
 }
 
 .site-footer-bottom {
-    margin-top: 35px;
-    padding-top: 22px;
-    border-top: 1px solid rgba(255,255,255,.2);
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1px solid var(--contact-border);
     text-align: center;
 }
 
 .site-footer-bottom small {
-    margin: 0;
+    color: var(--contact-muted);
 }
-
-/* FLOATING WHATSAPP */
 
 .floating-whatsapp {
     bottom: max(22px,env(safe-area-inset-bottom));
@@ -524,33 +554,22 @@
     fill: currentColor;
 }
 
-/* TABLET RESPONSIVENESS */
+/* TABLET */
 
-@media (max-width: 950px) {
-
-    .contact-grid {
-        gap: 16px;
-    }
-
-    .contact-card {
-        padding: 26px 18px;
-    }
+@media(max-width:950px) {
 
     .office-grid {
         grid-template-columns: 1fr;
     }
 
-    .map-box,
-    .map-box iframe {
-        min-height: 380px;
-    }
-
+    .contact-grid,
     .enquiry-grid {
-        gap: 16px;
+        gap: 14px;
     }
 
+    .contact-card,
     .enquiry-card {
-        padding: 23px;
+        padding: 22px 18px;
     }
 
     .nav {
@@ -590,7 +609,7 @@
     }
 
     .nav .links a.active:not(.action) {
-        background: var(--lavender);
+        background: var(--contact-lavender);
     }
 
     .nav .links a.active::after {
@@ -604,99 +623,74 @@
 
     .site-footer-grid {
         grid-template-columns: repeat(2,minmax(0,1fr));
-        gap: 30px;
-    }
-
-    .site-footer-grid > div:first-child {
-        grid-column: 1 / -1;
     }
 
 }
 
-@media (max-width: 750px) {
+@media(max-width:750px) {
 
     .contact-grid,
     .enquiry-grid {
         grid-template-columns: 1fr;
-        gap: 20px;
+        gap: 14px;
     }
 
 }
 
-/* MOBILE RESPONSIVENESS */
+/* MOBILE */
 
-@media (max-width: 600px) {
+@media(max-width:600px) {
 
     .contact-hero {
-        padding: 55px 20px;
+        padding: 38px 20px;
     }
 
     .contact-hero h1 {
-        font-size: 35px;
-    }
-
-    .contact-hero h2 {
-        font-size: 21px;
-    }
-
-    .contact-hero p {
-        font-size: 15px;
+        font-size: 33px;
     }
 
     .contact-container {
-        padding: 48px 18px;
+        padding: 30px 16px;
     }
 
     .contact-card {
-        padding: 28px 24px;
+        padding: 25px 20px;
     }
 
     .contact-actions {
         flex-direction: column;
-        max-width: 360px;
-        margin: 25px auto 0;
+        max-width: 340px;
+        margin: 22px auto 0;
     }
 
-    .contact-actions .button {
+    .contact-actions .contact-button {
         width: 100%;
     }
 
     .office-card {
-        padding: 26px 22px;
+        padding: 24px 20px;
     }
 
-    .office-card .button {
+    .office-card .contact-button {
         width: 100%;
-    }
-
-    .office-address {
-        font-size: 14px;
     }
 
     .map-box,
     .map-box iframe {
-        min-height: 320px;
-    }
-
-    .contact-final {
-        padding: 55px 20px;
+        min-height: 300px;
     }
 
     .safety-section {
-        padding: 25px 18px;
+        padding: 0 16px 28px;
     }
 
     .safety-notice {
-        padding: 20px;
+        padding: 16px;
     }
 
     .site-footer-grid {
         grid-template-columns: 1fr;
-        gap: 30px;
-    }
-
-    .site-footer-grid > div:first-child {
-        grid-column: auto;
+        gap: 22px;
     }
 
     .nav .brand {
@@ -707,7 +701,6 @@
     .nav .brand-name {
         font-size: 12px;
         white-space: normal;
-        overflow-wrap: anywhere;
     }
 
     .nav .brand-logo {
@@ -715,9 +708,8 @@
         height: 45px;
     }
 
-    .nav .brand-location {
-        font-size: 9px;
-        letter-spacing: 1px;
+    .nav .brand-tagline {
+        font-size: 10px;
     }
 
     .site-menu-toggle {
@@ -729,23 +721,30 @@
         display: none;
     }
 
-    .floating-whatsapp {
-        bottom: max(16px,env(safe-area-inset-bottom));
+    footer {
+        padding: 35px 20px 80px;
     }
 
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media(prefers-reduced-motion:reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
 
     .contact-card,
-    .floating-whatsapp {
+    .contact-button {
         transition: none;
+    }
+
+    .contact-card:hover {
+        transform: none;
     }
 
 }
 
 </style>
-
 </head>
 
 <body>
@@ -758,77 +757,71 @@
 
 <header>
 
-    <nav class="nav" aria-label="Main navigation">
+<nav class="nav" aria-label="Main navigation">
 
-        <a class="brand" href="index.html">
+    <a class="brand" href="index.html">
 
-            <img
-                src="Supportive%20Home%20Care%20Emblem.png"
-                alt="Maxelaura Healthcare Logo"
-                class="brand-logo">
+        <img
+            src="Supportive%20Home%20Care%20Emblem.png"
+            alt="Maxelaura Healthcare Logo"
+            class="brand-logo">
 
-            <div class="brand-text">
+        <div class="brand-text">
 
-                <span class="brand-name">
-                    MAXELAURA HEALTHCARE
-                </span>
+            <span class="brand-name">
+                MAXELAURA HEALTHCARE
+            </span>
 
-                <span class="brand-location">
-                    BENGALURU
-                </span>
-
-            </div>
-
-        </a>
-
-        <button
-            class="site-menu-toggle"
-            type="button"
-            aria-label="Toggle navigation menu"
-            aria-expanded="false"
-            aria-controls="site-navigation">
-
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-
-                <path d="M4 6h16M4 12h16M4 18h16"/>
-
-            </svg>
-
-            <span>Menu</span>
-
-        </button>
-
-        <div class="links" id="site-navigation">
-
-            <a href="index.html">Home</a>
-
-            <a href="services.html">Services</a>
-
-            <a href="about.html">About Us</a>
-
-            <a href="leadership.html">Leadership</a>
-
-            <a href="request-care.html" class="action">
-                Request Care
-            </a>
-
-            <a href="careers.html">Careers</a>
-
-            <a href="contact.html"
-               class="active"
-               aria-current="page">
-
-                Contact
-
-            </a>
+            <span class="brand-tagline">
+                Supportive Home Health Care
+            </span>
 
         </div>
 
-    </nav>
+    </a>
+
+    <button
+        class="site-menu-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="site-navigation">
+
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+
+        <span>Menu</span>
+
+    </button>
+
+    <div class="links" id="site-navigation">
+
+        <a href="index.html">Home</a>
+
+        <a href="services.html">Services</a>
+
+        <a href="about.html">About Us</a>
+
+        <a href="leadership.html">Leadership</a>
+
+        <a href="careers.html">Careers</a>
+
+        <a href="contact.html"
+           class="active"
+           aria-current="page">
+            Contact
+        </a>
+
+        <a href="request-care.html" class="action">
+            Request Care
+        </a>
+
+    </div>
+
+</nav>
 
 </header>
-
-<!-- MAIN CONTENT -->
 
 <main class="contact-page" id="main-content" tabindex="-1">
 
@@ -840,38 +833,24 @@
         CONNECT WITH MAXELAURA
     </div>
 
-    <h1>Get in Touch With Us</h1>
-
-    <h2>
-        Your Health. Our Priority.<br>
-        Your Comfort. Our Commitment.
-    </h2>
+    <h1>We're Here for You.</h1>
 
     <p>
-        At Maxelaura Healthcare, we believe that quality
-        healthcare begins with compassionate communication
-        and personalized attention.
-    </p>
-
-    <p>
-        Whether you are seeking professional home nursing,
-        elder care, physiotherapy, rehabilitation or specialized
-        healthcare support, our team is here to help you
-        explore suitable care options.
+        Whether you need home health care for yourself
+        or a loved one, our team is here to help you
+        find the right support.
     </p>
 
     <div class="contact-actions">
 
-        <a class="button" href="tel:+918147461116">
-
+        <a class="contact-button"
+           href="tel:+918147461116">
             Call Our Team
-
         </a>
 
-        <a class="button outline" href="request-care.html">
-
-            Request Care
-
+        <a class="contact-button secondary"
+           href="request-care.html">
+            Request Home Health Care
         </a>
 
     </div>
@@ -885,17 +864,15 @@
     <div class="contact-heading">
 
         <div class="eyebrow">
-            WE ARE HERE TO HELP
+            LET'S CONNECT
         </div>
 
-        <h2>Contact Information</h2>
+        <h2>Get in Touch</h2>
 
         <p>
-            Reach our team by phone, email or WhatsApp
-            for enquiries about our home healthcare services.
+            Reach our team through your preferred
+            communication channel.
         </p>
-
-        <div class="heading-line"></div>
 
     </div>
 
@@ -918,22 +895,18 @@
             <h3>Call Us</h3>
 
             <p>
-                Speak directly with our team about
-                your healthcare requirements
-                and available care options.
+                Speak directly with our healthcare team.
             </p>
 
-            <a
-                class="contact-value"
-                href="tel:+918147461116">
+            <a class="contact-value"
+               href="tel:+918147461116">
 
                 +91 81474 61116
 
             </a>
 
-            <a
-                class="button"
-                href="tel:+918147461116">
+            <a class="contact-button secondary"
+               href="tel:+918147461116">
 
                 Call Now
 
@@ -949,12 +922,8 @@
 
                 <svg viewBox="0 0 24 24" aria-hidden="true">
 
-                    <rect
-                        x="2"
-                        y="4"
-                        width="20"
-                        height="16"
-                        rx="2"/>
+                    <rect x="2" y="4"
+                          width="20" height="16" rx="2"/>
 
                     <path d="m2 7 10 7 10-7"/>
 
@@ -965,22 +934,18 @@
             <h3>Email Us</h3>
 
             <p>
-                Send us your general questions,
-                healthcare enquiries or
-                professional correspondence.
+                Send us your enquiries and questions.
             </p>
 
-            <a
-                class="contact-value"
-                href="mailto:contact.elarahealthcarellp@gmail.com">
+            <a class="contact-value"
+               href="mailto:contact.elarahealthcarellp@gmail.com">
 
                 contact.elarahealthcarellp@gmail.com
 
             </a>
 
-            <a
-                class="button alt"
-                href="mailto:contact.elarahealthcarellp@gmail.com?subject=Maxelaura%20Healthcare%20Enquiry">
+            <a class="contact-button secondary"
+               href="mailto:contact.elarahealthcarellp@gmail.com?subject=Maxelaura%20Healthcare%20Enquiry">
 
                 Send Email
 
@@ -1007,26 +972,22 @@
             <h3>WhatsApp</h3>
 
             <p>
-                Connect with our team directly
-                for convenient communication
-                about home healthcare services.
+                Connect with us conveniently on WhatsApp.
             </p>
 
-            <a
-                class="contact-value"
-                href="https://wa.me/message/RUPXGM5BZYWVI1"
-                target="_blank"
-                rel="noopener noreferrer">
+            <a class="contact-value"
+               href="https://wa.me/message/RUPXGM5BZYWVI1"
+               target="_blank"
+               rel="noopener noreferrer">
 
                 +91 81474 61116
 
             </a>
 
-            <a
-                class="button contact-whatsapp"
-                href="https://wa.me/message/RUPXGM5BZYWVI1"
-                target="_blank"
-                rel="noopener noreferrer">
+            <a class="contact-button"
+               href="https://wa.me/message/RUPXGM5BZYWVI1"
+               target="_blank"
+               rel="noopener noreferrer">
 
                 Chat on WhatsApp
 
@@ -1053,17 +1014,12 @@
             <h2>Visit Our Office</h2>
 
             <p>
-                Maxelaura Healthcare is based
-                in Indiranagar, Bengaluru.
+                Located in Indiranagar, Bengaluru.
             </p>
-
-            <div class="heading-line"></div>
 
         </div>
 
         <div class="office-grid">
-
-            <!-- ADDRESS -->
 
             <article class="office-card">
 
@@ -1108,11 +1064,10 @@
 
                 </p>
 
-                <a
-                    class="button alt"
-                    href="https://www.google.com/maps/dir/?api=1&amp;destination=Aspire+Coworks+39%2F7-1+7th+Main+Appareddy+Palya+Indiranagar+Bengaluru+560038"
-                    target="_blank"
-                    rel="noopener noreferrer">
+                <a class="contact-button"
+                   href="https://www.google.com/maps/dir/?api=1&amp;destination=Aspire+Coworks+39%2F7-1+7th+Main+Appareddy+Palya+Indiranagar+Bengaluru+560038"
+                   target="_blank"
+                   rel="noopener noreferrer">
 
                     <svg viewBox="0 0 24 24" aria-hidden="true">
 
@@ -1149,183 +1104,114 @@
 
 <!-- ENQUIRY SUPPORT -->
 
-<section class="enquiry-section">
+<section class="contact-container">
 
-    <div class="contact-container">
+    <div class="contact-heading">
 
-        <div class="contact-heading">
+        <div class="eyebrow">
+            HOW CAN WE HELP?
+        </div>
 
-            <div class="eyebrow">
-                HOW CAN WE HELP?
+        <h2>Find the Right Support</h2>
+
+    </div>
+
+    <div class="enquiry-grid">
+
+        <!-- PATIENTS AND FAMILIES -->
+
+        <article class="enquiry-card">
+
+            <div class="contact-icon">
+
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+
+                    <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/>
+
+                </svg>
+
             </div>
 
-            <h2>Find the Right Support</h2>
+            <h3>Patients &amp; Families</h3>
 
             <p>
-                Choose the appropriate enquiry option
-                to help us understand your requirements.
+                Find personalized home health care
+                for yourself or your loved ones.
             </p>
 
-            <div class="heading-line"></div>
+            <a class="enquiry-link"
+               href="request-care.html">
 
-        </div>
+                Request Care <span>&rarr;</span>
 
-        <div class="enquiry-grid">
+            </a>
 
-            <!-- PATIENTS AND FAMILIES -->
+        </article>
 
-            <article class="enquiry-card">
+        <!-- CAREERS -->
 
-                <div class="contact-icon">
+        <article class="enquiry-card">
 
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
+            <div class="contact-icon">
 
-                        <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
 
-                    </svg>
+                    <rect x="3" y="7"
+                          width="18" height="14" rx="3"/>
 
-                </div>
+                    <path d="M8 7V3h8v4M3 13h18M10 13v2h4v-2"/>
 
-                <h3>Patients &amp; Families</h3>
+                </svg>
 
-                <p>
-                    Looking for nursing, elder care,
-                    rehabilitation or other home healthcare
-                    services for yourself or a loved one?
-                    Submit a care enquiry.
-                </p>
+            </div>
 
-                <a
-                    class="enquiry-link"
-                    href="request-care.html">
+            <h3>Careers &amp; Recruitment</h3>
 
-                    Request Care &rarr;
+            <p>
+                Explore healthcare career opportunities
+                and join our professional team.
+            </p>
 
-                </a>
+            <a class="enquiry-link"
+               href="careers.html">
 
-            </article>
+                Explore Careers <span>&rarr;</span>
 
-            <!-- CAREERS -->
+            </a>
 
-            <article class="enquiry-card">
+        </article>
 
-                <div class="contact-icon">
+        <!-- BUSINESS PARTNERSHIPS -->
 
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
+        <article class="enquiry-card">
 
-                        <rect
-                            x="3"
-                            y="7"
-                            width="18"
-                            height="14"
-                            rx="3"/>
+            <div class="contact-icon">
 
-                        <path d="M8 7V3h8v4M3 13h18M10 13v2h4v-2"/>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
 
-                    </svg>
+                    <circle cx="9" cy="8" r="3"/>
 
-                </div>
+                    <path d="M3 20v-2a6 6 0 0 1 12 0v2M17 5a3 3 0 0 1 0 6M18 14a5 5 0 0 1 3 5v1"/>
 
-                <h3>Careers &amp; Recruitment</h3>
+                </svg>
 
-                <p>
-                    Interested in joining Maxelaura Healthcare?
-                    Explore potential employment opportunities
-                    and submit your application online.
-                </p>
+            </div>
 
-                <a
-                    class="enquiry-link"
-                    href="careers.html">
+            <h3>Business &amp; Partnerships</h3>
 
-                    Explore Careers &rarr;
+            <p>
+                Connect with us for professional
+                collaborations and healthcare partnerships.
+            </p>
 
-                </a>
+            <a class="enquiry-link"
+               href="mailto:contact.elarahealthcarellp@gmail.com?subject=Business%20Partnership%20Enquiry">
 
-            </article>
+                Contact Our Team <span>&rarr;</span>
 
-            <!-- BUSINESS PARTNERSHIPS -->
+            </a>
 
-            <article class="enquiry-card">
-
-                <div class="contact-icon">
-
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-
-                        <circle cx="9" cy="8" r="3"/>
-
-                        <path d="M3 20v-2a6 6 0 0 1 12 0v2M17 5a3 3 0 0 1 0 6M18 14a5 5 0 0 1 3 5v1"/>
-
-                    </svg>
-
-                </div>
-
-                <h3>Business &amp; Partnerships</h3>
-
-                <p>
-                    Connect with our team regarding
-                    healthcare collaborations, professional
-                    partnerships and business enquiries.
-                </p>
-
-                <a
-                    class="enquiry-link"
-                    href="mailto:contact.elarahealthcarellp@gmail.com?subject=Business%20Partnership%20Enquiry">
-
-                    Contact Our Team &rarr;
-
-                </a>
-
-            </article>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- FINAL CONTACT SECTION -->
-
-<section class="contact-final">
-
-    <div class="eyebrow">
-        CARE BEGINS WITH A CONVERSATION
-    </div>
-
-    <h2>Let Us Support Your Healthcare Journey</h2>
-
-    <p>
-        Every individual has unique healthcare needs.
-        Reach out to our team to discuss your requirements
-        and explore suitable care options for you
-        and your loved ones.
-    </p>
-
-    <p>
-        We believe that compassionate communication,
-        professional support and personalized attention
-        are essential to a meaningful healthcare experience.
-    </p>
-
-    <div class="contact-actions">
-
-        <a class="button" href="request-care.html">
-
-            Request Care
-
-        </a>
-
-        <a class="button outline" href="services.html">
-
-            Explore Our Services
-
-        </a>
-
-    </div>
-
-    <div class="contact-motto">
-
-        Compassion &bull; Trust &bull; Care
+        </article>
 
     </div>
 
@@ -1351,17 +1237,15 @@
 
         <div>
 
-            <h3>Important Medical Information</h3>
+            <h3>Medical Emergency Notice</h3>
 
             <p>
-                Our contact channels are intended for
-                non-emergency healthcare enquiries.
-                They are not an emergency response service.
-                For immediate medical assistance,
-                contact emergency services at
+                Our contact channels are for non-emergency
+                healthcare enquiries and are not an emergency
+                response service. For immediate medical
+                assistance in India, call
                 <a href="tel:112">112</a>
-                in India or visit the nearest
-                emergency department.
+                or visit the nearest emergency department.
             </p>
 
         </div>
@@ -1372,7 +1256,7 @@
 
 </main>
 
-<!-- PROFESSIONAL FOOTER -->
+<!-- FOOTER -->
 
 <footer>
 
@@ -1390,12 +1274,9 @@
 
                 <h3>Maxelaura Healthcare</h3>
 
-                <p>Supportive Home Care</p>
+                <p>Supportive Home Health Care</p>
 
-                <p>
-                    Home healthcare with compassion,
-                    dignity and respect.
-                </p>
+                <p>Compassion. Dignity. Respect.</p>
 
             </div>
 
@@ -1415,6 +1296,10 @@
 
                 <a href="careers.html">Careers</a>
 
+                <a href="privacy.html">Privacy Policy</a>
+
+                <a href="terms.html">Terms and Conditions</a>
+
             </div>
 
             <div>
@@ -1427,27 +1312,19 @@
                 </p>
 
                 <a href="tel:+918147461116">
-
                     +91 81474 61116
-
                 </a>
 
                 <a href="mailto:contact.elarahealthcarellp@gmail.com">
-
                     contact.elarahealthcarellp@gmail.com
-
                 </a>
 
                 <a href="https://www.elarahealthcarellp.com">
-
                     www.elarahealthcarellp.com
-
                 </a>
 
                 <a href="contact.html">
-
                     Contact &amp; Office Details
-
                 </a>
 
             </div>
@@ -1457,10 +1334,8 @@
         <div class="site-footer-bottom">
 
             <small>
-
                 &copy; 2026 Maxelaura Healthcare.
                 All rights reserved.
-
             </small>
 
         </div>
@@ -1469,7 +1344,7 @@
 
 </footer>
 
-<!-- SINGLE FLOATING WHATSAPP BUTTON -->
+<!-- FLOATING WHATSAPP -->
 
 <a class="floating-whatsapp"
    href="https://wa.me/message/RUPXGM5BZYWVI1"
@@ -1482,19 +1357,20 @@
          fill="currentColor"
          aria-hidden="true">
 
-        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.372-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479s1.065 2.876 1.213 3.074c.149.199 2.095 3.2 5.076 4.487.709.306 1.262.489 1.693.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12.004 21.8h-.004a9.87 9.87 0 01-5.031-1.377l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.25c.001-5.45 4.436-9.883 9.887-9.883a9.82 9.82 0 016.988 2.9 9.825 9.825 0 012.894 6.99c-.002 5.45-4.437 9.884-9.885 9.884zM20.42 3.58A11.82 11.82 0 0012.005.1C5.45.1.116 5.433.113 11.99c0 2.096.547 4.142 1.588 5.945L.014 24l6.304-1.654a11.89 11.89 0 005.682 1.447h.005c6.554 0 11.89-5.334 11.893-11.891a11.82 11.82 0 00-3.478-8.322z"/>
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.149-1.255-.463-2.39-1.467-.883-.788-1.48-1.761-1.653-2.059-.173-.298-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.199-.298.297-.497.099-.199.05-.372-.025-.521-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.372-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479s1.065 2.876 1.213 3.074c.149.199 2.095 3.2 5.076 4.487.709.306 1.262.489 1.693.625.712.227 1.36.195 1.871.118.571-.085 1.871-.765 2.136-1.503.265-.738.265-1.37.186-1.503-.079-.133-.289-.212-.606-.37zM12.004 21.8h-.004a9.87 9.87 0 01-5.031-1.377l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.25c.001-5.45 4.436-9.883 9.887-9.883a9.82 9.82 0 016.988 2.9 9.825 9.825 0 012.894 6.99c-.002 5.45-4.437 9.884-9.885 9.884zM20.42 3.58A11.82 11.82 0 0012.005.1C5.45.1.116 5.433.113 11.99c0 2.096.547 4.142 1.588 5.945L.014 24l6.304-1.654a11.89 11.89 0 005.682 1.447h.005c6.554 0 11.893-5.334 11.893-11.891a11.82 11.82 0 00-3.478-8.322z"/>
 
     </svg>
 
 </a>
 
-<!-- MOBILE NAVIGATION SCRIPT -->
+<!-- MOBILE NAVIGATION -->
 
 <script>
 
 (function () {
 
-    const nav = document.querySelector('.nav');
+    const nav =
+        document.querySelector('.nav');
 
     const menuToggle =
         document.querySelector('.site-menu-toggle');
@@ -1553,7 +1429,7 @@
     });
 
     const desktopScreen =
-        window.matchMedia('(min-width: 951px)');
+        window.matchMedia('(min-width:951px)');
 
     if (desktopScreen.addEventListener) {
 
