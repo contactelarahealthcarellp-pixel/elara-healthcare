@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -17,7 +16,9 @@
   --border: #E5DFEB;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
@@ -46,7 +47,9 @@ header h1 {
   margin: 8px 0 0;
 }
 
-header p { margin: 0; }
+header p {
+  margin: 0;
+}
 
 main {
   max-width: 720px;
@@ -72,7 +75,11 @@ h2 {
   text-align: center;
   padding: 25px;
   border-radius: 20px;
-  background: linear-gradient(135deg, var(--lavender), var(--mint));
+  background: linear-gradient(
+    135deg,
+    var(--lavender),
+    var(--mint)
+  );
   margin-bottom: 22px;
 }
 
@@ -84,6 +91,7 @@ button {
   border: none;
   width: 100%;
   font-weight: 600;
+  transition: opacity .2s, background .2s;
 }
 
 button:disabled {
@@ -101,9 +109,15 @@ button:disabled {
   color: #333;
 }
 
-.google img { width: 20px; }
+.google:hover {
+  background: #F8F8F8;
+}
 
-.guest {
+.google img {
+  width: 20px;
+}
+
+.secondary {
   background: var(--lavender);
   color: var(--purple);
   margin-top: 12px;
@@ -115,13 +129,19 @@ button:disabled {
   margin-top: 18px;
 }
 
+.submit:hover {
+  background: #39695D;
+}
+
 label {
   display: block;
   font-weight: 600;
   margin: 18px 0 6px;
 }
 
-input, select, textarea {
+input,
+select,
+textarea {
   width: 100%;
   border: 1px solid var(--border);
   padding: 13px;
@@ -131,9 +151,16 @@ input, select, textarea {
   background: #fff;
 }
 
-input:focus, textarea:focus, select:focus {
+input:focus,
+textarea:focus,
+select:focus {
   outline: 2px solid var(--purple);
   outline-offset: 2px;
+}
+
+input[readonly] {
+  background: #F5F3F7;
+  color: #6D6875;
 }
 
 textarea {
@@ -180,9 +207,21 @@ textarea {
   font-size: 14px;
 }
 
+.moderation-notice {
+  background: var(--lavender);
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 13px;
+  margin-top: 18px;
+}
+
 .small {
   font-size: 13px;
   color: #6D6875;
+}
+
+.center {
+  text-align: center;
 }
 
 #message {
@@ -191,10 +230,17 @@ textarea {
   overflow-wrap: anywhere;
 }
 
-.error { color: #B42318; }
-.success { color: #38765B; }
+.error {
+  color: #B42318;
+}
 
-a { color: var(--purple); }
+.success {
+  color: #38765B;
+}
+
+a {
+  color: var(--purple);
+}
 
 footer {
   text-align: center;
@@ -203,8 +249,43 @@ footer {
   font-size: 13px;
 }
 
+footer p {
+  margin: 7px 0;
+}
+
+.thank-you-icon {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background: var(--mint);
+  color: var(--teal);
+  font-size: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
 [hidden] {
   display: none !important;
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 20px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+
+  .stars {
+    gap: 5px;
+  }
+
+  .stars button {
+    font-size: 34px;
+  }
 }
 </style>
 </head>
@@ -212,165 +293,357 @@ footer {
 <body>
 
 <header>
-  <img src="Supportive%20Home%20Care%20Emblem.png"
-       alt="Maxelaura Healthcare logo">
+  <a href="index.html">
+    <img
+      src="Supportive%20Home%20Care%20Emblem.png"
+      alt="Maxelaura Healthcare logo"
+    >
+  </a>
+
   <h1>Maxelaura Healthcare</h1>
   <p>Supportive Home Health Care</p>
 </header>
 
 <main>
 
-<div class="intro">
-  <h2>Share Your Experience</h2>
-  <p>Your feedback helps us improve our services
-     and provide compassionate, dependable care.</p>
-</div>
+  <div class="intro">
+    <h2>Share Your Experience</h2>
 
-<div class="card" id="loginCard">
-  <h2>Welcome</h2>
-  <p>Choose how you would like to share your review.</p>
+    <p>
+      Your feedback helps us improve our services
+      and provide compassionate, dependable care.
+    </p>
+  </div>
 
-  <button class="google" id="googleButton">
-    <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg"
-         alt="">
-    Continue with Google
-  </button>
+  <div class="card" id="loginCard">
 
-  <button class="guest" id="guestButton">
-    Continue as Guest
-  </button>
+    <h2 class="center">Welcome</h2>
 
-  <p class="small">
-    Your Google email will be available only to
-    authorized administrators and will not be
-    displayed publicly.
-  </p>
-</div>
-
-<div class="card" id="reviewCard" hidden>
-
-  <div class="notice" id="accountStatus"></div>
-
-  <button class="guest" id="switchButton">
-    Change submission method
-  </button>
-
-  <form id="reviewForm">
-
-    <label for="displayName">Display name</label>
-    <input id="displayName" required
-           minlength="2" maxlength="80"
-           autocomplete="name">
-
-    <div id="emailGroup" hidden>
-      <label for="email">Email — private</label>
-      <input id="email" type="email" readonly>
-    </div>
-
-    <label for="service">Service received</label>
-    <select id="service" required>
-      <option value="">Select a service</option>
-      <option>Nursing Care at Home</option>
-      <option>Elder Care</option>
-      <option>Doctor Home Visits</option>
-      <option>Physiotherapy at Home</option>
-      <option>Critical Care Nursing at Home</option>
-      <option>Baby &amp; Mother Care</option>
-      <option>Facilitation &amp; Rehabilitation</option>
-      <option>Medical Equipment Support</option>
-      <option>ICU Home Setup</option>
-      <option>Palliative Care</option>
-      <option>Equipment Rental</option>
-      <option>Compassionate Care</option>
-      <option>Other</option>
-    </select>
-
-    <label for="location">Location</label>
-    <input id="location" value="Bengaluru"
-           maxlength="80">
-
-    <label>Your overall rating</label>
-
-    <div class="stars" id="stars"
-         role="group" aria-label="Overall rating">
-      <button type="button" data-rating="1" aria-label="1 star" aria-pressed="false">★</button>
-      <button type="button" data-rating="2" aria-label="2 stars" aria-pressed="false">★</button>
-      <button type="button" data-rating="3" aria-label="3 stars" aria-pressed="false">★</button>
-      <button type="button" data-rating="4" aria-label="4 stars" aria-pressed="false">★</button>
-      <button type="button" data-rating="5" aria-label="5 stars" aria-pressed="false">★</button>
-    </div>
-
-    <p id="ratingText" class="small"
-       style="text-align:center">
-      Select your rating
+    <p class="center">
+      Please sign in with your Google account
+      to share your experience with Maxelaura Healthcare.
     </p>
 
-    <label for="reviewText">Your experience</label>
-    <textarea id="reviewText"
-              minlength="10"
-              maxlength="1500"
-              required
-              placeholder="Tell us about your experience..."></textarea>
-
-    <p class="small">
-      Please do not include medical records,
-      diagnoses, patient identifiers or other
-      confidential information.
-    </p>
-
-    <label class="consent">
-      <input type="checkbox" id="consent" required>
-      <span>
-        I confirm that this review reflects my genuine
-        experience. I consent to the publication of my
-        display name, location, service, rating and
-        review following moderation. If I use Google,
-        I consent to private processing of my email
-        for authentication and customer verification.
-        I have read the
-        <a href="privacy.html" target="_blank"
-           rel="noopener noreferrer">Privacy Policy</a>.
-      </span>
-    </label>
-
-    <button class="submit" id="submitButton"
-            type="submit">
-      Submit My Review
+    <button
+      class="google"
+      id="googleButton"
+      type="button"
+      disabled
+    >
+      <img
+        src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg"
+        alt=""
+      >
+      Continue with Google
     </button>
 
-  </form>
-</div>
+    <p class="small center">
+      Google sign-in is required to submit a review.
+      Your email address remains private and is
+      accessible only to authorized administrators.
+    </p>
 
-<div id="message" role="status"
-     aria-live="polite"></div>
+    <div class="moderation-notice">
+      All reviews are subject to administrator
+      moderation before publication on our website.
+    </div>
 
-<div class="card" id="thankYou" hidden>
-  <h2>Thank you for your feedback!</h2>
-  <p>Your review has been received and is awaiting
-     moderation before publication.</p>
-  <a href="index.html#testimonials">
-    Return to our website
-  </a>
-</div>
+    <p class="small center">
+      By continuing, you acknowledge our
+      <a
+        href="privacy.html"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Privacy Policy
+      </a>.
+    </p>
 
-<p style="text-align:center">
-  <a href="index.html">Return to Home</a>
-</p>
+  </div>
+
+  <div class="card" id="reviewCard" hidden>
+
+    <div class="notice" id="accountStatus"></div>
+
+    <button
+      class="secondary"
+      id="switchButton"
+      type="button"
+    >
+      Sign out / Change Google account
+    </button>
+
+    <form id="reviewForm">
+
+      <label for="displayName">
+        Display name
+      </label>
+
+      <input
+        id="displayName"
+        required
+        minlength="2"
+        maxlength="80"
+        autocomplete="name"
+      >
+
+      <label for="email">
+        Email address — Private
+      </label>
+
+      <input
+        id="email"
+        type="email"
+        readonly
+      >
+
+      <p class="small">
+        Your email address will not be displayed
+        on our public website.
+      </p>
+
+      <label for="service">
+        Service received
+      </label>
+
+      <select id="service" required>
+
+        <option value="">
+          Select a service
+        </option>
+
+        <option>Nursing Care at Home</option>
+        <option>Elder Care</option>
+        <option>Doctor Home Visits</option>
+        <option>Physiotherapy at Home</option>
+        <option>Critical Care Nursing at Home</option>
+        <option>Baby &amp; Mother Care</option>
+        <option>Facilitation &amp; Rehabilitation</option>
+        <option>Medical Equipment Support</option>
+        <option>ICU Home Setup</option>
+        <option>Palliative Care</option>
+        <option>Equipment Rental</option>
+        <option>Compassionate Care</option>
+        <option>Other</option>
+
+      </select>
+
+      <label for="location">
+        Location
+      </label>
+
+      <input
+        id="location"
+        value="Bengaluru"
+        maxlength="80"
+      >
+
+      <label>
+        Your overall rating
+      </label>
+
+      <div
+        class="stars"
+        id="stars"
+        role="group"
+        aria-label="Overall rating"
+      >
+
+        <button
+          type="button"
+          data-rating="1"
+          aria-label="1 star"
+          aria-pressed="false"
+        >★</button>
+
+        <button
+          type="button"
+          data-rating="2"
+          aria-label="2 stars"
+          aria-pressed="false"
+        >★</button>
+
+        <button
+          type="button"
+          data-rating="3"
+          aria-label="3 stars"
+          aria-pressed="false"
+        >★</button>
+
+        <button
+          type="button"
+          data-rating="4"
+          aria-label="4 stars"
+          aria-pressed="false"
+        >★</button>
+
+        <button
+          type="button"
+          data-rating="5"
+          aria-label="5 stars"
+          aria-pressed="false"
+        >★</button>
+
+      </div>
+
+      <p id="ratingText" class="small center">
+        Select your rating
+      </p>
+
+      <label for="reviewText">
+        Your experience
+      </label>
+
+      <textarea
+        id="reviewText"
+        minlength="10"
+        maxlength="1500"
+        required
+        placeholder="Tell us about your experience with Maxelaura Healthcare..."
+      ></textarea>
+
+      <p class="small" id="characterCount">
+        0 / 1500 characters
+      </p>
+
+      <p class="small">
+        Please do not include medical records,
+        diagnoses, patient identifiers or other
+        confidential personal information.
+      </p>
+
+      <div class="moderation-notice">
+        <strong>Review approval process</strong>
+
+        <p>
+          Your review will be submitted to our
+          administration team for moderation.
+          It will not appear publicly until approved.
+        </p>
+
+        <p>
+          Customer verification may be completed
+          using our service records. Google sign-in
+          alone does not establish customer status.
+        </p>
+      </div>
+
+      <label class="consent">
+
+        <input
+          type="checkbox"
+          id="consent"
+          required
+        >
+
+        <span>
+          I confirm that this review reflects my
+          genuine experience. I consent to the
+          publication of my display name, location,
+          service, rating and review following
+          administrator approval.
+
+          I consent to the private processing of
+          my Google account email for authentication,
+          review moderation and customer verification.
+
+          I have read the
+
+          <a
+            href="privacy.html"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Privacy Policy
+          </a>.
+        </span>
+
+      </label>
+
+      <button
+        class="submit"
+        id="submitButton"
+        type="submit"
+      >
+        Submit My Review
+      </button>
+
+    </form>
+
+  </div>
+
+  <div
+    id="message"
+    role="status"
+    aria-live="polite"
+  ></div>
+
+  <div class="card center" id="thankYou" hidden>
+
+    <div class="thank-you-icon">
+      ✓
+    </div>
+
+    <h2>Thank you for your feedback!</h2>
+
+    <p>
+      Your review has been successfully submitted
+      to the Maxelaura Healthcare administration team.
+    </p>
+
+    <div class="notice">
+      <strong>Status: Pending Approval</strong>
+
+      <p>
+        Your review will become publicly visible
+        only after administrator approval.
+      </p>
+    </div>
+
+    <p>
+      We appreciate your time and valuable feedback.
+    </p>
+
+    <a href="index.html#testimonials">
+      Return to our website
+    </a>
+
+  </div>
+
+  <p class="center">
+    <a href="index.html">
+      Return to Home
+    </a>
+  </p>
 
 </main>
 
 <footer>
+
   <strong>Maxelaura Healthcare LLP</strong>
+
   <p>Supportive Home Health Care</p>
+
   <p>Indiranagar, Bengaluru, Karnataka, India</p>
+
   <p>
     <a href="mailto:maxelaura.healthcare@gmail.com">
       maxelaura.healthcare@gmail.com
     </a>
   </p>
-  <p><a href="privacy.html">Privacy Policy</a></p>
-  <p>© <span id="year"></span>
-     Maxelaura Healthcare LLP. All rights reserved.</p>
+
+  <p>
+    <a href="privacy.html">Privacy Policy</a>
+    |
+    <a href="terms.html">Terms &amp; Conditions</a>
+  </p>
+
+  <p>
+    © <span id="year"></span>
+    Maxelaura Healthcare LLP.
+    All rights reserved.
+  </p>
+
 </footer>
 
 <script type="module">
@@ -395,7 +668,7 @@ const db = createClient(
 const $ = id => document.getElementById(id);
 
 let rating = 0;
-let useGoogle = false;
+let currentUser = null;
 let submitting = false;
 
 $('year').textContent = new Date().getFullYear();
@@ -405,179 +678,448 @@ function message(text, error = false) {
   $('message').className = error ? 'error' : 'success';
 }
 
-function showReview(user = null) {
-  useGoogle = Boolean(user);
+function isGoogleUser(user) {
+  return Boolean(
+    user &&
+    user.email &&
+    user.identities?.some(
+      identity => identity.provider === 'google'
+    )
+  );
+}
+
+function resetForm() {
+
+  $('reviewForm').reset();
+
+  $('displayName').value = '';
+  $('email').value = '';
+  $('location').value = 'Bengaluru';
+
+  rating = 0;
+
+  document.querySelectorAll('[data-rating]')
+    .forEach(star => {
+      star.classList.remove('active');
+      star.setAttribute('aria-pressed', 'false');
+    });
+
+  $('ratingText').textContent = 'Select your rating';
+
+  $('characterCount').textContent =
+    '0 / 1500 characters';
+}
+
+function showLogin() {
+
+  currentUser = null;
+
+  resetForm();
+
+  $('reviewCard').hidden = true;
+  $('thankYou').hidden = true;
+  $('loginCard').hidden = false;
+  $('googleButton').disabled = false;
+}
+
+function showReview(user) {
+
+  if (!isGoogleUser(user)) {
+
+    showLogin();
+
+    message(
+      'Please sign in with your Google account.',
+      true
+    );
+
+    return;
+  }
+
+  currentUser = user;
+
+  resetForm();
 
   $('loginCard').hidden = true;
+  $('thankYou').hidden = true;
   $('reviewCard').hidden = false;
-  $('emailGroup').hidden = !user;
 
-  $('accountStatus').textContent = user
-    ? 'Signed in with Google. Your email remains private.'
-    : 'You are submitting as a guest.';
+  $('accountStatus').textContent =
+    'Signed in with Google. Your email remains private.';
 
-  $('email').value = user?.email || '';
+  $('email').value = user.email;
 
   $('displayName').value =
-    user?.user_metadata?.full_name ||
-    user?.user_metadata?.name || '';
+    user.user_metadata?.full_name ||
+    user.user_metadata?.name ||
+    '';
 
   message('');
 }
 
 $('googleButton').onclick = async () => {
+
   $('googleButton').disabled = true;
 
+  message('');
+
   try {
+
+    const allowedOrigins = [
+      'https://www.elarahealthcarellp.com',
+      'https://elarahealthcarellp.com'
+    ];
+
+    if (!allowedOrigins.includes(window.location.origin)) {
+      throw new Error(
+        'Please open the official Maxelaura Healthcare website.'
+      );
+    }
+
     const { error } = await db.auth.signInWithOAuth({
+
       provider: 'google',
+
       options: {
+
         redirectTo:
-          'https://www.elarahealthcarellp.com/review.html',
+          window.location.origin + '/review.html',
+
         queryParams: {
           prompt: 'select_account'
         }
+
       }
+
     });
 
-    if (error) throw error;
+    if (error) {
+      throw error;
+    }
 
   } catch (error) {
-    message(error.message, true);
+
+    message(
+      error.message || 'Unable to sign in with Google.',
+      true
+    );
+
     $('googleButton').disabled = false;
   }
+
 };
 
-$('guestButton').onclick = () => showReview();
-
 $('switchButton').onclick = async () => {
-  if (submitting) return;
 
-  if (useGoogle) {
+  if (submitting) {
+    return;
+  }
+
+  $('switchButton').disabled = true;
+
+  try {
+
     const { error } = await db.auth.signOut({
       scope: 'local'
     });
 
     if (error) {
-      message(error.message, true);
-      return;
+      throw error;
     }
+
+    showLogin();
+
+    message('You have been signed out.');
+
+  } catch (error) {
+
+    message(
+      error.message || 'Unable to sign out.',
+      true
+    );
+
+  } finally {
+
+    $('switchButton').disabled = false;
+
   }
 
-  useGoogle = false;
-  $('email').value = '';
-  $('displayName').value = '';
-  $('reviewCard').hidden = true;
-  $('loginCard').hidden = false;
-  $('googleButton').disabled = false;
-  message('');
 };
 
-document.querySelectorAll('[data-rating]').forEach(button => {
-  button.onclick = () => {
-    rating = Number(button.dataset.rating);
+document.querySelectorAll('[data-rating]')
+  .forEach(button => {
 
-    document.querySelectorAll('[data-rating]').forEach(star => {
-      const value = Number(star.dataset.rating);
-      star.classList.toggle('active', value <= rating);
-      star.setAttribute('aria-pressed', String(value === rating));
-    });
+    button.onclick = () => {
 
-    const labels = [
-      '', 'Very dissatisfied', 'Dissatisfied',
-      'Average', 'Satisfied', 'Very satisfied'
-    ];
+      if (submitting) {
+        return;
+      }
 
-    $('ratingText').textContent =
-      rating + ' / 5 — ' + labels[rating];
-  };
+      rating = Number(button.dataset.rating);
+
+      document.querySelectorAll('[data-rating]')
+        .forEach(star => {
+
+          const value = Number(star.dataset.rating);
+
+          star.classList.toggle(
+            'active',
+            value <= rating
+          );
+
+          star.setAttribute(
+            'aria-pressed',
+            String(value === rating)
+          );
+
+        });
+
+      const labels = [
+        '',
+        'Very dissatisfied',
+        'Dissatisfied',
+        'Average',
+        'Satisfied',
+        'Very satisfied'
+      ];
+
+      $('ratingText').textContent =
+        rating + ' / 5 — ' + labels[rating];
+
+    };
+
+  });
+
+$('reviewText').addEventListener('input', () => {
+
+  $('characterCount').textContent =
+    $('reviewText').value.length +
+    ' / 1500 characters';
+
 });
 
 $('reviewForm').onsubmit = async event => {
+
   event.preventDefault();
 
-  if (submitting) return;
+  if (submitting) {
+    return;
+  }
 
-  if (!rating) {
+  if (!isGoogleUser(currentUser)) {
+
+    message(
+      'Google sign-in is required to submit a review.',
+      true
+    );
+
+    return;
+  }
+
+  if (!rating || rating < 1 || rating > 5) {
+
     message('Please select a star rating.', true);
+
+    return;
+  }
+
+  if (!$('consent').checked) {
+
+    message(
+      'Please accept the review publication consent.',
+      true
+    );
+
     return;
   }
 
   submitting = true;
+
   $('submitButton').disabled = true;
   $('switchButton').disabled = true;
+
   $('submitButton').textContent = 'Submitting...';
 
   message('');
 
   try {
+
+    const {
+      data: userData,
+      error: userError
+    } = await db.auth.getUser();
+
+    if (userError || !isGoogleUser(userData?.user)) {
+
+      throw new Error(
+        'Your session has expired. Please sign in again.'
+      );
+
+    }
+
+    if (userData.user.id !== currentUser.id) {
+
+      throw new Error(
+        'Your account has changed. Please sign in again.'
+      );
+
+    }
+
     const { data, error } = await db.rpc(
+
       'maxelaura_submit_testimonial',
+
       {
-        p_display_name: $('displayName').value.trim(),
-        p_service: $('service').value,
-        p_location: $('location').value.trim(),
-        p_rating: rating,
-        p_review_text: $('reviewText').value.trim(),
-        p_publication_consent: $('consent').checked,
-        p_use_google: useGoogle
+
+        p_display_name:
+          $('displayName').value.trim(),
+
+        p_service:
+          $('service').value,
+
+        p_location:
+          $('location').value.trim(),
+
+        p_rating:
+          rating,
+
+        p_review_text:
+          $('reviewText').value.trim(),
+
+        p_publication_consent:
+          $('consent').checked,
+
+        p_use_google:
+          true
+
       }
+
     );
 
-    if (error) throw error;
-    if (!data) throw new Error('Submission could not be confirmed.');
+    if (error) {
+      throw error;
+    }
+
+    if (!data) {
+
+      throw new Error(
+        'Submission could not be confirmed.'
+      );
+
+    }
+
+    resetForm();
 
     $('reviewCard').hidden = true;
     $('loginCard').hidden = true;
     $('thankYou').hidden = false;
 
-    if (useGoogle) {
-      const { error: signOutError } =
-        await db.auth.signOut({ scope: 'local' });
+    currentUser = null;
 
-      if (signOutError) {
-        message('Review saved. Close this tab if using a shared device.');
-      }
+    const { error: signOutError } =
+      await db.auth.signOut({
+        scope: 'local'
+      });
+
+    if (signOutError) {
+
+      message(
+        'Your review was saved. Please close this tab if using a shared device.'
+      );
+
     }
 
+    $('thankYou').scrollIntoView({
+      behavior: 'smooth',
+      block: 'center'
+    });
+
   } catch (error) {
-    message(error.message || 'Unable to submit review.', true);
+
+    message(
+      error.message || 'Unable to submit your review.',
+      true
+    );
 
   } finally {
+
     submitting = false;
+
     $('submitButton').disabled = false;
     $('switchButton').disabled = false;
-    $('submitButton').textContent = 'Submit My Review';
+
+    $('submitButton').textContent =
+      'Submit My Review';
+
   }
+
 };
 
 async function initialize() {
-  const { data, error } = await db.auth.getSession();
 
-  if (error) {
-    message(error.message, true);
-    return;
-  }
+  const params = new URLSearchParams(
+    window.location.search
+  );
 
-  const user = data.session?.user;
-
-  if (user?.identities?.some(i => i.provider === 'google')) {
-    showReview(user);
-  }
-
-  const params = new URLSearchParams(window.location.search);
-  const hash = new URLSearchParams(window.location.hash.slice(1));
+  const hash = new URLSearchParams(
+    window.location.hash.slice(1)
+  );
 
   const oauthError =
     params.get('error_description') ||
     hash.get('error_description');
 
   if (oauthError) {
+
+    showLogin();
+
     message(oauthError, true);
+
+    return;
   }
+
+  const { data, error } = await db.auth.getSession();
+
+  if (error) {
+
+    showLogin();
+
+    message(error.message, true);
+
+    return;
+  }
+
+  if (data.session) {
+
+    const {
+      data: userData,
+      error: userError
+    } = await db.auth.getUser();
+
+    if (!userError && isGoogleUser(userData?.user)) {
+
+      showReview(userData.user);
+
+      return;
+
+    }
+
+  }
+
+  showLogin();
+
 }
 
-initialize().catch(error => message(error.message, true));
+initialize().catch(error => {
+
+  showLogin();
+
+  message(
+    error.message || 'Unable to initialize Google sign-in.',
+    true
+  );
+
+});
 
 </script>
 
