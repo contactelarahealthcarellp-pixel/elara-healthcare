@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -207,14 +208,6 @@ textarea {
   font-size: 14px;
 }
 
-.moderation-notice {
-  background: var(--lavender);
-  border-radius: 10px;
-  padding: 14px;
-  font-size: 13px;
-  margin-top: 18px;
-}
-
 .small {
   font-size: 13px;
   color: #6D6875;
@@ -253,17 +246,58 @@ footer p {
   margin: 7px 0;
 }
 
+/* THANK YOU SCREEN */
+
 .thank-you-icon {
-  width: 65px;
-  height: 65px;
+  width: 72px;
+  height: 72px;
   border-radius: 50%;
   background: var(--mint);
   color: var(--teal);
-  font-size: 35px;
+  font-size: 38px;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: 0 auto 20px;
+  margin: 0 auto 22px;
+}
+
+#thankYou {
+  padding: 36px 28px;
+}
+
+#thankYou h2 {
+  font-size: 26px;
+  margin-bottom: 18px;
+}
+
+#thankYou p {
+  max-width: 500px;
+  margin: 0 auto 18px;
+}
+
+.home-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--mint);
+  color: #285C4D;
+  border: 1px solid #C6E3D8;
+  border-radius: 11px;
+  padding: 14px 28px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 12px;
+  transition: background .2s;
+}
+
+.home-button:hover {
+  background: #C6E3D8;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 4px;
 }
 
 [hidden] {
@@ -285,6 +319,18 @@ footer p {
 
   .stars button {
     font-size: 34px;
+  }
+
+  #thankYou {
+    padding: 28px 20px;
+  }
+
+  #thankYou h2 {
+    font-size: 23px;
+  }
+
+  .home-button {
+    width: 100%;
   }
 }
 </style>
@@ -315,6 +361,8 @@ footer p {
     </p>
   </div>
 
+  <!-- GOOGLE SIGN-IN -->
+
   <div class="card" id="loginCard">
 
     <h2 class="center">Welcome</h2>
@@ -342,6 +390,7 @@ footer p {
       Your email address remains private and is
       accessible only to authorized administrators.
     </p>
+
     <p class="small center">
       By continuing, you acknowledge our
       <a
@@ -354,6 +403,8 @@ footer p {
     </p>
 
   </div>
+
+  <!-- CUSTOMER REVIEW FORM -->
 
   <div class="card" id="reviewCard" hidden>
 
@@ -506,21 +557,7 @@ footer p {
         confidential personal information.
       </p>
 
-      <div class="moderation-notice">
-        <strong>Review approval process</strong>
-
-        <p>
-          Your review will be submitted to our
-          administration team for moderation.
-          It will not appear publicly until approved.
-        </p>
-
-        <p>
-          Customer verification may be completed
-          using our service records. Google sign-in
-          alone does not establish customer status.
-        </p>
-      </div>
+      <!-- PUBLICATION CONSENT -->
 
       <label class="consent">
 
@@ -532,10 +569,12 @@ footer p {
 
         <span>
           I confirm that this review reflects my
-          genuine experience. I consent to the
-          publication of my display name, location,
-          service, rating and review following
-          administrator approval.
+          genuine experience.
+
+          I consent to the publication of my display
+          name, location, service, rating and review
+          on the Maxelaura Healthcare website,
+          subject to our review moderation guidelines.
 
           I consent to the private processing of
           my Google account email for authentication,
@@ -549,6 +588,16 @@ footer p {
             rel="noopener noreferrer"
           >
             Privacy Policy
+          </a>
+
+          and
+
+          <a
+            href="terms.html"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Terms &amp; Conditions
           </a>.
         </span>
 
@@ -566,51 +615,56 @@ footer p {
 
   </div>
 
+  <!-- STATUS MESSAGE -->
+
   <div
     id="message"
     role="status"
     aria-live="polite"
   ></div>
 
-  <div class="card center" id="thankYou" hidden>
+  <!-- CUSTOMER THANK YOU SCREEN -->
 
-    <div class="thank-you-icon">
+  <div
+    class="card center"
+    id="thankYou"
+    role="status"
+    aria-live="polite"
+    hidden
+  >
+
+    <div class="thank-you-icon" aria-hidden="true">
       ✓
     </div>
 
-    <h2>Thank you for your feedback!</h2>
+    <h2>Thank You for Your Feedback!</h2>
 
     <p>
-      Your review has been successfully submitted
-      to the Maxelaura Healthcare administration team.
+      Your review has been successfully submitted.
     </p>
-
-    <div class="notice">
-      <strong>Status: Pending Approval</strong>
-
-      <p>
-        Your review will become publicly visible
-        only after administrator approval.
-      </p>
-    </div>
 
     <p>
       We appreciate your time and valuable feedback.
+      Your experience helps us improve our services
+      and continue providing compassionate,
+      dependable home health care.
     </p>
 
-    <a href="index.html#testimonials">
-      Return to our website
+    <a class="home-button" href="index.html">
+      Return to Homepage
     </a>
 
   </div>
 
-  <p class="center">
+  <p class="center" id="returnHome">
     <a href="index.html">
       Return to Home
     </a>
   </p>
 
 </main>
+
+<!-- FOOTER -->
 
 <footer>
 
@@ -639,6 +693,8 @@ footer p {
   </p>
 
 </footer>
+
+<!-- SUPABASE AND GOOGLE AUTHENTICATION -->
 
 <script type="module">
 
@@ -672,6 +728,8 @@ function message(text, error = false) {
   $('message').className = error ? 'error' : 'success';
 }
 
+/* GOOGLE ACCOUNT VALIDATION */
+
 function isGoogleUser(user) {
   return Boolean(
     user &&
@@ -681,6 +739,8 @@ function isGoogleUser(user) {
     )
   );
 }
+
+/* RESET REVIEW FORM */
 
 function resetForm() {
 
@@ -704,6 +764,8 @@ function resetForm() {
     '0 / 1500 characters';
 }
 
+/* DISPLAY LOGIN */
+
 function showLogin() {
 
   currentUser = null;
@@ -713,8 +775,11 @@ function showLogin() {
   $('reviewCard').hidden = true;
   $('thankYou').hidden = true;
   $('loginCard').hidden = false;
+  $('returnHome').hidden = false;
   $('googleButton').disabled = false;
 }
+
+/* DISPLAY AUTHENTICATED REVIEW FORM */
 
 function showReview(user) {
 
@@ -737,6 +802,7 @@ function showReview(user) {
   $('loginCard').hidden = true;
   $('thankYou').hidden = true;
   $('reviewCard').hidden = false;
+  $('returnHome').hidden = false;
 
   $('accountStatus').textContent =
     'Signed in with Google. Your email remains private.';
@@ -750,6 +816,8 @@ function showReview(user) {
 
   message('');
 }
+
+/* GOOGLE SIGN-IN */
 
 $('googleButton').onclick = async () => {
 
@@ -803,6 +871,8 @@ $('googleButton').onclick = async () => {
 
 };
 
+/* SIGN OUT OR CHANGE GOOGLE ACCOUNT */
+
 $('switchButton').onclick = async () => {
 
   if (submitting) {
@@ -839,6 +909,8 @@ $('switchButton').onclick = async () => {
   }
 
 };
+
+/* STAR RATING */
 
 document.querySelectorAll('[data-rating]')
   .forEach(button => {
@@ -884,6 +956,8 @@ document.querySelectorAll('[data-rating]')
 
   });
 
+/* CHARACTER COUNTER */
+
 $('reviewText').addEventListener('input', () => {
 
   $('characterCount').textContent =
@@ -891,6 +965,8 @@ $('reviewText').addEventListener('input', () => {
     ' / 1500 characters';
 
 });
+
+/* SECURE REVIEW SUBMISSION */
 
 $('reviewForm').onsubmit = async event => {
 
@@ -1002,20 +1078,31 @@ $('reviewForm').onsubmit = async event => {
 
     }
 
+    /* DISPLAY SUCCESS ONLY AFTER DATABASE CONFIRMATION */
+
     resetForm();
 
     $('reviewCard').hidden = true;
     $('loginCard').hidden = true;
     $('thankYou').hidden = false;
+    $('returnHome').hidden = true;
 
     currentUser = null;
 
-    const { error: signOutError } =
-      await db.auth.signOut({
-        scope: 'local'
-      });
+    /* END THE LOCAL CUSTOMER SESSION */
 
-    if (signOutError) {
+    try {
+
+      const { error: signOutError } =
+        await db.auth.signOut({
+          scope: 'local'
+        });
+
+      if (signOutError) {
+        throw signOutError;
+      }
+
+    } catch (signOutError) {
 
       message(
         'Your review was saved. Please close this tab if using a shared device.'
@@ -1048,6 +1135,8 @@ $('reviewForm').onsubmit = async event => {
   }
 
 };
+
+/* INITIALIZE GOOGLE AUTHENTICATION */
 
 async function initialize() {
 
