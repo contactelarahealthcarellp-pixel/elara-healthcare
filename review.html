@@ -1,0 +1,585 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Share Your Experience | Maxelaura Healthcare</title>
+
+<style>
+:root {
+  --purple: #74618C;
+  --teal: #487D70;
+  --lavender: #EEE8F7;
+  --mint: #DDF2EA;
+  --background: #FAF9F6;
+  --text: #40364D;
+  --border: #E5DFEB;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--background);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+header {
+  background: white;
+  padding: 24px;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+
+header img {
+  width: 100px;
+  height: 85px;
+  object-fit: contain;
+}
+
+header h1 {
+  color: var(--purple);
+  font-size: 25px;
+  margin: 8px 0 0;
+}
+
+header p { margin: 0; }
+
+main {
+  max-width: 720px;
+  margin: 32px auto;
+  padding: 0 18px;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 24px #40364d08;
+}
+
+h2 {
+  color: var(--purple);
+  margin-top: 0;
+}
+
+.intro {
+  text-align: center;
+  padding: 25px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, var(--lavender), var(--mint));
+  margin-bottom: 22px;
+}
+
+button {
+  cursor: pointer;
+  font: inherit;
+  border-radius: 10px;
+  padding: 13px 20px;
+  border: none;
+  width: 100%;
+  font-weight: 600;
+}
+
+button:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+.google {
+  background: white;
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #333;
+}
+
+.google img { width: 20px; }
+
+.guest {
+  background: var(--lavender);
+  color: var(--purple);
+  margin-top: 12px;
+}
+
+.submit {
+  background: var(--teal);
+  color: white;
+  margin-top: 18px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin: 18px 0 6px;
+}
+
+input, select, textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  padding: 13px;
+  border-radius: 10px;
+  font: inherit;
+  color: var(--text);
+  background: #fff;
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: 2px solid var(--purple);
+  outline-offset: 2px;
+}
+
+textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.stars {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.stars button {
+  width: auto;
+  padding: 4px;
+  background: transparent;
+  color: #D4CDD9;
+  font-size: 38px;
+}
+
+.stars button.active {
+  color: #D6A438;
+}
+
+.consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-weight: normal;
+  font-size: 13px;
+}
+
+.consent input {
+  width: 18px;
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+
+.notice {
+  background: var(--mint);
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 14px;
+}
+
+.small {
+  font-size: 13px;
+  color: #6D6875;
+}
+
+#message {
+  margin: 16px 0;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.error { color: #B42318; }
+.success { color: #38765B; }
+
+a { color: var(--purple); }
+
+footer {
+  text-align: center;
+  padding: 25px 18px;
+  background: var(--lavender);
+  font-size: 13px;
+}
+
+[hidden] {
+  display: none !important;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="Supportive%20Home%20Care%20Emblem.png"
+       alt="Maxelaura Healthcare logo">
+  <h1>Maxelaura Healthcare</h1>
+  <p>Supportive Home Health Care</p>
+</header>
+
+<main>
+
+<div class="intro">
+  <h2>Share Your Experience</h2>
+  <p>Your feedback helps us improve our services
+     and provide compassionate, dependable care.</p>
+</div>
+
+<div class="card" id="loginCard">
+  <h2>Welcome</h2>
+  <p>Choose how you would like to share your review.</p>
+
+  <button class="google" id="googleButton">
+    <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg"
+         alt="">
+    Continue with Google
+  </button>
+
+  <button class="guest" id="guestButton">
+    Continue as Guest
+  </button>
+
+  <p class="small">
+    Your Google email will be available only to
+    authorized administrators and will not be
+    displayed publicly.
+  </p>
+</div>
+
+<div class="card" id="reviewCard" hidden>
+
+  <div class="notice" id="accountStatus"></div>
+
+  <button class="guest" id="switchButton">
+    Change submission method
+  </button>
+
+  <form id="reviewForm">
+
+    <label for="displayName">Display name</label>
+    <input id="displayName" required
+           minlength="2" maxlength="80"
+           autocomplete="name">
+
+    <div id="emailGroup" hidden>
+      <label for="email">Email — private</label>
+      <input id="email" type="email" readonly>
+    </div>
+
+    <label for="service">Service received</label>
+    <select id="service" required>
+      <option value="">Select a service</option>
+      <option>Nursing Care at Home</option>
+      <option>Elder Care</option>
+      <option>Doctor Home Visits</option>
+      <option>Physiotherapy at Home</option>
+      <option>Critical Care Nursing at Home</option>
+      <option>Baby &amp; Mother Care</option>
+      <option>Facilitation &amp; Rehabilitation</option>
+      <option>Medical Equipment Support</option>
+      <option>ICU Home Setup</option>
+      <option>Palliative Care</option>
+      <option>Equipment Rental</option>
+      <option>Compassionate Care</option>
+      <option>Other</option>
+    </select>
+
+    <label for="location">Location</label>
+    <input id="location" value="Bengaluru"
+           maxlength="80">
+
+    <label>Your overall rating</label>
+
+    <div class="stars" id="stars"
+         role="group" aria-label="Overall rating">
+      <button type="button" data-rating="1" aria-label="1 star" aria-pressed="false">★</button>
+      <button type="button" data-rating="2" aria-label="2 stars" aria-pressed="false">★</button>
+      <button type="button" data-rating="3" aria-label="3 stars" aria-pressed="false">★</button>
+      <button type="button" data-rating="4" aria-label="4 stars" aria-pressed="false">★</button>
+      <button type="button" data-rating="5" aria-label="5 stars" aria-pressed="false">★</button>
+    </div>
+
+    <p id="ratingText" class="small"
+       style="text-align:center">
+      Select your rating
+    </p>
+
+    <label for="reviewText">Your experience</label>
+    <textarea id="reviewText"
+              minlength="10"
+              maxlength="1500"
+              required
+              placeholder="Tell us about your experience..."></textarea>
+
+    <p class="small">
+      Please do not include medical records,
+      diagnoses, patient identifiers or other
+      confidential information.
+    </p>
+
+    <label class="consent">
+      <input type="checkbox" id="consent" required>
+      <span>
+        I confirm that this review reflects my genuine
+        experience. I consent to the publication of my
+        display name, location, service, rating and
+        review following moderation. If I use Google,
+        I consent to private processing of my email
+        for authentication and customer verification.
+        I have read the
+        <a href="privacy.html" target="_blank"
+           rel="noopener noreferrer">Privacy Policy</a>.
+      </span>
+    </label>
+
+    <button class="submit" id="submitButton"
+            type="submit">
+      Submit My Review
+    </button>
+
+  </form>
+</div>
+
+<div id="message" role="status"
+     aria-live="polite"></div>
+
+<div class="card" id="thankYou" hidden>
+  <h2>Thank you for your feedback!</h2>
+  <p>Your review has been received and is awaiting
+     moderation before publication.</p>
+  <a href="index.html#testimonials">
+    Return to our website
+  </a>
+</div>
+
+<p style="text-align:center">
+  <a href="index.html">Return to Home</a>
+</p>
+
+</main>
+
+<footer>
+  <strong>Maxelaura Healthcare LLP</strong>
+  <p>Supportive Home Health Care</p>
+  <p>Indiranagar, Bengaluru, Karnataka, India</p>
+  <p>
+    <a href="mailto:maxelaura.healthcare@gmail.com">
+      maxelaura.healthcare@gmail.com
+    </a>
+  </p>
+  <p><a href="privacy.html">Privacy Policy</a></p>
+  <p>© <span id="year"></span>
+     Maxelaura Healthcare LLP. All rights reserved.</p>
+</footer>
+
+<script type="module">
+
+import { createClient } from
+'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/+esm';
+
+const db = createClient(
+  'https://wkbkxiaedjbjzawnqvpv.supabase.co',
+  'sb_publishable_qlHAOospC3BFtqPJXeGD8g_KmzR7H8I',
+  {
+    auth: {
+      flowType: 'pkce',
+      persistSession: true,
+      autoRefreshToken: true,
+      detectSessionInUrl: true,
+      storageKey: 'maxelaura-customer-review-auth'
+    }
+  }
+);
+
+const $ = id => document.getElementById(id);
+
+let rating = 0;
+let useGoogle = false;
+let submitting = false;
+
+$('year').textContent = new Date().getFullYear();
+
+function message(text, error = false) {
+  $('message').textContent = text;
+  $('message').className = error ? 'error' : 'success';
+}
+
+function showReview(user = null) {
+  useGoogle = Boolean(user);
+
+  $('loginCard').hidden = true;
+  $('reviewCard').hidden = false;
+  $('emailGroup').hidden = !user;
+
+  $('accountStatus').textContent = user
+    ? 'Signed in with Google. Your email remains private.'
+    : 'You are submitting as a guest.';
+
+  $('email').value = user?.email || '';
+
+  $('displayName').value =
+    user?.user_metadata?.full_name ||
+    user?.user_metadata?.name || '';
+
+  message('');
+}
+
+$('googleButton').onclick = async () => {
+  $('googleButton').disabled = true;
+
+  try {
+    const { error } = await db.auth.signInWithOAuth({
+      provider: 'google',
+      options: {
+        redirectTo:
+          'https://www.elarahealthcarellp.com/review.html',
+        queryParams: {
+          prompt: 'select_account'
+        }
+      }
+    });
+
+    if (error) throw error;
+
+  } catch (error) {
+    message(error.message, true);
+    $('googleButton').disabled = false;
+  }
+};
+
+$('guestButton').onclick = () => showReview();
+
+$('switchButton').onclick = async () => {
+  if (submitting) return;
+
+  if (useGoogle) {
+    const { error } = await db.auth.signOut({
+      scope: 'local'
+    });
+
+    if (error) {
+      message(error.message, true);
+      return;
+    }
+  }
+
+  useGoogle = false;
+  $('email').value = '';
+  $('displayName').value = '';
+  $('reviewCard').hidden = true;
+  $('loginCard').hidden = false;
+  $('googleButton').disabled = false;
+  message('');
+};
+
+document.querySelectorAll('[data-rating]').forEach(button => {
+  button.onclick = () => {
+    rating = Number(button.dataset.rating);
+
+    document.querySelectorAll('[data-rating]').forEach(star => {
+      const value = Number(star.dataset.rating);
+      star.classList.toggle('active', value <= rating);
+      star.setAttribute('aria-pressed', String(value === rating));
+    });
+
+    const labels = [
+      '', 'Very dissatisfied', 'Dissatisfied',
+      'Average', 'Satisfied', 'Very satisfied'
+    ];
+
+    $('ratingText').textContent =
+      rating + ' / 5 — ' + labels[rating];
+  };
+});
+
+$('reviewForm').onsubmit = async event => {
+  event.preventDefault();
+
+  if (submitting) return;
+
+  if (!rating) {
+    message('Please select a star rating.', true);
+    return;
+  }
+
+  submitting = true;
+  $('submitButton').disabled = true;
+  $('switchButton').disabled = true;
+  $('submitButton').textContent = 'Submitting...';
+
+  message('');
+
+  try {
+    const { data, error } = await db.rpc(
+      'maxelaura_submit_testimonial',
+      {
+        p_display_name: $('displayName').value.trim(),
+        p_service: $('service').value,
+        p_location: $('location').value.trim(),
+        p_rating: rating,
+        p_review_text: $('reviewText').value.trim(),
+        p_publication_consent: $('consent').checked,
+        p_use_google: useGoogle
+      }
+    );
+
+    if (error) throw error;
+    if (!data) throw new Error('Submission could not be confirmed.');
+
+    $('reviewCard').hidden = true;
+    $('loginCard').hidden = true;
+    $('thankYou').hidden = false;
+
+    if (useGoogle) {
+      const { error: signOutError } =
+        await db.auth.signOut({ scope: 'local' });
+
+      if (signOutError) {
+        message('Review saved. Close this tab if using a shared device.');
+      }
+    }
+
+  } catch (error) {
+    message(error.message || 'Unable to submit review.', true);
+
+  } finally {
+    submitting = false;
+    $('submitButton').disabled = false;
+    $('switchButton').disabled = false;
+    $('submitButton').textContent = 'Submit My Review';
+  }
+};
+
+async function initialize() {
+  const { data, error } = await db.auth.getSession();
+
+  if (error) {
+    message(error.message, true);
+    return;
+  }
+
+  const user = data.session?.user;
+
+  if (user?.identities?.some(i => i.provider === 'google')) {
+    showReview(user);
+  }
+
+  const params = new URLSearchParams(window.location.search);
+  const hash = new URLSearchParams(window.location.hash.slice(1));
+
+  const oauthError =
+    params.get('error_description') ||
+    hash.get('error_description');
+
+  if (oauthError) {
+    message(oauthError, true);
+  }
+}
+
+initialize().catch(error => message(error.message, true));
+
+</script>
+
+</body>
+</html>
