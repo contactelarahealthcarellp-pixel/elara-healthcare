@@ -1,89 +1,1458 @@
 
-<!-- DR RAGAVENDER -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<article class="leadership-card">
+<title>Leadership &amp; Advisory Board | MaxElaura Healthcare</title>
 
-    <div class="leadership-photo">
-        <img
-            src="Ragavender.jpg"
-            alt="Dr. Ragavender, Advisory Board Member"
-            loading="lazy"
-            decoding="async">
-    </div>
+<meta name="description" content="Meet the executive leadership, advisory board and management team of MaxElaura Healthcare, Bengaluru.">
+<meta name="theme-color" content="#EEE8F7">
 
-    <div class="leadership-info">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="Supportive%20Home%20Care%20Emblem.png">
 
-        <span class="profile-tag">
-            36 YEARS OF EXPERIENCE
-        </span>
+<style>
+/* PAGE */
+.leadership-page {
+    background: #FAF9F6;
+    color: #40364D;
+}
 
-        <h3>Dr. Ragavender</h3>
+.leadership-hero {
+    text-align: center;
+    padding: 60px 24px;
+    background: linear-gradient(120deg, #EEE8F7, #FAF9F6, #DDF2EA);
+}
 
-        <div class="leadership-role">
-            Medical Advisor | Anaesthesiology
+.leadership-eyebrow {
+    color: #487D70;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+.leadership-hero h1 {
+    font-family: Georgia, serif;
+    color: #40364D;
+    font-weight: 500;
+    font-size: clamp(32px, 5vw, 50px);
+    line-height: 1.25;
+    margin: 0 auto 18px;
+}
+
+.leadership-hero p {
+    max-width: 650px;
+    margin: auto;
+    color: #6D6875;
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+/* SECTION LAYOUT */
+.leadership-section {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 24px;
+    box-sizing: border-box;
+}
+
+.leadership-section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+.leadership-section-heading h2 {
+    font-family: Georgia, serif;
+    font-weight: 500;
+    color: #40364D;
+    font-size: clamp(28px, 4vw, 38px);
+    margin: 0 0 14px;
+}
+
+.leadership-section-heading p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #6D6875;
+    margin: auto;
+}
+
+.leadership-team-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 440px));
+    justify-content: center;
+    align-items: start;
+    gap: 24px;
+}
+
+/* PROFILE CARDS */
+.leadership-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: #EEE8F7;
+    border: 1px solid rgba(64, 54, 77, .08);
+    border-radius: 24px;
+    overflow: hidden;
+    padding: 30px;
+    transition: transform .2s ease;
+    box-sizing: border-box;
+}
+
+.leadership-card:nth-child(even) {
+    background: #DDF2EA;
+}
+
+.leadership-card:hover {
+    transform: translateY(-3px);
+}
+
+/* PROFILE PHOTOGRAPHS */
+.leadership-photo {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 22px;
+    border: 5px solid #FFFFFF;
+    background: #FFFFFF;
+    box-shadow: 0 4px 15px rgba(64, 54, 77, .08);
+    flex-shrink: 0;
+}
+
+.leadership-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+}
+
+/* PROFILE INFORMATION */
+.leadership-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.leadership-info h3 {
+    color: #40364D;
+    font-family: Georgia, serif;
+    font-weight: 500;
+    font-size: 25px;
+    line-height: 1.4;
+    margin: 0 0 8px;
+}
+
+.leadership-role {
+    color: #487D70;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.7;
+    margin-bottom: 16px;
+}
+
+.leadership-intro {
+    color: #6D6875;
+    font-size: 14px;
+    line-height: 1.85;
+    margin: 0 0 20px;
+}
+
+.profile-tag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 13px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, .75);
+    color: #74618C;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .6px;
+    margin-bottom: 13px;
+}
+
+/* EXPANDABLE BIOGRAPHIES */
+.leadership-details {
+    width: 100%;
+    padding-top: 17px;
+    border-top: 1px solid rgba(64, 54, 77, .1);
+}
+
+.leadership-details summary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    min-height: 42px;
+    padding: 10px 22px;
+    background: #FFFFFF;
+    color: #74618C;
+    border: 1px solid #E5DFEB;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+}
+
+.leadership-details summary::-webkit-details-marker {
+    display: none;
+}
+
+.leadership-details summary::after {
+    content: "+";
+    font-size: 19px;
+    line-height: 1;
+}
+
+.leadership-details[open] summary::after {
+    content: "−";
+}
+
+.leadership-details summary:hover {
+    background: #FAF9F6;
+}
+
+.leadership-details summary:focus-visible {
+    outline: 3px solid #487D70;
+    outline-offset: 4px;
+}
+
+.leadership-bio {
+    text-align: left;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, .65);
+    color: #6D6875;
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+.leadership-bio p {
+    font-size: 14px;
+    margin: 0 0 15px;
+}
+
+.leadership-bio strong {
+    color: #40364D;
+}
+
+.leadership-bio ul {
+    padding-left: 19px;
+    margin: 12px 0 0;
+}
+
+.leadership-bio li {
+    padding-left: 3px;
+    margin-bottom: 10px;
+}
+
+.leadership-bio li::marker {
+    color: #487D70;
+}
+
+/* ADVISORY BOARD */
+.leadership-advisors {
+    background: #F5F1F7;
+}
+
+.leadership-advisors .leadership-card {
+    background: #E3EDF7;
+}
+
+.leadership-advisors .leadership-card:nth-child(even) {
+    background: #F8EDE5;
+}
+
+/* MANAGEMENT TEAM */
+.leadership-management {
+    background: #FAF9F6;
+}
+
+.leadership-management .leadership-card {
+    background: #DDF2EA;
+}
+
+.leadership-management .leadership-card:nth-child(even) {
+    background: #EEE8F7;
+}
+
+/* COMMITMENT */
+.leadership-commitment {
+    background: linear-gradient(120deg, #EEE8F7, #FAF9F6, #DDF2EA);
+    text-align: center;
+    padding: 50px 24px;
+}
+
+.leadership-commitment h2 {
+    color: #40364D;
+    font-family: Georgia, serif;
+    font-weight: 500;
+    font-size: clamp(28px, 4vw, 38px);
+    margin: 0 0 18px;
+}
+
+.leadership-commitment p {
+    max-width: 650px;
+    margin: 0 auto 18px;
+    color: #6D6875;
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.leadership-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+/* MOBILE MENU */
+.site-menu-toggle {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 10px 14px;
+    border: 1px solid #E5DFEB;
+    border-radius: 10px;
+    background: #EEE8F7;
+    color: #40364D;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.site-menu-toggle svg {
+    width: 22px;
+    height: 22px;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+}
+
+/* FOOTER */
+footer {
+    background: #F5F1F7;
+    padding: 45px 28px 25px;
+    text-align: left;
+}
+
+.site-footer-grid {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr 1fr;
+    gap: 35px;
+    text-align: left;
+}
+
+.site-footer-grid > div {
+    min-width: 0;
+}
+
+.site-footer-grid h3 {
+    color: #40364D;
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0 0 14px;
+}
+
+.site-footer-grid p,
+.site-footer-grid a {
+    color: #6D6875;
+    font-size: 13px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.site-footer-grid a {
+    display: block;
+    padding: 4px 0;
+}
+
+.site-footer-grid a:hover {
+    color: #487D70;
+}
+
+.footer-logo {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.site-footer-bottom {
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1px solid #E7E1EB;
+    text-align: center;
+    color: #6D6875;
+}
+
+.site-footer-bottom small {
+    color: #6D6875;
+}
+
+.floating-whatsapp {
+    bottom: max(22px, env(safe-area-inset-bottom));
+}
+
+.floating-whatsapp svg {
+    fill: currentColor;
+}
+
+/* TABLET */
+@media (max-width: 950px) {
+    .leadership-team-grid {
+        gap: 20px;
+    }
+
+    .nav {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 14px;
+    }
+
+    .nav.menu-ready .site-menu-toggle {
+        display: inline-flex;
+    }
+
+    .nav .links {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+        padding: 12px 0 4px;
+    }
+
+    .nav.menu-ready .links {
+        display: none;
+    }
+
+    .nav.menu-ready .links.is-open {
+        display: flex;
+    }
+
+    .nav .links a {
+        padding: 12px 14px;
+        min-height: 44px;
+        font-size: 14px;
+        border-radius: 8px;
+    }
+
+    .nav .links a.active:not(.action) {
+        background: #EEE8F7;
+    }
+
+    .nav .links a.active::after {
+        display: none;
+    }
+
+    .nav .links a.action {
+        justify-content: center;
+        margin: 6px 0;
+    }
+
+    .site-footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .leadership-hero {
+        padding: 40px 20px;
+    }
+
+    .leadership-hero h1 {
+        font-size: 34px;
+    }
+
+    .leadership-section {
+        padding: 38px 18px;
+    }
+
+    .leadership-team-grid {
+        grid-template-columns: minmax(0, 440px);
+        gap: 18px;
+    }
+
+    .leadership-card {
+        padding: 24px 20px;
+    }
+
+    .leadership-photo {
+        width: 150px;
+        height: 150px;
+    }
+
+    .leadership-info h3 {
+        font-size: 23px;
+    }
+
+    .leadership-bio {
+        padding: 16px;
+    }
+
+    .leadership-commitment {
+        padding: 40px 20px;
+    }
+
+    .leadership-actions {
+        flex-direction: column;
+        max-width: 360px;
+        margin: 25px auto 0;
+    }
+
+    .site-footer-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .nav .brand {
+        min-width: 0;
+        flex-shrink: 1;
+    }
+
+    .nav .brand-name {
+        font-size: 12px;
+        white-space: normal;
+    }
+
+    .nav .brand-logo {
+        width: 45px;
+        height: 45px;
+    }
+
+    .nav .brand-tagline {
+        font-size: 10px;
+    }
+
+    .site-menu-toggle {
+        padding: 9px;
+        flex-shrink: 0;
+    }
+
+    .site-menu-toggle span {
+        display: none;
+    }
+
+    footer {
+        padding: 35px 20px 80px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .leadership-card {
+        transition: none;
+    }
+
+    .leadership-card:hover {
+        transform: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<a class="skip-link" href="#main-content">
+    Skip to main content
+</a>
+
+<!-- HEADER -->
+<header>
+    <nav class="nav" aria-label="Main navigation">
+
+        <a class="brand" href="index.html">
+            <img
+                src="Supportive%20Home%20Care%20Emblem.png"
+                alt="MaxElaura Healthcare Logo"
+                class="brand-logo">
+
+            <div class="brand-text">
+                <span class="brand-name">
+                    MaxElaura Healthcare
+                </span>
+                <span class="brand-tagline">
+                    Supportive Home Health Care
+                </span>
+            </div>
+        </a>
+
+        <button
+            class="site-menu-toggle"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="site-navigation">
+
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+            <span>Menu</span>
+        </button>
+
+        <div class="links" id="site-navigation">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="about.html">About Us</a>
+
+            <a href="leadership.html"
+               class="active"
+               aria-current="page">
+                Leadership
+            </a>
+
+            <a href="careers.html">Careers</a>
+            <a href="contact.html">Contact</a>
+            <a href="request-care.html" class="action">
+                Request Care
+            </a>
         </div>
 
-        <p class="leadership-intro">
-            Senior anaesthesiologist and former Professor
-            and Head of Anaesthesiology, with 36 years of
-            professional experience, including postgraduate
-            medical training.
-        </p>
+    </nav>
+</header>
 
-        <details class="leadership-details">
+<main class="leadership-page" id="main-content" tabindex="-1">
 
-            <summary>Learn More</summary>
-
-            <div class="leadership-bio">
-
-                <p>
-                    Dr. Ragavender is an experienced
-                    anaesthesiologist with an extensive
-                    background in clinical practice,
-                    academic medicine and departmental
-                    leadership.
-                </p>
-
-                <ul>
-                    <li>
-                        <strong>Former Consultant Anaesthesiologist</strong>,
-                        Jerudong Park Medical Centre,
-                        Brunei (2018–2024).
-                    </li>
-
-                    <li>
-                        <strong>Former Head of Anaesthesiology</strong>,
-                        K. S. Hegde Medical Academy (KSHEMA),
-                        May 1999–September 2018.
-                    </li>
-
-                    <li>
-                        Served at KSHEMA for approximately
-                        19 years: 1 year as Assistant Professor,
-                        4 years as Associate Professor,
-                        followed by service as Professor
-                        and Head of Department.
-                    </li>
-
-                    <li>
-                        Completed MD at KMC, Hubli.
-                    </li>
-
-                    <li>
-                        36 years of total professional
-                        experience, including MD training.
-                    </li>
-
-                    <li>
-                        <strong>Founder Secretary</strong>,
-                        All India Difficult Airway Association.
-                    </li>
-                </ul>
-
-            </div>
-
-        </details>
-
+<!-- HERO -->
+<section class="leadership-hero">
+    <div class="leadership-eyebrow">
+        The People Behind MaxElaura
     </div>
 
-</article>
+    <h1>Leadership &amp; Advisory Board</h1>
+
+    <p>
+        Guided by experience, strengthened by compassion,
+        and united by a commitment to dependable,
+        dignified and patient-centered home health care.
+    </p>
+</section>
+
+<!-- EXECUTIVE LEADERSHIP -->
+<section class="leadership-section">
+
+    <div class="leadership-section-heading">
+        <div class="leadership-eyebrow">
+            Our Executive Team
+        </div>
+
+        <h2>Executive Leadership</h2>
+
+        <p>
+            Experienced healthcare professionals guiding
+            our vision, strategic direction and development.
+        </p>
+    </div>
+
+    <div class="leadership-team-grid">
+
+        <!-- DR D. N. ANAND -->
+        <article class="leadership-card">
+
+            <div class="leadership-photo">
+                <img
+                    src="Anand.jpg"
+                    alt="Dr. D. N. Anand"
+                    decoding="async">
+            </div>
+
+            <div class="leadership-info">
+
+                <span class="profile-tag">
+                    24+ YEARS OF EXPERIENCE
+                </span>
+
+                <h3>Dr. D. N. Anand</h3>
+
+                <div class="leadership-role">
+                    Managing Director
+                </div>
+
+                <p class="leadership-intro">
+                    Healthcare business leader with over
+                    24 years of experience in strategic
+                    growth, partnerships and international
+                    market development.
+                </p>
+
+                <details class="leadership-details">
+                    <summary>Learn More</summary>
+
+                    <div class="leadership-bio">
+                        <p>
+                            Dr. D. N. Anand brings more than
+                            24 years of experience in healthcare
+                            business development, strategic
+                            leadership and international
+                            market expansion.
+                        </p>
+
+                        <ul>
+                            <li>
+                                Experience across MedTech,
+                                medical consumables,
+                                home healthcare and elder care.
+                            </li>
+                            <li>
+                                Supported healthcare expansion
+                                across India, Sri Lanka,
+                                Bangladesh and Nepal.
+                            </li>
+                            <li>
+                                Recognized for contributions
+                                to healthcare.
+                            </li>
+                            <li>
+                                Recipient of the Dr. B. R.
+                                Ambedkar Award for
+                                Healthcare Excellence.
+                            </li>
+                            <li>
+                                Experience in international
+                                strategic partnerships.
+                            </li>
+                            <li>
+                                Associated with Rotary
+                                and humanitarian initiatives.
+                            </li>
+                        </ul>
+                    </div>
+                </details>
+
+            </div>
+        </article>
+
+        <!-- DR AMUTHA MARY -->
+        <article class="leadership-card">
+
+            <div class="leadership-photo">
+                <img
+                    src="Amutha%20Mary.jpg"
+                    alt="Dr. Amutha Mary M"
+                    decoding="async">
+            </div>
+
+            <div class="leadership-info">
+
+                <span class="profile-tag">
+                    25+ YEARS OF EXPERIENCE
+                </span>
+
+                <h3>Dr. Amutha Mary M</h3>
+
+                <div class="leadership-role">
+                    Director
+                </div>
+
+                <p class="leadership-intro">
+                    Healthcare professional with over
+                    25 years of experience in hospital
+                    administration, healthcare management
+                    and community service.
+                </p>
+
+                <details class="leadership-details">
+                    <summary>Learn More</summary>
+
+                    <div class="leadership-bio">
+
+                        <p>
+                            <strong>Qualifications:</strong>
+                            RN, DHA, MBA, PH
+                        </p>
+
+                        <p>
+                            Dr. Amutha Mary M has extensive
+                            experience in healthcare administration,
+                            corporate management, strategic planning
+                            and healthcare development.
+                        </p>
+
+                        <ul>
+                            <li>
+                                Former Operations Manager
+                                in corporate healthcare
+                                organizations.
+                            </li>
+                            <li>
+                                Experience in quality management,
+                                marketing and business alliances.
+                            </li>
+                            <li>
+                                Recipient of a Women Empowerment
+                                Award from the Tamil Nadu Government.
+                            </li>
+                            <li>
+                                Recognized by Global Human
+                                Peace University, Delaware, USA.
+                            </li>
+                            <li>
+                                District Reporter,
+                                Indian Press Union, Karnataka.
+                            </li>
+                            <li>
+                                Contributed to pandemic welfare,
+                                disaster relief and community service.
+                            </li>
+                        </ul>
+                    </div>
+                </details>
+
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- ADVISORY BOARD -->
+<section class="leadership-advisors">
+
+    <div class="leadership-section">
+
+        <div class="leadership-section-heading">
+            <div class="leadership-eyebrow">
+                Guidance and Expertise
+            </div>
+
+            <h2>Our Advisory Board</h2>
+
+            <p>
+                Distinguished professionals contributing
+                leadership experience and clinical expertise
+                to support our healthcare vision.
+            </p>
+        </div>
+
+        <div class="leadership-team-grid">
+
+            <!-- LT COL DIWAKAR NAIDU -->
+            <article class="leadership-card">
+
+                <div class="leadership-photo">
+                    <img
+                        src="Diwakar.jpg"
+                        alt="Lt. Col. Retired Diwakar Naidu"
+                        loading="lazy"
+                        decoding="async">
+                </div>
+
+                <div class="leadership-info">
+
+                    <span class="profile-tag">
+                        ADVISORY BOARD
+                    </span>
+
+                    <h3>Lt. Col. (Retd.) Diwakar Naidu</h3>
+
+                    <div class="leadership-role">
+                        Advisor
+                    </div>
+
+                    <p class="leadership-intro">
+                        Retired Indian Army officer,
+                        social worker, mentor and motivational
+                        speaker, guided by service, honour,
+                        discipline and compassion.
+                    </p>
+
+                    <details class="leadership-details">
+                        <summary>Learn More</summary>
+
+                        <div class="leadership-bio">
+                            <p>
+                                Lt. Col. (Retd.) Diwakar Naidu
+                                brings a leadership philosophy
+                                rooted in service, honour,
+                                discipline and commitment.
+                            </p>
+
+                            <p>
+                                With a background in the Indian Army
+                                and community development, he is
+                                dedicated to inspiring individuals
+                                through purposeful leadership,
+                                social responsibility and humanitarian
+                                service.
+                            </p>
+
+                            <ul>
+                                <li>Retired Indian Army officer.</li>
+                                <li>
+                                    Formerly served with the
+                                    12th Maratha Light Infantry.
+                                </li>
+                                <li>
+                                    Indian Military Academy background.
+                                </li>
+                                <li>
+                                    Leadership through the
+                                    Karmabhumi Foundation.
+                                </li>
+                                <li>
+                                    Social worker, mentor
+                                    and motivational speaker.
+                                </li>
+                                <li>
+                                    Promotes leadership,
+                                    patriotism, personality
+                                    development and youth empowerment.
+                                </li>
+                                <li>
+                                    Emphasizes discipline,
+                                    compassion and empathy
+                                    in leadership.
+                                </li>
+                                <li>
+                                    Passionate about supporting
+                                    people and communities.
+                                </li>
+                                <li>
+                                    Encourages courage and
+                                    resilience during adversity.
+                                </li>
+                                <li>
+                                    Inspires others through
+                                    purposeful leadership and service.
+                                </li>
+                            </ul>
+                        </div>
+                    </details>
+
+                </div>
+            </article>
+
+            <!-- DR APPACHE GOWDA -->
+            <article class="leadership-card">
+
+                <div class="leadership-photo">
+                    <img
+                        src="Apache.JPG"
+                        alt="Dr. Appache Gowda"
+                        loading="lazy"
+                        decoding="async">
+                </div>
+
+                <div class="leadership-info">
+
+                    <span class="profile-tag">
+                        30+ YEARS OF EXPERIENCE
+                    </span>
+
+                    <h3>Dr. Appache Gowda</h3>
+
+                    <div class="leadership-role">
+                        Senior Medical Advisor
+                    </div>
+
+                    <p class="leadership-intro">
+                        General Physician, Neuro-Rehabilitation
+                        specialist and Aviation Medicine
+                        professional with over 30 years
+                        of clinical and healthcare
+                        leadership experience.
+                    </p>
+
+                    <details class="leadership-details">
+                        <summary>Learn More</summary>
+
+                        <div class="leadership-bio">
+
+                            <p>
+                                Dr. Appache Gowda serves as
+                                Senior Medical Advisor to
+                                MaxElaura Healthcare, bringing
+                                extensive clinical knowledge
+                                and professional experience
+                                to the organization's
+                                healthcare vision.
+                            </p>
+
+                            <ul>
+                                <li>General Physician.</li>
+                                <li>
+                                    Senior Head of Department
+                                    – Neuro-Rehabilitation.
+                                </li>
+                                <li>
+                                    Aviation Medicine Specialist.
+                                </li>
+                                <li>
+                                    Over 30 years of clinical
+                                    and healthcare leadership
+                                    experience.
+                                </li>
+                                <li>
+                                    Experience in patient care,
+                                    rehabilitation and clinical
+                                    management.
+                                </li>
+                                <li>
+                                    Provides medical advisory
+                                    guidance to support
+                                    MaxElaura Healthcare.
+                                </li>
+                            </ul>
+
+                        </div>
+                    </details>
+
+                </div>
+            </article>
+
+            <!-- DR RAGAVENDER -->
+            <article class="leadership-card">
+
+                <div class="leadership-photo">
+                    <img
+                        src="Dr%20Ragavendra.png"
+                        alt="Dr. Ragavender"
+                        loading="lazy"
+                        decoding="async">
+                </div>
+
+                <div class="leadership-info">
+
+                    <span class="profile-tag">
+                        36 YEARS OF EXPERIENCE
+                    </span>
+
+                    <h3>Dr. Ragavender</h3>
+
+                    <div class="leadership-role">
+                        Medical Advisor | Anaesthesiology
+                    </div>
+
+                    <p class="leadership-intro">
+                        Senior anaesthesiologist and former
+                        Professor and Head of Anaesthesiology,
+                        with 36 years of professional experience,
+                        including postgraduate medical training.
+                    </p>
+
+                    <details class="leadership-details">
+                        <summary>Learn More</summary>
+
+                        <div class="leadership-bio">
+
+                            <p>
+                                Dr. Ragavender brings extensive
+                                experience in anaesthesiology,
+                                clinical practice, medical education
+                                and departmental leadership.
+                            </p>
+
+                            <ul>
+                                <li>
+                                    <strong>
+                                        Former Consultant
+                                        Anaesthesiologist
+                                    </strong>
+                                    at Jerudong Park Medical Centre,
+                                    Brunei (2018–2024).
+                                </li>
+
+                                <li>
+                                    <strong>
+                                        Former Professor and Head
+                                        of Anaesthesiology
+                                    </strong>
+                                    at K. S. Hegde Medical Academy
+                                    (KSHEMA), May 1999 to
+                                    September 2018.
+                                </li>
+
+                                <li>
+                                    Approximately 19 years of
+                                    experience at KSHEMA:
+                                    1 year as Assistant Professor,
+                                    4 years as Associate Professor,
+                                    followed by service as Professor
+                                    and Head of Department.
+                                </li>
+
+                                <li>
+                                    Completed his MD from
+                                    KMC, Hubli.
+                                </li>
+
+                                <li>
+                                    36 years of total professional
+                                    experience, including MD training.
+                                </li>
+
+                                <li>
+                                    <strong>Founder Secretary</strong>
+                                    of the All India Difficult
+                                    Airway Association.
+                                </li>
+                            </ul>
+
+                        </div>
+                    </details>
+
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- MANAGEMENT TEAM -->
+<section class="leadership-management">
+
+    <div class="leadership-section">
+
+        <div class="leadership-section-heading">
+            <div class="leadership-eyebrow">
+                Supporting Our Vision
+            </div>
+
+            <h2>Management Team</h2>
+
+            <p>
+                Dedicated professionals supporting digital
+                transformation, organizational development
+                and financial administration.
+            </p>
+        </div>
+
+        <div class="leadership-team-grid">
+
+            <!-- GODLIVE JYOTHI -->
+            <article class="leadership-card">
+
+                <div class="leadership-photo">
+                    <img
+                        src="Godlive.jpg"
+                        alt="Godlive Jyothi"
+                        loading="lazy"
+                        decoding="async">
+                </div>
+
+                <div class="leadership-info">
+
+                    <span class="profile-tag">
+                        MANAGEMENT TEAM
+                    </span>
+
+                    <h3>Godlive Jyothi</h3>
+
+                    <div class="leadership-role">
+                        Digital Operations &amp; Analytics Manager
+                    </div>
+
+                    <p class="leadership-intro">
+                        Supporting strategic digital initiatives,
+                        operational efficiency and data-driven
+                        decision-making to strengthen
+                        organizational performance.
+                    </p>
+
+                    <details class="leadership-details">
+                        <summary>Learn More</summary>
+
+                        <div class="leadership-bio">
+                            <p>
+                                Godlive Jyothi contributes to
+                                MaxElaura Healthcare's digital
+                                operations and organizational
+                                development, aligning technology
+                                and analytics with business objectives.
+                            </p>
+
+                            <ul>
+                                <li>
+                                    Digital strategy and
+                                    operational planning.
+                                </li>
+                                <li>
+                                    Data analytics, performance
+                                    reporting and business insights.
+                                </li>
+                                <li>
+                                    Technology coordination
+                                    and digital process improvement.
+                                </li>
+                                <li>
+                                    Operational workflow
+                                    optimization and efficiency.
+                                </li>
+                                <li>
+                                    Supporting informed
+                                    decision-making and
+                                    organizational growth.
+                                </li>
+                            </ul>
+                        </div>
+                    </details>
+
+                </div>
+            </article>
+
+            <!-- LONA SABATINI -->
+            <article class="leadership-card">
+
+                <div class="leadership-photo">
+                    <img
+                        src="Lona%20sabatini.JPG"
+                        alt="Lona Sabatini"
+                        loading="lazy"
+                        decoding="async">
+                </div>
+
+                <div class="leadership-info">
+
+                    <span class="profile-tag">
+                        MANAGEMENT TEAM
+                    </span>
+
+                    <h3>Lona Sabatini</h3>
+
+                    <div class="leadership-role">
+                        Accounts Manager
+                    </div>
+
+                    <p class="leadership-intro">
+                        Supporting financial operations,
+                        accounts administration and
+                        responsible financial coordination
+                        within MaxElaura Healthcare.
+                    </p>
+
+                    <details class="leadership-details">
+                        <summary>Learn More</summary>
+
+                        <div class="leadership-bio">
+                            <p>
+                                As Accounts Manager,
+                                Lona Sabatini supports
+                                financial administration,
+                                accurate documentation
+                                and the coordination of
+                                accounting activities.
+                            </p>
+
+                            <ul>
+                                <li>
+                                    Managing day-to-day
+                                    accounting operations
+                                    and financial records.
+                                </li>
+                                <li>
+                                    Coordinating invoices,
+                                    billing and payment processing.
+                                </li>
+                                <li>
+                                    Monitoring accounts
+                                    payable and receivable.
+                                </li>
+                                <li>
+                                    Supporting budgeting,
+                                    expense tracking and
+                                    financial planning.
+                                </li>
+                                <li>
+                                    Preparing financial
+                                    reports and documentation.
+                                </li>
+                                <li>
+                                    Assisting with
+                                    account reconciliations.
+                                </li>
+                                <li>
+                                    Supporting compliance
+                                    with accounting procedures.
+                                </li>
+                            </ul>
+                        </div>
+                    </details>
+
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- COMMITMENT -->
+<section class="leadership-commitment">
+
+    <div class="leadership-eyebrow">
+        United by a Shared Purpose
+    </div>
+
+    <h2>Compassion. Trust. Care.</h2>
+
+    <p>
+        Together, our executive leadership, advisory board
+        and management team are committed to strengthening
+        the quality, accessibility and reliability of
+        home health care with dignity and respect.
+    </p>
+
+    <div class="leadership-actions">
+        <a class="button" href="request-care.html">
+            Request Home Health Care
+        </a>
+
+        <a class="button outline" href="contact.html">
+            Get in Touch
+        </a>
+    </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <div class="wrap">
+
+        <div class="site-footer-grid">
+
+            <div>
+                <img
+                    src="Supportive%20Home%20Care%20Emblem.png"
+                    alt="MaxElaura Healthcare Logo"
+                    class="footer-logo"
+                    loading="lazy">
+
+                <h3>MaxElaura Healthcare</h3>
+
+                <p>Supportive Home Health Care</p>
+                <p>Compassion. Dignity. Respect.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="services.html">Our Services</a>
+                <a href="about.html">About Us</a>
+                <a href="leadership.html">Leadership</a>
+                <a href="request-care.html">Request Care</a>
+                <a href="careers.html">Careers</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+
+            <div>
+                <h3>Contact Us</h3>
+
+                <p>
+                    Indiranagar, Bengaluru,<br>
+                    Karnataka, India
+                </p>
+
+                <a href="tel:+918147461116">
+                    +91 81474 61116
+                </a>
+
+                <a href="mailto:maxelaura.healthcare@gmail.com">
+                    maxelaura.healthcare@gmail.com
+                </a>
+
+                <a href="https://www.elarahealthcarellp.com">
+                    www.elarahealthcarellp.com
+                </a>
+            </div>
+
+        </div>
+
+        <div class="site-footer-bottom">
+            <small>
+                &copy; 2026 MaxElaura Healthcare.
+                All rights reserved.
+            </small>
+        </div>
+
+    </div>
+</footer>
+
+<!-- WHATSAPP -->
+<a class="floating-whatsapp"
+   href="https://wa.me/message/RUPXGM5BZYWVI1"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with MaxElaura Healthcare on WhatsApp"
+   title="Chat on WhatsApp">
+
+    <svg viewBox="0 0 24 24"
+         fill="currentColor"
+         aria-hidden="true">
+
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.149-1.255-.463-2.39-1.473-.788-.703-1.32-1.57-1.473-1.867-.149-.297-.016-.458.13-.606.134-.133.298-.347.447-.521.149-.173.198-.297.298-.495.099-.199.05-.372-.025-.521-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.372-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479s1.065 2.876 1.213 3.074c.149.199 2.095 3.2 5.076 4.487.709.306 1.262.489 1.693.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12.004 21.8h-.004a9.87 9.87 0 01-5.031-1.377l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.25c.001-5.45 4.436-9.883 9.887-9.883a9.82 9.82 0 016.988 2.9 9.825 9.825 0 012.894 6.99c-.002 5.45-4.437 9.884-9.885 9.884zM20.42 3.58A11.82 11.82 0 0012.005.1C5.45.1.116 5.433.113 11.99c0 2.096.547 4.142 1.588 5.945L.014 24l6.304-1.654a11.89 11.89 0 005.682 1.447h.005c6.554 0 11.89-5.334 11.893-11.891a11.82 11.82 0 00-3.478-8.322z"/>
+    </svg>
+</a>
+
+<!-- MOBILE NAVIGATION -->
+<script>
+const nav = document.querySelector('.nav');
+
+const menuToggle =
+    document.querySelector('.site-menu-toggle');
+
+const navigationLinks =
+    document.getElementById('site-navigation');
+
+if (nav && menuToggle && navigationLinks) {
+    nav.classList.add('menu-ready');
+
+    function closeMenu() {
+        navigationLinks.classList.remove('is-open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+    }
+
+    menuToggle.addEventListener('click', function () {
+        const isOpen =
+            navigationLinks.classList.toggle('is-open');
+
+        menuToggle.setAttribute(
+            'aria-expanded',
+            String(isOpen)
+        );
+    });
+
+    nav.addEventListener('keydown', function (event) {
+        if (
+            event.key === 'Escape' &&
+            navigationLinks.classList.contains('is-open')
+        ) {
+            closeMenu();
+            menuToggle.focus();
+        }
+    });
+
+    navigationLinks.addEventListener('click', function (event) {
+        if (event.target.closest('a')) {
+            closeMenu();
+        }
+    });
+
+    window.addEventListener('resize', function () {
+        if (window.innerWidth > 950) {
+            closeMenu();
+        }
+    });
+}
+</script>
+
+</body>
+</html>
